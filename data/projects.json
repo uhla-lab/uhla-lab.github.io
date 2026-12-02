@@ -1,0 +1,32 @@
+{
+  "projects": [
+    {
+      "title": "Urban Runnability Index Development",
+      "years": "2025–2026",
+      "description": "This project examines running as a health-promotion strategy for South Korea's super-aged society in the post-pandemic era. It proceeds in three phases: (1) building a multi-dimensional framework of running-friendly environments, (2) analyzing running behavior and preferences using surveys and GPS data, and (3) developing a visualized Urban Runnability Index for the Seoul Metropolitan Area. The project aims to provide evidence for policy and community health strategies for older adults.",
+      "partners": ["Yunjeong Song (The Ohio State University)"],
+      "funding": ["Hanyang University [HY-202500000001630]"]
+    },
+    {
+      "title": "Public-Private Partnership for Healthy Cities",
+      "years": "2023–2024",
+      "description": "Using South Korea's WalkON mobile health platform as a case study, this mixed-methods project investigates the structure and effectiveness of public-private partnerships in digital health promotion, combining stakeholder interviews with quantitative data. The platform expanded from 12 cities in 2017 to 154 local governments in 2023, with over 90% municipal retention. Political support, staff competency, and a cost-reducing SaaS model emerged as key success factors, while data governance, system flexibility, and community participation remained challenges.",
+      "partners": ["Andy Hong (The University of Utah)", "Yunjeong Song (The Ohio State University)"],
+      "funding": ["Korea Health Industry Development Institute (KHIDI) [HS22C0022]"]
+    },
+    {
+      "title": "Fall Risk Assessment of Outdoor Environments",
+      "years": "2024–2025",
+      "description": "This project examines how built-environment features relate to outdoor fall risk among older adults, drawing on 6,302 emergency dispatch cases from Jeonbuk Province. Deep-learning analysis of street view imagery combined with zero-inflated Poisson modeling showed more falls in high-density, mixed-use areas. Curbs and brick surfaces were associated with lower fall risk, whereas asphalt and concrete were associated with higher risk. The findings inform age-friendly streetscape design.",
+      "partners": ["Andy Hong (The University of Utah)", "Jaehyun Ha (University of Southern California)", "Donghwan Ki (The Ohio State University)"],
+      "funding": ["Korea Health Industry Development Institute (KHIDI) [HS23C0056]", "Hanyang University [HY-202400000003326]"]
+    },
+    {
+      "title": "Environmental and Health Monitoring for Smart Healthy City",
+      "years": "2023–2024",
+      "description": "A systematic review of 64 studies identifying twelve sensing domains across home, neighborhood, and city scales, focused on either behavioral or environmental monitoring. Residential sensing mainly tracks individual health behaviors, whereas neighborhood- and city-scale systems support air-quality mapping, noise assessment, and integrated urban monitoring. The review highlights challenges in technology, marketability, usability, privacy, and health equity, and a widening monitoring gap between developed and developing regions.",
+      "partners": ["Andy Hong (The University of Utah)", "Haejoo Chung (Korea University)", "Prashant Kumar (University of Surrey)", "Jengwoo Lee (Chung-Ang University)"],
+      "funding": ["Korea Health Industry Development Institute (KHIDI) [HS22C0022]"]
+    }
+  ]
+}

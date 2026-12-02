@@ -1,0 +1,130 @@
+{
+  "groups": [
+    {
+      "id": "members",
+      "title": "Research Members",
+      "people": [
+        {
+          "name": "Choi, Dong-ah",
+          "name_ko": "최동아",
+          "role": "Director, Assistant Professor",
+          "email": "dachoi@hanyang.ac.kr",
+          "interests": [],
+          "photo": "images/people/choi-dongah.jpg",
+          "links": [
+            { "label": "CV (English)", "url": "https://drive.google.com/file/d/1G9oCvXqe8hXnBXiYUiSEozEsavEdJRh4/view" },
+            { "label": "Google Scholar", "url": "https://scholar.google.com/citations?user=wP8FeXIAAAAJ&hl=en" }
+          ]
+        },
+        {
+          "name": "Liu, Xinyi",
+          "name_ko": "유흔이",
+          "role": "Research Assistant, Ph.D. Student in Landscape Urbanism",
+          "email": "liuxinyiqimingda@naver.com",
+          "interests": ["Urban Health", "Urban Environmental Justice and Spatial Equity", "Urban Green Space Accessibility"],
+          "photo": "images/people/liu-xinyi.jpg"
+        },
+        {
+          "name": "Lang, Xianyi",
+          "name_ko": "낭함예",
+          "role": "Research Assistant, Master's Student in Landscape Urbanism",
+          "email": "langxianyikr@163.com",
+          "interests": ["Urban Park", "Healthy City", "Landscape Design"],
+          "photo": "images/people/lang-xianyi.jpg"
+        },
+        {
+          "name": "Lee, Chansol",
+          "name_ko": "이찬솔",
+          "role": "Research Assistant, Master's Student in Landscape Urbanism",
+          "email": "dl0995@naver.com",
+          "interests": ["Urban Landscape", "Healthy City"],
+          "photo": "images/people/lee-chansol.jpg"
+        },
+        {
+          "name": "Yao, Lu",
+          "name_ko": "야오루",
+          "role": "Research Assistant, Master's Student in Landscape Urbanism",
+          "email": "lu0109240620@163.com",
+          "interests": ["Urban Landscape", "Healthy City"],
+          "photo": "images/people/yao-lu.jpg"
+        },
+        {
+          "name": "Jang, Eunseo",
+          "name_ko": "장은서",
+          "role": "Research Assistant, Master's Student in Urban Regeneration and Design",
+          "email": "jang000es@gmail.com",
+          "interests": ["Urban Regeneration", "Urban Livability"],
+          "photo": "images/people/jang-eunseo.jpg"
+        },
+        {
+          "name": "Hwang, Yejin",
+          "name_ko": "황예진",
+          "role": "Research Assistant, Master's Student in Landscape Urbanism",
+          "email": "jlhyj015@hanyang.ac.kr",
+          "interests": ["Age-friendly City", "Healthy City", "Urban Recovery and Regeneration Development after Disaster Damage"],
+          "photo": "images/people/hwang-yejin.jpg"
+        },
+        {
+          "name": "Yang, Yankai",
+          "name_ko": "양안개",
+          "role": "Research Assistant, Master's Student in Landscape Urbanism",
+          "email": "yangheihei@naver.com",
+          "interests": ["Healthy City", "Climate Change", "Urban Park"],
+          "photo": "images/people/yang-yankai.jpg"
+        },
+        {
+          "name": "Byun, Kyung Min",
+          "name_ko": "변경민",
+          "role": "Research Assistant, Master's Student in Landscape Urbanism",
+          "email": "be_flowery@naver.com",
+          "interests": ["Urban Greening", "Well-being Lifestyle", "Rooftop Garden", "Sustainable City"],
+          "photo": "images/people/byun-kyungmin.jpg"
+        }
+      ]
+    },
+    {
+      "id": "affiliates",
+      "title": "Lab Affiliates",
+      "people": [
+        {
+          "name": "Choi, Chulmin",
+          "name_ko": "최철민",
+          "role": "CEO, rUbanUs Inc.; Ph.D. Candidate in Landscape Urbanism",
+          "email": "cm83@naver.com",
+          "interests": ["Urban Regeneration", "Regional Planning", "Carbon Neutral City", "Urban Landscape"],
+          "photo": "images/people/choi-chulmin.jpg"
+        },
+        {
+          "name": "Kim, Hyojun",
+          "name_ko": "김효준",
+          "role": "CEO, SAVETREE Inc.; Ph.D. Candidate in Landscape Urbanism",
+          "email": "savetree@savetree.co.kr",
+          "interests": ["Digital Tree Twin", "NBS & IPM-based Management", "Smart City & Green Infrastructure Policy"],
+          "photo": "images/people/kim-hyojun.jpg"
+        }
+      ]
+    },
+    {
+      "id": "alumni",
+      "title": "Lab Alumni",
+      "people": [
+        {
+          "name": "Zhang, Wenzhuo",
+          "name_ko": "장문탁",
+          "role": "Master's Degree in Landscape Urbanism",
+          "email": "wenzhuozhang911@gmail.com",
+          "interests": ["Urban Regeneration", "Ecological Landscape Planning"],
+          "photo": "images/people/zhang-wenzhuo.jpg"
+        },
+        {
+          "name": "Hwang, Soohyun",
+          "name_ko": "황수현",
+          "role": "Master's Degree in Landscape Urbanism",
+          "email": "",
+          "interests": [],
+          "photo": ""
+        }
+      ]
+    }
+  ]
+}
