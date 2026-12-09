@@ -1,12 +1,14 @@
 {
-  "lab_name": "Urban Health & Landscape Analytics Laboratory",
+  "lab_name_ko": "도시건강·경관분석 연구실",
+  "lab_name_en": "Urban Health & Landscape Analytics Laboratory",
   "lab_short": "UHLA Lab",
-  "affiliation": "Graduate School of Urban Studies, Hanyang University",
   "affiliation_ko": "한양대학교 도시대학원",
+  "affiliation_en": "Graduate School of Urban Studies, Hanyang University",
   "email": "dachoi@hanyang.ac.kr",
-  "phone": "(+82) 02-2220-0275",
+  "phone": "02-2220-0275",
+  "phone_en": "(+82) 2-2220-0275",
+  "address_ko": "(04763) 서울시 성동구 왕십리로 222 한양대학교 신소재공학관 619호",
   "address_en": "Room 619, New Materials Engineering Building, Hanyang University, 222 Wangsimni-ro, Seongdong-gu, Seoul, 04763 Republic of Korea",
-  "address_ko": "서울시 성동구 왕십리로 222 한양대학교 신소재공학관 619호 (우: 04763)",
   "instagram": "uhla_lab",
   "scholar": "https://scholar.google.com/citations?user=wP8FeXIAAAAJ&hl=en",
   "lab_diary": "https://www.notion.so/2478a91a0e788077b817d5fe5149907f?v=2478a91a0e788028aa97000c83e17569&pvs=13"
