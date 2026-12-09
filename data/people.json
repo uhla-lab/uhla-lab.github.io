@@ -2,14 +2,14 @@
   "groups": [
     {
       "id": "faculty",
-      "title_ko": "지도교수",
-      "title_en": "Faculty",
+      "title_ko": "책임연구원",
+      "title_en": "Principal Investigator",
       "people": [
         {
           "name_ko": "최동아",
           "name_en": "Choi, Dong-ah",
-          "title_ko": "연구실장, 조교수",
-          "title_en": "Director, Assistant Professor",
+          "title_ko": "조교수",
+          "title_en": "Assistant Professor",
           "degree_ko": "",
           "degree_en": "",
           "major_ko": "",
@@ -19,8 +19,16 @@
           "interests_en": [],
           "photo": "images/people/choi-dong-ah.jpg",
           "links": [
-            { "label_ko": "CV (영문)", "label_en": "CV (English)", "url": "https://drive.google.com/file/d/1G9oCvXqe8hXnBXiYUiSEozEsavEdJRh4/view" },
-            { "label_ko": "Google Scholar", "label_en": "Google Scholar", "url": "https://scholar.google.com/citations?user=wP8FeXIAAAAJ&hl=en" }
+            {
+              "label_ko": "CV (영문)",
+              "label_en": "CV (English)",
+              "url": "https://drive.google.com/file/d/1G9oCvXqe8hXnBXiYUiSEozEsavEdJRh4/view"
+            },
+            {
+              "label_ko": "Google Scholar",
+              "label_en": "Google Scholar",
+              "url": "https://scholar.google.com/citations?user=wP8FeXIAAAAJ&hl=en"
+            }
           ]
         }
       ]
@@ -31,83 +39,175 @@
       "title_en": "Research Members",
       "people": [
         {
-          "name_ko": "유흔이", "name_en": "Liu, Xinyi",
-          "title_ko": "연구원", "title_en": "Research Assistant",
-          "degree_ko": "박사과정", "degree_en": "Ph.D. Student",
-          "major_ko": "", "major_en": "Landscape Urbanism",
+          "name_ko": "유흔이",
+          "name_en": "Liu, Xinyi",
+          "title_ko": "연구원",
+          "title_en": "Research Assistant",
+          "degree_ko": "박사과정",
+          "degree_en": "Ph.D. Student",
+          "major_ko": "",
+          "major_en": "Landscape Urbanism",
           "email": "liuxinyiqimingda@naver.com",
-          "interests_ko": ["도시건강", "도시 환경정의와 공간형평성", "도시녹지 접근성"],
-          "interests_en": ["Urban Health", "Urban Environmental Justice and Spatial Equity", "Urban Green Space Accessibility"],
+          "interests_ko": [
+            "도시건강",
+            "도시 환경정의와 공간형평성",
+            "도시녹지 접근성"
+          ],
+          "interests_en": [
+            "Urban Health",
+            "Urban Environmental Justice and Spatial Equity",
+            "Urban Green Space Accessibility"
+          ],
           "photo": "images/people/liu-xinyi.jpg"
         },
         {
-          "name_ko": "낭함예", "name_en": "Lang, Xianyi",
-          "title_ko": "연구원", "title_en": "Research Assistant",
-          "degree_ko": "석사과정", "degree_en": "Master's Student",
-          "major_ko": "", "major_en": "Landscape Urbanism",
+          "name_ko": "낭함예",
+          "name_en": "Lang, Xianyi",
+          "title_ko": "연구원",
+          "title_en": "Research Assistant",
+          "degree_ko": "석사과정",
+          "degree_en": "Master's Student",
+          "major_ko": "",
+          "major_en": "Landscape Urbanism",
           "email": "langxianyikr@163.com",
-          "interests_ko": ["도시공원", "건강도시", "조경설계"],
-          "interests_en": ["Urban Park", "Healthy City", "Landscape Design"],
+          "interests_ko": [
+            "도시공원",
+            "건강도시",
+            "조경설계"
+          ],
+          "interests_en": [
+            "Urban Park",
+            "Healthy City",
+            "Landscape Design"
+          ],
           "photo": "images/people/lang-xianyi.jpg"
         },
         {
-          "name_ko": "이찬솔", "name_en": "Lee, Chansol",
-          "title_ko": "연구원", "title_en": "Research Assistant",
-          "degree_ko": "석사과정", "degree_en": "Master's Student",
-          "major_ko": "", "major_en": "Landscape Urbanism",
+          "name_ko": "이찬솔",
+          "name_en": "Lee, Chansol",
+          "title_ko": "연구원",
+          "title_en": "Research Assistant",
+          "degree_ko": "석사과정",
+          "degree_en": "Master's Student",
+          "major_ko": "",
+          "major_en": "Landscape Urbanism",
           "email": "dl0995@naver.com",
-          "interests_ko": ["도시경관", "건강도시"],
-          "interests_en": ["Urban Landscape", "Healthy City"],
+          "interests_ko": [
+            "도시경관",
+            "건강도시"
+          ],
+          "interests_en": [
+            "Urban Landscape",
+            "Healthy City"
+          ],
           "photo": "images/people/lee-chansol.jpg"
         },
         {
-          "name_ko": "야오루", "name_en": "Yao, Lu",
-          "title_ko": "연구원", "title_en": "Research Assistant",
-          "degree_ko": "석사과정", "degree_en": "Master's Student",
-          "major_ko": "", "major_en": "Landscape Urbanism",
+          "name_ko": "야오루",
+          "name_en": "Yao, Lu",
+          "title_ko": "연구원",
+          "title_en": "Research Assistant",
+          "degree_ko": "석사과정",
+          "degree_en": "Master's Student",
+          "major_ko": "",
+          "major_en": "Landscape Urbanism",
           "email": "lu0109240620@163.com",
-          "interests_ko": ["도시경관", "건강도시"],
-          "interests_en": ["Urban Landscape", "Healthy City"],
+          "interests_ko": [
+            "도시경관",
+            "건강도시"
+          ],
+          "interests_en": [
+            "Urban Landscape",
+            "Healthy City"
+          ],
           "photo": "images/people/yao-lu.jpg"
         },
         {
-          "name_ko": "장은서", "name_en": "Jang, Eunseo",
-          "title_ko": "연구원", "title_en": "Research Assistant",
-          "degree_ko": "석사과정", "degree_en": "Master's Student",
-          "major_ko": "", "major_en": "Urban Regeneration and Design",
+          "name_ko": "장은서",
+          "name_en": "Jang, Eunseo",
+          "title_ko": "연구원",
+          "title_en": "Research Assistant",
+          "degree_ko": "석사과정",
+          "degree_en": "Master's Student",
+          "major_ko": "",
+          "major_en": "Urban Regeneration and Design",
           "email": "jang000es@gmail.com",
-          "interests_ko": ["도시재생", "도시 정주성"],
-          "interests_en": ["Urban Regeneration", "Urban Livability"],
+          "interests_ko": [
+            "도시재생",
+            "도시 정주성"
+          ],
+          "interests_en": [
+            "Urban Regeneration",
+            "Urban Livability"
+          ],
           "photo": "images/people/jang-eunseo.jpg"
         },
         {
-          "name_ko": "황예진", "name_en": "Hwang, Yejin",
-          "title_ko": "연구원", "title_en": "Research Assistant",
-          "degree_ko": "석사과정", "degree_en": "Master's Student",
-          "major_ko": "", "major_en": "Landscape Urbanism",
+          "name_ko": "황예진",
+          "name_en": "Hwang, Yejin",
+          "title_ko": "연구원",
+          "title_en": "Research Assistant",
+          "degree_ko": "석사과정",
+          "degree_en": "Master's Student",
+          "major_ko": "",
+          "major_en": "Landscape Urbanism",
           "email": "jlhyj015@hanyang.ac.kr",
-          "interests_ko": ["고령친화도시", "건강도시", "재난 피해 이후 도시 회복·재생"],
-          "interests_en": ["Age-friendly City", "Healthy City", "Urban Recovery and Regeneration Development after Disaster Damage"],
+          "interests_ko": [
+            "고령친화도시",
+            "건강도시",
+            "재난 피해 이후 도시 회복·재생"
+          ],
+          "interests_en": [
+            "Age-friendly City",
+            "Healthy City",
+            "Urban Recovery and Regeneration Development after Disaster Damage"
+          ],
           "photo": "images/people/hwang-yejin.jpg"
         },
         {
-          "name_ko": "양안개", "name_en": "Yang, Yankai",
-          "title_ko": "연구원", "title_en": "Research Assistant",
-          "degree_ko": "석사과정", "degree_en": "Master's Student",
-          "major_ko": "", "major_en": "Landscape Urbanism",
+          "name_ko": "양안개",
+          "name_en": "Yang, Yankai",
+          "title_ko": "연구원",
+          "title_en": "Research Assistant",
+          "degree_ko": "석사과정",
+          "degree_en": "Master's Student",
+          "major_ko": "",
+          "major_en": "Landscape Urbanism",
           "email": "yangheihei@naver.com",
-          "interests_ko": ["건강도시", "기후변화", "도시공원"],
-          "interests_en": ["Healthy City", "Climate Change", "Urban Park"],
+          "interests_ko": [
+            "건강도시",
+            "기후변화",
+            "도시공원"
+          ],
+          "interests_en": [
+            "Healthy City",
+            "Climate Change",
+            "Urban Park"
+          ],
           "photo": "images/people/yang-yankai.jpg"
         },
         {
-          "name_ko": "변경민", "name_en": "Byun, Kyungmin",
-          "title_ko": "연구원", "title_en": "Research Assistant",
-          "degree_ko": "석사과정", "degree_en": "Master's Student",
-          "major_ko": "", "major_en": "Landscape Urbanism",
+          "name_ko": "변경민",
+          "name_en": "Byun, Kyungmin",
+          "title_ko": "연구원",
+          "title_en": "Research Assistant",
+          "degree_ko": "석사과정",
+          "degree_en": "Master's Student",
+          "major_ko": "",
+          "major_en": "Landscape Urbanism",
           "email": "be_flowery@naver.com",
-          "interests_ko": ["도시녹화", "웰빙 라이프스타일", "옥상정원", "지속가능한 도시"],
-          "interests_en": ["Urban Greening", "Well-being Lifestyle", "Rooftop Garden", "Sustainable City"],
+          "interests_ko": [
+            "도시녹화",
+            "웰빙 라이프스타일",
+            "옥상정원",
+            "지속가능한 도시"
+          ],
+          "interests_en": [
+            "Urban Greening",
+            "Well-being Lifestyle",
+            "Rooftop Garden",
+            "Sustainable City"
+          ],
           "photo": "images/people/byun-kyungmin.jpg"
         }
       ]
@@ -118,23 +218,49 @@
       "title_en": "Lab Affiliates",
       "people": [
         {
-          "name_ko": "최철민", "name_en": "Choi, Chulmin",
-          "title_ko": "(주)어바너스 대표", "title_en": "CEO, rUbanUs Inc.",
-          "degree_ko": "박사수료", "degree_en": "Ph.D. Candidate",
-          "major_ko": "", "major_en": "Landscape Urbanism",
+          "name_ko": "최철민",
+          "name_en": "Choi, Chulmin",
+          "title_ko": "(주)어바너스 대표",
+          "title_en": "CEO, rUbanUs Inc.",
+          "degree_ko": "박사수료",
+          "degree_en": "Ph.D. Candidate",
+          "major_ko": "",
+          "major_en": "Landscape Urbanism",
           "email": "cm83@naver.com",
-          "interests_ko": ["도시재생", "지역계획", "탄소중립도시", "도시경관"],
-          "interests_en": ["Urban Regeneration", "Regional Planning", "Carbon Neutral City", "Urban Landscape"],
+          "interests_ko": [
+            "도시재생",
+            "지역계획",
+            "탄소중립도시",
+            "도시경관"
+          ],
+          "interests_en": [
+            "Urban Regeneration",
+            "Regional Planning",
+            "Carbon Neutral City",
+            "Urban Landscape"
+          ],
           "photo": "images/people/choi-chulmin.jpg"
         },
         {
-          "name_ko": "김효준", "name_en": "Kim, Hyojun",
-          "title_ko": "(주)세이브트리 대표", "title_en": "CEO, SAVETREE Inc.",
-          "degree_ko": "박사수료", "degree_en": "Ph.D. Candidate",
-          "major_ko": "", "major_en": "Landscape Urbanism",
+          "name_ko": "김효준",
+          "name_en": "Kim, Hyojun",
+          "title_ko": "(주)세이브트리 대표",
+          "title_en": "CEO, SAVETREE Inc.",
+          "degree_ko": "박사수료",
+          "degree_en": "Ph.D. Candidate",
+          "major_ko": "",
+          "major_en": "Landscape Urbanism",
           "email": "savetree@savetree.co.kr",
-          "interests_ko": ["디지털 트리 트윈", "자연기반해법(NBS)·종합병해충관리(IPM) 기반 관리", "스마트시티·그린인프라 정책"],
-          "interests_en": ["Digital Tree Twin", "NBS & IPM-based Management", "Smart City & Green Infrastructure Policy"],
+          "interests_ko": [
+            "디지털 트리 트윈",
+            "자연기반해법(NBS)·종합병해충관리(IPM) 기반 관리",
+            "스마트시티·그린인프라 정책"
+          ],
+          "interests_en": [
+            "Digital Tree Twin",
+            "NBS & IPM-based Management",
+            "Smart City & Green Infrastructure Policy"
+          ],
           "photo": "images/people/kim-hyojun.jpg"
         }
       ]
@@ -145,20 +271,34 @@
       "title_en": "Lab Alumni",
       "people": [
         {
-          "name_ko": "장문탁", "name_en": "Zhang, Wenzhuo",
-          "title_ko": "", "title_en": "",
-          "degree_ko": "석사 졸업", "degree_en": "Master's Degree",
-          "major_ko": "", "major_en": "Landscape Urbanism",
+          "name_ko": "장문탁",
+          "name_en": "Zhang, Wenzhuo",
+          "title_ko": "",
+          "title_en": "",
+          "degree_ko": "석사 졸업",
+          "degree_en": "Master's Degree",
+          "major_ko": "",
+          "major_en": "Landscape Urbanism",
           "email": "wenzhuozhang911@gmail.com",
-          "interests_ko": ["도시재생", "생태경관계획"],
-          "interests_en": ["Urban Regeneration", "Ecological Landscape Planning"],
+          "interests_ko": [
+            "도시재생",
+            "생태경관계획"
+          ],
+          "interests_en": [
+            "Urban Regeneration",
+            "Ecological Landscape Planning"
+          ],
           "photo": "images/people/zhang-wenzhuo.jpg"
         },
         {
-          "name_ko": "황수현", "name_en": "Hwang, Soohyun",
-          "title_ko": "", "title_en": "",
-          "degree_ko": "석사 졸업", "degree_en": "Master's Degree",
-          "major_ko": "", "major_en": "Landscape Urbanism",
+          "name_ko": "황수현",
+          "name_en": "Hwang, Soohyun",
+          "title_ko": "",
+          "title_en": "",
+          "degree_ko": "석사 졸업",
+          "degree_en": "Master's Degree",
+          "major_ko": "",
+          "major_en": "Landscape Urbanism",
           "email": "",
           "interests_ko": [],
           "interests_en": [],
