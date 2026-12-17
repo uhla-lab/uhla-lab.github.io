@@ -1,32 +1,44 @@
 {
   "projects": [
     {
-      "title": "Urban Runnability Index Development",
+      "title_ko": "도시 러닝 친화성 지수(Urban Runnability Index) 개발",
+      "title_en": "Urban Runnability Index Development",
       "years": "2025–2026",
-      "description": "This project examines running as a health-promotion strategy for South Korea's super-aged society in the post-pandemic era. It proceeds in three phases: (1) building a multi-dimensional framework of running-friendly environments, (2) analyzing running behavior and preferences using surveys and GPS data, and (3) developing a visualized Urban Runnability Index for the Seoul Metropolitan Area. The project aims to provide evidence for policy and community health strategies for older adults.",
+      "description_ko": "팬데믹 이후 초고령사회에 접어든 한국에서 러닝을 건강증진 전략으로 검토하는 연구입니다. 러닝 친화 환경의 다차원 평가틀을 구축하고, 설문과 GPS 자료로 러닝 행태와 선호를 분석한 뒤, 수도권을 대상으로 도시 러닝 친화성 지수를 개발·시각화하는 3단계로 진행됩니다. 고령층을 위한 정책과 지역사회 건강전략의 근거를 마련하는 것을 목표로 합니다.",
+      "description_en": "This project examines running as a health-promotion strategy for South Korea's super-aged society in the post-pandemic era. It proceeds in three phases: (1) building a multi-dimensional framework of running-friendly environments, (2) analyzing running behavior and preferences using surveys and GPS data, and (3) developing a visualized Urban Runnability Index for the Seoul Metropolitan Area. The project aims to provide evidence for policy and community health strategies for older adults.",
       "partners": ["Yunjeong Song (The Ohio State University)"],
-      "funding": ["Hanyang University [HY-202500000001630]"]
+      "funding_ko": ["한양대학교 [HY-202500000001630]"],
+      "funding_en": ["Hanyang University [HY-202500000001630]"]
     },
     {
-      "title": "Public-Private Partnership for Healthy Cities",
+      "title_ko": "건강도시 조성을 위한 민관협력",
+      "title_en": "Public-Private Partnership for Healthy Cities",
       "years": "2023–2024",
-      "description": "Using South Korea's WalkON mobile health platform as a case study, this mixed-methods project investigates the structure and effectiveness of public-private partnerships in digital health promotion, combining stakeholder interviews with quantitative data. The platform expanded from 12 cities in 2017 to 154 local governments in 2023, with over 90% municipal retention. Political support, staff competency, and a cost-reducing SaaS model emerged as key success factors, while data governance, system flexibility, and community participation remained challenges.",
+      "description_ko": "모바일 걷기 플랫폼 '워크온(WalkON)'을 사례로 디지털 건강증진 분야 민관협력의 구조와 성과를 분석한 혼합연구입니다. 이해관계자 인터뷰와 정량자료를 함께 활용했습니다. 플랫폼은 2017년 12개 도시에서 2023년 154개 지방자치단체로 확대되었고, 지자체 유지율은 90%를 넘었습니다. 정치적 지원, 담당 인력의 역량, 비용을 낮춘 SaaS 운영 방식이 주요 성공요인으로 나타났으며, 데이터 거버넌스, 시스템 유연성, 주민 참여는 과제로 남았습니다.",
+      "description_en": "Using South Korea's WalkON mobile health platform as a case study, this mixed-methods project investigates the structure and effectiveness of public-private partnerships in digital health promotion, combining stakeholder interviews with quantitative data. The platform expanded from 12 cities in 2017 to 154 local governments in 2023, with over 90% municipal retention. Political support, staff competency, and a cost-reducing SaaS model emerged as key success factors, while data governance, system flexibility, and community participation remained challenges.",
       "partners": ["Andy Hong (The University of Utah)", "Yunjeong Song (The Ohio State University)"],
-      "funding": ["Korea Health Industry Development Institute (KHIDI) [HS22C0022]"]
+      "funding_ko": ["한국보건산업진흥원(KHIDI) [HS22C0022]"],
+      "funding_en": ["Korea Health Industry Development Institute (KHIDI) [HS22C0022]"]
     },
     {
-      "title": "Fall Risk Assessment of Outdoor Environments",
+      "title_ko": "실외 보행환경의 낙상 위험 평가",
+      "title_en": "Fall Risk Assessment of Outdoor Environments",
       "years": "2024–2025",
-      "description": "This project examines how built-environment features relate to outdoor fall risk among older adults, drawing on 6,302 emergency dispatch cases from Jeonbuk Province. Deep-learning analysis of street view imagery combined with zero-inflated Poisson modeling showed more falls in high-density, mixed-use areas. Curbs and brick surfaces were associated with lower fall risk, whereas asphalt and concrete were associated with higher risk. The findings inform age-friendly streetscape design.",
+      "description_ko": "전북 지역 119 구급출동 6,302건을 바탕으로 고령자의 실외 낙상 위험과 건조환경 특성의 관계를 분석한 연구입니다. 가로 이미지의 딥러닝 분석과 영과잉 포아송(zero-inflated Poisson) 모형을 결합한 결과, 고밀·복합용도 지역에서 낙상이 더 많이 발생했습니다. 연석과 벽돌 포장은 낙상 위험 감소와, 아스팔트·콘크리트 포장은 위험 증가와 관련이 있었습니다. 연구 결과는 고령친화 가로 설계에 활용될 수 있습니다.",
+      "description_en": "This project examines how built-environment features relate to outdoor fall risk among older adults, drawing on 6,302 emergency dispatch cases from Jeonbuk Province. Deep-learning analysis of street view imagery combined with zero-inflated Poisson modeling showed more falls in high-density, mixed-use areas. Curbs and brick surfaces were associated with lower fall risk, whereas asphalt and concrete were associated with higher risk. The findings inform age-friendly streetscape design.",
       "partners": ["Andy Hong (The University of Utah)", "Jaehyun Ha (University of Southern California)", "Donghwan Ki (The Ohio State University)"],
-      "funding": ["Korea Health Industry Development Institute (KHIDI) [HS23C0056]", "Hanyang University [HY-202400000003326]"]
+      "funding_ko": ["한국보건산업진흥원(KHIDI) [HS23C0056]", "한양대학교 [HY-202400000003326]"],
+      "funding_en": ["Korea Health Industry Development Institute (KHIDI) [HS23C0056]", "Hanyang University [HY-202400000003326]"]
     },
     {
-      "title": "Environmental and Health Monitoring for Smart Healthy City",
+      "title_ko": "스마트 건강도시를 위한 환경·건강 모니터링",
+      "title_en": "Environmental and Health Monitoring for Smart Healthy City",
       "years": "2023–2024",
-      "description": "A systematic review of 64 studies identifying twelve sensing domains across home, neighborhood, and city scales, focused on either behavioral or environmental monitoring. Residential sensing mainly tracks individual health behaviors, whereas neighborhood- and city-scale systems support air-quality mapping, noise assessment, and integrated urban monitoring. The review highlights challenges in technology, marketability, usability, privacy, and health equity, and a widening monitoring gap between developed and developing regions.",
+      "description_ko": "64편의 선행연구를 체계적으로 검토해 주거·근린·도시 단위에 걸친 12개 센싱 영역을 도출했습니다. 각 영역은 행태 모니터링 또는 환경 모니터링을 목적으로 합니다. 주거 단위 센싱은 주로 개인의 건강행태를 추적하고, 근린·도시 단위 시스템은 대기질 지도화, 소음 평가, 통합 도시 모니터링을 지원합니다. 기술적 한계, 시장성, 사용성, 개인정보, 건강형평성이 과제로 제시되었고, 선진국과 개발도상국 간 모니터링 격차가 커지고 있음도 확인했습니다.",
+      "description_en": "A systematic review of 64 studies identifying twelve sensing domains across home, neighborhood, and city scales, focused on either behavioral or environmental monitoring. Residential sensing mainly tracks individual health behaviors, whereas neighborhood- and city-scale systems support air-quality mapping, noise assessment, and integrated urban monitoring. The review highlights challenges in technology, marketability, usability, privacy, and health equity, and a widening monitoring gap between developed and developing regions.",
       "partners": ["Andy Hong (The University of Utah)", "Haejoo Chung (Korea University)", "Prashant Kumar (University of Surrey)", "Jengwoo Lee (Chung-Ang University)"],
-      "funding": ["Korea Health Industry Development Institute (KHIDI) [HS22C0022]"]
+      "funding_ko": ["한국보건산업진흥원(KHIDI) [HS22C0022]"],
+      "funding_en": ["Korea Health Industry Development Institute (KHIDI) [HS22C0022]"]
     }
   ]
 }

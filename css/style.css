@@ -103,3 +103,10 @@ h3 { font-size: 19px; margin: 0 0 6px; }
   .meta, .contact-list { grid-template-columns: 1fr; gap: 2px; }
   .meta dd, .contact-list dd { margin-bottom: 10px; }
 }
+
+/* Korean typography + bilingual helpers */
+html[lang="ko"] body { word-break: keep-all; overflow-wrap: anywhere; }
+.eyebrow { margin: 0 0 8px; color: var(--accent); font-weight: 600; font-size: 15px; letter-spacing: .02em; }
+.areas li em { display: block; font-style: normal; font-weight: 400; font-size: 13px; color: var(--muted); margin-top: 6px; }
+.en-title { margin: -2px 0 10px; color: var(--muted); font-size: 14px; }
+.person-links a { word-break: break-all; }
