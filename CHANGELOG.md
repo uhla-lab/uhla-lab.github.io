@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## 2026-12-17
+- 1단계 개편: 한글 사이트, 메뉴를 구성원·프로젝트·논문·소식·모집안내로 변경 (Lab-diary 삭제, Research·Contact는 새 페이지로 이동)
+- 홈 확장(연구 분야 카드, 최근 소식, 대표 논문, 모집안내 안내), 하단에 연락처·바로가기·관련 사이트
+- 구성원 엑셀 반영(도시대학원·공학대학원, 재학생·졸업생 30명) 및 변환 도구 tools/xlsx_to_people.py 추가
+- 모든 내용을 한/영 쌍(_ko/_en)으로 구성, 영어 전환 버튼은 영어판 준비 후 표시
+- Pages CMS 설정(.pages.yml) 추가
+
 ## 2026-12-02
 - Webflow 사이트(uhla-lab.webflow.io)에서 GitHub Pages로 이전: About, People, Research, Contact 페이지
 - 콘텐츠를 data/*.json으로 분리 (site, people, projects)
