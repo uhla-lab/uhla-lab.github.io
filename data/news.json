@@ -1,0 +1,36 @@
+{
+  "news": [
+    {
+      "date": "2026-12",
+      "title_ko": "연구실 웹사이트를 새로 열었습니다",
+      "title_en": "Our new lab website is live",
+      "body_ko": "UHLA 연구실 웹사이트를 새 주소(uhla-lab.github.io)로 옮겼습니다. 구성원, 프로젝트, 논문, 소식을 이곳에서 계속 업데이트합니다.",
+      "body_en": "The UHLA Lab website has moved to uhla-lab.github.io. Members, projects, publications, and news will be updated here.",
+      "link": ""
+    },
+    {
+      "date": "2026-08",
+      "title_ko": "2026년 8월 석사 졸업을 축하합니다",
+      "title_en": "Congratulations to our August 2026 graduates",
+      "body_ko": "도시대학원 랜드스케이프어바니즘 전공 낭함예, 이찬솔, 황수현, 공학대학원 조경생태복원 전공 김재우, 김혜원, 여용성, 임준호가 석사 학위를 받았습니다.",
+      "body_en": "Xianyi Lang, Chansol Lee, and Soohyun Hwang (Landscape Urbanism, Graduate School of Urban Studies) and four students from the Graduate School of Engineering received their master's degrees.",
+      "link": ""
+    },
+    {
+      "date": "2026-03",
+      "title_ko": "새 구성원을 환영합니다",
+      "title_en": "Welcome to our new members",
+      "body_ko": "유흔이(박사과정)와 변경민(석사과정)이 연구실에 합류했습니다.",
+      "body_en": "Xinyi Liu (Ph.D. student) and Kyungmin Byun (master's student) joined the lab.",
+      "link": ""
+    },
+    {
+      "date": "2026-02",
+      "title_ko": "2026년 2월 석사 졸업을 축하합니다",
+      "title_en": "Congratulations to our February 2026 graduates",
+      "body_ko": "도시대학원 랜드스케이프어바니즘 전공 장문탁, 공학대학원 조경생태복원 전공 강병근, 김경현, 김남만, 김우철, 박신후, 위혜린, 이윤우가 석사 학위를 받았습니다.",
+      "body_en": "Wenzhuo Zhang (Landscape Urbanism, Graduate School of Urban Studies) and seven students from the Graduate School of Engineering received their master's degrees.",
+      "link": ""
+    }
+  ]
+}
