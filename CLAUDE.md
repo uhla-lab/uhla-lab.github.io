@@ -40,7 +40,7 @@ Menu: 구성원 · 프로젝트 · 논문 · 소식 · 모집안내 (logo = 홈)
 ## Rules
 1. Content changes go into `data/*.json` whenever possible. Do not hard-code people or projects in HTML.
 2. Keep the site dependency-free: no build step, no frameworks, no npm. Must work on GitHub Pages as-is.
-3. Design: neutral palette + one accent color (`--accent` green). Body text max ~820px wide. Generous whitespace.
+3. Design ("Analytics", chosen 2026-12): near-black green (`--dark`) header/hero/footer with mint accent (`--mint`) on dark, white content with deep green accent (`--accent`) on light. Home hero = contour-line background (`images/contour.svg`) + research-area index on the right. Pretendard for text, JetBrains Mono only for numbers/dates. Body text max ~820px wide. Generous whitespace. No lab-size statistics on the home page.
 4. Images: compress before adding (max 1600px wide; people photos ~600px, JPG/WebP, < 300 KB). Store under `images/`. People photos: `images/people/<family>-<given>.jpg`.
 5. Do NOT commit PDFs, raw data, videos, or large files. Link to DOI / Google Drive / Zenodo / YouTube instead.
 6. Repository is PUBLIC. Never add private info: unpublished manuscripts, grant documents, passwords/keys, personal phone numbers.

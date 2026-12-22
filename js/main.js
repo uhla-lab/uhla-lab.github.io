@@ -230,17 +230,26 @@ async function renderHome(site) {
   const latest = [...(news.news || [])].sort(byDateDesc).slice(0, 3);
   const featured = (pubs.publications || []).filter((p) => p.featured).sort((a, b) => (b.year || 0) - (a.year || 0)).slice(0, 3);
 
+  const index = (home.research_areas || [])
+    .map((a, i) => `<li><span class="num">${String(i + 1).padStart(2, "0")}</span><a href="projects.html#areas">${esc(t(a, "title"))}</a></li>`)
+    .join("");
+
   $("content").innerHTML = `
     <section class="hero">
-      <p class="eyebrow">${esc(t(site, "affiliation"))}</p>
-      <h1>${esc(site.lab_name)} <span class="accent">(UHLA)</span></h1>
-      <p class="lead">${esc(t(home, "intro"))}</p>
-      <div class="actions">
-        <a class="btn solid" href="projects.html">${esc(u("see_projects"))}</a>
-        <a class="btn" href="join.html">${esc(u("join"))}</a>
+      <div class="hero-main">
+        <p class="eyebrow">${esc(t(site, "affiliation"))}</p>
+        <h1>${esc(site.lab_name)} <span class="accent">(UHLA)</span></h1>
+        <p class="lead">${esc(t(home, "intro"))}</p>
+        <div class="actions">
+          <a class="btn solid" href="projects.html">${esc(u("see_projects"))}</a>
+          <a class="btn" href="join.html">${esc(u("join"))}</a>
+        </div>
+      </div>
+      <div class="hero-side">
+        <p class="hero-side-title">${esc(u("research_areas"))}</p>
+        <ol class="hero-index">${index}</ol>
       </div>
     </section>
-    ${section(u("research_areas"), areaCards(home.research_areas))}
     ${latest.length ? section(u("recent_news"), `<div class="news-list">${latest.map(newsItem).join("")}</div><p class="more"><a href="news.html">${esc(u("all_news"))} →</a></p>`) : ""}
     ${featured.length ? section(u("featured_pubs"), `<ol class="pubs">${featured.map(pubItem).join("")}</ol><p class="more"><a href="publications.html">${esc(u("all_pubs"))} →</a></p>`) : ""}
     <section class="cta">
