@@ -3,6 +3,12 @@
   "intro_en": "The Urban Health & Landscape Analytics (UHLA) Laboratory investigates how urban environments shape human health and well-being. Using data analytics and spatial modeling, we work toward sustainable, equitable, and climate-responsive cities that serve all populations, including the most vulnerable. The lab brings together expertise in urban planning, landscape architecture, public health, and data science.",
   "research_areas": [
     {
+      "title_ko": "데이터 기반 조경계획·관리",
+      "title_en": "Data-Driven Landscape Planning and Management",
+      "description_ko": "경관 인식, 이용 행태, 건강 효과에 관한 실증 데이터를 바탕으로 공원·녹지·가로·정원의 조경 및 경관 계획 기준을 제시합니다. 조경 시공의 품질과 안전, 녹지·수목의 유지관리도 데이터로 진단해 지속가능한 조성·관리 체계를 연구합니다.",
+      "description_en": ""
+    },
+    {
       "title_ko": "건강 결정요인으로서의 도시 녹지와 건조환경",
       "title_en": "Urban Green and Built Environments as Health Determinants",
       "description_ko": "공원·가로수·녹지 같은 도시 녹지와 밀도·토지이용·보행환경 같은 건조환경이 신체 활동, 정신 건강, 안전에 미치는 영향을 실증적으로 분석합니다.",
@@ -12,12 +18,6 @@
       "title_ko": "취약계층을 위한 기후·환경 형평성 계획",
       "title_en": "Climate and Environmental Equity Planning for Vulnerable Populations",
       "description_ko": "고령자, 저소득층, 1인가구 등 취약계층의 공원·녹지와 대중교통 접근성, 폭염 같은 기후 위험의 불균형을 진단하고 환경 형평성을 높이는 계획 방안을 연구합니다.",
-      "description_en": ""
-    },
-    {
-      "title_ko": "데이터 기반 조경 시공·관리",
-      "title_en": "Data-Driven Landscape Construction and Management",
-      "description_ko": "조경 시공의 품질과 안전, 공원·녹지·수목의 유지관리를 데이터로 진단하고, 효율적이고 지속가능한 조성·관리 체계를 연구합니다.",
       "description_en": ""
     }
   ],
