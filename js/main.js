@@ -19,6 +19,7 @@ const NAV = [
   { key: "publications", href: "publications.html#journal", children: [
     { key: "pub_journal", href: "publications.html#journal", page: "publications", tab: "journal" },
     { key: "pub_conference", href: "publications.html#conference", page: "publications", tab: "conference" },
+    { key: "pub_book", href: "publications.html#book", page: "publications", tab: "book" },
     { key: "theses", href: "theses.html", page: "theses" }
   ] },
   { key: "news", href: "news.html" },
@@ -30,7 +31,7 @@ const SECTION_OF = { about: "about", professor: "about", contact: "about", peopl
 
 const UI = {
   ko: {
-    home: "홈", about: "소개", about_lab: "연구실 소개", professor: "지도교수", location: "오시는 길", researchers: "재학생", theses: "학위논문", people: "구성원", projects: "프로젝트", publications: "논문", news: "소식", join: "모집안내",
+    home: "홈", about: "소개", about_lab: "연구실 소개", professor: "지도교수", location: "오시는 길", researchers: "재학생", team: "연구팀", pub_legend: "* 교신저자 · † 지도학생", theses: "학위논문", people: "구성원", projects: "프로젝트", publications: "논문 및 저서", news: "소식", join: "모집안내",
     menu: "메뉴",
     research_areas: "연구 분야", recent_news: "최근 소식", all_news: "소식 전체",
     featured_pubs: "대표 논문", all_pubs: "논문 전체", see_projects: "프로젝트 보기",
@@ -40,7 +41,7 @@ const UI = {
     alumni_name: "이름", alumni_degree: "학위", alumni_grad: "졸업", alumni_major: "전공", alumni_now: "현 소속",
     thesis_search: "제목 · 이름 · 키워드 검색", tag_clear: "키워드 해제", no_results: "조건에 맞는 학위논문이 없습니다.", thesis_count: "편", field: "전공", lab_programs: "소속",
     ongoing: "진행 중인 프로젝트", completed: "완료된 프로젝트", partners: "공동연구", funding: "지원",
-    pub_all: "전체", pub_journal: "학술지", pub_conference: "학술대회", pub_book: "저서",
+    pub_all: "전체", pub_journal: "학술지", pub_conference: "학술대회", pub_book: "저서 및 북챕터",
     pubs_empty: "논문 목록을 준비하고 있습니다. 전체 목록은 Google Scholar에서 확인할 수 있습니다.",
     pubs_scholar: "Google Scholar에서 전체 목록 보기",
     news_empty: "아직 등록된 소식이 없습니다.",
@@ -50,7 +51,7 @@ const UI = {
     more: "자세히", link: "링크"
   },
   en: {
-    home: "Home", about: "About", about_lab: "About the Lab", professor: "Principal Investigator", location: "Location", researchers: "Current Students", theses: "Theses", people: "People", projects: "Projects", publications: "Publications", news: "News", join: "Join us",
+    home: "Home", about: "About", about_lab: "About the Lab", professor: "Principal Investigator", location: "Location", researchers: "Current Students", team: "Research team", pub_legend: "* Corresponding author · † Student advisee", theses: "Theses", people: "People", projects: "Projects", publications: "Publications", news: "News", join: "Join us",
     menu: "Menu",
     research_areas: "Research Areas", recent_news: "Recent News", all_news: "All news",
     featured_pubs: "Selected Publications", all_pubs: "All publications", see_projects: "Our projects",
@@ -60,7 +61,7 @@ const UI = {
     alumni_name: "Name", alumni_degree: "Degree", alumni_grad: "Graduated", alumni_major: "Program", alumni_now: "Current position",
     thesis_search: "Search title, name, keyword", tag_clear: "Clear keyword", no_results: "No theses match.", thesis_count: "theses", field: "Field", lab_programs: "Programs",
     ongoing: "Ongoing Projects", completed: "Completed Projects", partners: "Collaborators", funding: "Funding",
-    pub_all: "All", pub_journal: "Journal", pub_conference: "Conference", pub_book: "Book chapters",
+    pub_all: "All", pub_journal: "Journal", pub_conference: "Conference", pub_book: "Books & Chapters",
     pubs_empty: "The publication list is being prepared. See Google Scholar for the full list.",
     pubs_scholar: "Full list on Google Scholar",
     news_empty: "No news yet.",
@@ -512,6 +513,7 @@ async function renderContact(site) {
 function projectItem(p) {
   const partners = p.partners || [];
   const funding = t(p, "funding") || [];
+  const team = t(p, "team") || [];
   const cap = t(p, "image_caption");
   return `
     <article class="project">
@@ -519,6 +521,7 @@ function projectItem(p) {
       ${p.image ? `<figure><img src="${esc(safeUrl(p.image))}" alt="${esc(cap || t(p, "title"))}" loading="lazy">${cap ? `<figcaption>${esc(cap)}</figcaption>` : ""}</figure>` : ""}
       <dl class="meta">
         ${partners.length ? `<dt>${esc(u("partners"))}</dt><dd>${partners.map(esc).join("<br>")}</dd>` : ""}
+        ${team.length ? `<dt>${esc(u("team"))}</dt><dd>${team.map(esc).join(" · ")}</dd>` : ""}
         ${funding.length ? `<dt>${esc(u("funding"))}</dt><dd>${funding.map(esc).join("<br>")}</dd>` : ""}
       </dl>
     </article>`;
@@ -540,7 +543,10 @@ async function renderProjects() {
 const PUB_TYPES = ["journal", "conference", "book"];
 
 function pubItem(p) {
-  const authors = esc(p.authors).replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+  const authors = esc(p.authors)
+    .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+    .replace(/\*/g, '<sup class="mark" title="corresponding">*</sup>')
+    .replace(/†/g, '<sup class="mark" title="student">†</sup>');
   const venue = [p.venue, p.volume, p.pages].filter(Boolean).map(esc).join(", ");
   const doi = p.doi ? `<a href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">DOI</a>` : "";
   const url = p.url ? `<a href="${esc(safeUrl(p.url))}"${linkAttrs(p.url)}>${esc(u("link"))}</a>` : "";
@@ -556,21 +562,16 @@ async function renderPublications(site) {
   const data = await loadJSON("data/publications.json");
   const list = [...(data.publications || [])].sort((a, b) => (b.year || 0) - (a.year || 0));
   const scholar = (site.shortcuts || []).find((s) => /scholar\.google/.test(s.url));
-  const scholarLink = scholar ? `<a class="btn" href="${esc(scholar.url)}" target="_blank" rel="noopener">${esc(u("pubs_scholar"))} ↗</a>` : "";
-  const byYear = (items) => {
-    const years = [...new Set(items.map((p) => p.year || "—"))];
-    return years
-      .map((y) => `<section class="year-group"><h2>${esc(y)}</h2><ol class="pubs">${items.filter((p) => (p.year || "—") === y).map(pubItem).join("")}</ol></section>`)
-      .join("");
-  };
   const draw = () => {
-    const tab = location.hash.slice(1) === "conference" ? "conference" : "journal";
+    const want = location.hash.slice(1);
+    const tab = PUB_TYPES.includes(want) ? want : "journal";
     const items = list.filter((p) => (p.type || "journal") === tab);
-    const books = tab === "journal" ? list.filter((p) => p.type === "book") : [];
+    const scholarLink = tab === "journal" && scholar ? `<a class="btn" href="${esc(scholar.url)}" target="_blank" rel="noopener">${esc(u("pubs_scholar"))} ↗</a>` : "";
+    const marks = items.some((p) => /[*†]/.test((p.authors || "").replace(/\*\*[^*]+\*\*/g, "")));
     $("content").innerHTML = `
       ${pageHead("publications", tab, scholarLink)}
-      ${items.length ? byYear(items) : `<p class="muted">${esc(u("pubs_empty"))}</p>`}
-      ${books.length ? section(u("pub_book"), `<ol class="pubs">${books.map(pubItem).join("")}</ol>`, "books") : ""}`;
+      ${marks ? `<p class="muted pub-legend">${esc(u("pub_legend"))}</p>` : ""}
+      ${items.length ? `<ol class="pubs pub-list">${items.map(pubItem).join("")}</ol>` : `<p class="muted">${esc(u("pubs_empty"))}</p>`}`;
     window.scrollTo(0, 0);
   };
   window.addEventListener("hashchange", draw);

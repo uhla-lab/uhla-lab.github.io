@@ -92,6 +92,11 @@
           "text_en": "Executive Director (Communication), Korean Institute of Landscape Architecture"
         },
         {
+          "period": "2025.11",
+          "text_ko": "한국조경학회 2025 추계학술대회 4분과(경관계획/도시설계) 좌장",
+          "text_en": ""
+        },
+        {
           "period": "회원",
           "text_ko": "대한국토·도시계획학회, 한국도시설계학회, ACSP, APA, CELA, Academy of Urban Health",
           "text_en": "Member: KPA, UDIK, ACSP, APA, CELA, Academy of Urban Health"
@@ -109,7 +114,7 @@
       "items": [
         {
           "period": "2026",
-          "text_ko": "한국도시설계학회 춘계학술대회 우수논문상",
+          "text_ko": "한국도시설계학회 2026 춘계학술대회 우수상 (도시 러닝 활동에서 내륙형·수변형 그린웨이의 역할; 송윤정, 최동아, 유흔이)",
           "text_en": "Best Paper Award, Spring Conference of the Urban Design Institute of Korea"
         },
         {
@@ -134,8 +139,8 @@
       "heading_en": "Invited Talks",
       "items": [
         {
-          "period": "2026",
-          "text_ko": "중앙대학교 스마트도시설계연구실 공동 학술세미나 「Designing Activity-Friendly Greenways with Big Data」",
+          "period": "2026.6",
+          "text_ko": "중앙대학교 스마트도시설계연구실 공동 학술세미나 「Designing Active-Friendly Greenways with Big Data: Insights from Web-Scraped Strava Running Segments」",
           "text_en": ""
         },
         {

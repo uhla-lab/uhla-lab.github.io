@@ -98,7 +98,9 @@ content:
                 - { value: completed, label: 완료 }
           - { name: description_ko, label: 설명(한글), type: text }
           - { name: description_en, label: Description (English), type: text }
-          - { name: partners, label: 공동연구자 (이름 (소속)), type: string, list: true }
+          - { name: partners, label: "공동연구자 — 이름 (소속). 연구책임자는 괄호에 '연구책임자'", type: string, list: true }
+          - { name: team_ko, label: "연구팀 (기관명, 주관기관은 '(주관)')", type: string, list: true }
+          - { name: team_en, label: Research team (English), type: string, list: true }
           - { name: funding_ko, label: "지원 (사업 공식명칭 [과제번호], 주관기관)", type: string, list: true }
           - { name: funding_en, label: Funding (English), type: string, list: true }
           - { name: image, label: 대표 그림 (연구실 소유 또는 CC-BY), type: image }
@@ -113,13 +115,13 @@ content:
     format: json
     fields:
       - name: publications
-        label: 논문 목록 (연도순 자동 정렬)
+        label: 논문 및 저서 목록 (최신순 자동 정렬)
         type: object
         list: true
         fields:
           - { name: year, label: 연도, type: number }
           - { name: title, label: 제목, type: string }
-          - { name: authors, label: "저자 (연구실 구성원은 **이름** 으로 굵게)", type: string }
+          - { name: authors, label: "저자 — 지도교수는 **이름** 으로 굵게, 교신저자는 이름 뒤 *, 지도학생은 이름 뒤 † (예: 이찬솔†, **최동아***)", type: string }
           - { name: venue, label: 학술지·학회명, type: string }
           - { name: volume, label: "권(호) — 예: 12(3)", type: string }
           - { name: pages, label: 페이지 또는 논문번호, type: string }
@@ -132,7 +134,7 @@ content:
               values:
                 - { value: journal, label: 학술지 }
                 - { value: conference, label: 학술대회 }
-                - { value: book, label: 저서·보고서 }
+                - { value: book, label: 저서 및 북챕터 }
           - { name: featured, label: 홈 화면 대표 논문으로 표시, type: boolean }
 
   # ---------------- 소식 ----------------
