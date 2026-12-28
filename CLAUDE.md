@@ -12,11 +12,13 @@ Read this file first in every session that edits this repository.
 | Content | File |
 |---|---|
 | Lab name, contact, logo, language setting, footer links (shortcuts, related sites) | `data/site.json` |
-| Home: intro text + research areas | `data/home.json` |
+| Home + 연구실 소개 page: intro, about text, research areas (with descriptions) | `data/home.json` |
+| 지도교수 약력 (education, career, service, awards, talks); photo/email/links come from the PI entry in `people.json` | `data/professor.json` |
 | Members, students, alumni (both graduate schools) | `data/people.json` |
 | School names / program names (KO→EN) used on the People page | `data/labels.json` |
 | Projects | `data/projects.json` |
-| Publications | `data/publications.json` |
+| Publications: 학술지 (`type: journal`, `book`) and 학술대회 (`type: conference`) | `data/publications.json` |
+| 학위논문: thesis title, `thesis_keywords` (tags), `thesis_url` on alumni entries | `data/people.json` |
 | News | `data/news.json` |
 | Recruiting page (모집안내) | `data/join.json` |
 | Pages CMS form definitions | `.pages.yml` |
@@ -24,7 +26,14 @@ Read this file first in every session that edits this repository.
 | Header/footer/navigation, UI strings (KO/EN) | `js/main.js` (`NAV`, `UI`) |
 | Design (colors, fonts, spacing) | `css/style.css` |
 
-Menu: 구성원 · 프로젝트 · 논문 · 소식 · 모집안내 (logo = 홈). `research.html` and `contact.html` are redirects only.
+Menu (logo = 홈):
+- 소개 ▾ 연구실 소개 `about.html` · 지도교수 `professor.html` · 오시는 길 `contact.html`
+- 구성원 ▾ 연구원 `people.html` · 졸업생 `alumni.html` (each with 도시대학원 / 공학대학원 tabs, `#gsus` / `#gsen`; alumni without photos)
+- 프로젝트 `projects.html`
+- 논문 ▾ 학술지 `publications.html#journal` · 학술대회 `publications.html#conference` · 학위논문 `theses.html` (search + keyword tags, `#tag=…`)
+- 소식 `news.html` · 모집안내 `join.html`
+- `research.html` redirects to `about.html`. Menu structure lives in `NAV` in `js/main.js`.
+- People without a photo get the same neutral silhouette; collect photos for everyone (students and current members).
 
 ## Language (KO first, EN later)
 - Every text field is a pair: `xxx_ko` / `xxx_en`. Korean is required; English may be empty (Korean is shown instead).
