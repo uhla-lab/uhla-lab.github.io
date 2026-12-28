@@ -8,7 +8,7 @@
 - 엑셀의 '관리자용 규칙' 탭에 적힌 규칙을 따릅니다.
 - 기존 people.json에 있던 links, bio_ko, bio_en, photo 값은 이름(한글)이 같으면 그대로 유지합니다
   (Pages CMS에서 따로 입력한 내용이 지워지지 않도록).
-- 도시대학원 탭의 '사진' 칸에 붙인 사진은 images/people/ 에 600px 이하 JPG로 저장합니다.
+- 각 탭의 '사진' 칸에 붙인 사진은 images/people/ 에 600px 이하 JPG로 저장합니다.
   같은 이름의 사진이 이미 있고 그쪽이 더 크면(고화질) 덮어쓰지 않습니다.
   표 아래 '미배정' 사진은 누구 것인지 알 수 없으므로 건너뜁니다.
 - 정렬은 사이트(js/main.js)가 자동으로 하므로 여기서는 하지 않습니다.
@@ -37,10 +37,6 @@ def s(v):
     if hasattr(v, "strftime"):
         return v.strftime("%Y-%m")
     return re.sub(r"\s+", " ", str(v)).strip()
-
-
-def split_list(v):
-    return [x.strip() for x in s(v).split(",") if x.strip()]
 
 
 def slug(name_en, fallback):
@@ -85,30 +81,32 @@ def save_photo(img, name):
     return f"images/people/{name}.jpg"
 
 
-def read_gsus(ws):
+def read_sheet(ws, school):
+    """도시대학원·공학대학원 탭 모두 같은 형식(1행 머리글)으로 읽음."""
     h = header_index(ws)
     col = lambda r, key: s(ws.cell(r, h[key]).value) if key in h else ""
     pics = photos_by_row(ws, h.get("사진", -1))
     people = []
     for r in range(2, ws.max_row + 1):
-        group = GROUP.get(col(r, "구분"))
         name_ko = col(r, "이름(한글)")
+        position = col(r, "과정")
+        group = GROUP.get(col(r, "구분"))
+        if not group and school == "gsen" and position:  # 예전 공학대학원 탭(구분 칸 없음)
+            group = "alumni" if position in GSEN_GRADUATED else "student"
         if not group or not name_ko:
             continue
         name_en = col(r, "Name (English)")
         p = {
             "group": group,
-            "school": "gsus",
+            "school": school,
             "name_ko": name_ko,
             "name_en": name_en,
-            "position": col(r, "과정"),
-            "major": col(r, "전공"),
+            "position": position,
+            "major": col(r, "전공") if school == "gsus" else "",
             "employment": col(r, "근무형태"),
             "admitted": col(r, "입학"),
             "graduated": col(r, "졸업"),
             "email": col(r, "이메일"),
-            "interests_ko": split_list(ws.cell(r, h["연구관심(한글)"]).value),
-            "interests_en": split_list(ws.cell(r, h["Research Interests"]).value),
             "affiliation_ko": col(r, "현 소속·직함"),
             "affiliation_en": col(r, "Current Affiliation"),
             "thesis_ko": col(r, "학위논문명"),
@@ -116,41 +114,10 @@ def read_gsus(ws):
             "photo": "",
         }
         if r in pics:
-            name = slug(name_en, f"gsus-row{r:02d}")
+            name = slug(name_en, f"{school}-row{r:02d}")
             p["photo"] = save_photo(pics[r], name)
             print(f"  사진 저장: {p['photo']} ({name_ko})")
         people.append(p)
-    return people
-
-
-def read_gsen(ws):
-    h = header_index(ws)
-    col = lambda r, key: s(ws.cell(r, h[key]).value) if key in h else ""
-    people = []
-    for r in range(2, ws.max_row + 1):
-        name_ko = col(r, "이름(한글)")
-        position = col(r, "과정")
-        if not name_ko or not position:
-            continue
-        people.append({
-            "group": "alumni" if position in GSEN_GRADUATED else "student",
-            "school": "gsen",
-            "name_ko": name_ko,
-            "name_en": col(r, "Name (English)"),
-            "position": position,
-            "major": "",
-            "employment": "",
-            "admitted": col(r, "입학"),
-            "graduated": col(r, "졸업"),
-            "email": "",
-            "interests_ko": [],
-            "interests_en": [],
-            "affiliation_ko": col(r, "현 소속·직함"),
-            "affiliation_en": "",
-            "thesis_ko": col(r, "학위논문명"),
-            "thesis_en": col(r, "Thesis Title (English)"),
-            "photo": "",
-        })
     return people
 
 
@@ -162,7 +129,7 @@ def main():
     gsus = next(ws for t, ws in sheets.items() if t.startswith("도시대학원"))
     gsen = next((ws for t, ws in sheets.items() if t.startswith("공학대학원")), None)
 
-    people = read_gsus(gsus) + (read_gsen(gsen) if gsen else [])
+    people = read_sheet(gsus, "gsus") + (read_sheet(gsen, "gsen") if gsen else [])
 
     old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
     old_by_name = {p.get("name_ko"): p for p in old.get("people", [])}
@@ -184,7 +151,7 @@ def main():
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"{OUT.relative_to(ROOT)}: {len(people)}명 저장")
     for p in people:
-        if p["school"] == "gsus" and not p["name_en"]:
+        if p["group"] != "alumni" and not p["name_en"]:
             print(f"  확인 필요: {p['name_ko']} — 영문 이름 없음")
 
 
