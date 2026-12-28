@@ -12,7 +12,7 @@ Read this file first in every session that edits this repository.
 | Content | File |
 |---|---|
 | Lab name, contact, logo, language setting, footer links (shortcuts, related sites) | `data/site.json` |
-| Home + 연구실 소개 page: intro, about text, research areas (with descriptions) | `data/home.json` |
+| Home + 연구실 소개 page: intro, about text, research areas (with descriptions). Related work per area: `areas` (area numbers 1, 2, 3 …) on publications, `thesis_areas` on alumni | `data/home.json` |
 | 지도교수 약력 (education, career, service, awards, talks); photo/email/links come from the PI entry in `people.json` | `data/professor.json` |
 | Members, students, alumni (both graduate schools) | `data/people.json` |
 | School names / program names (KO→EN) used on the People page | `data/labels.json` |
@@ -27,8 +27,8 @@ Read this file first in every session that edits this repository.
 | Design (colors, fonts, spacing) | `css/style.css` |
 
 Menu (logo = 홈):
-- 소개 ▾ 연구실 소개 `about.html` · 지도교수 `professor.html` · 오시는 길 `contact.html`
-- 구성원 ▾ 재학생 `people.html` · 졸업생 `alumni.html` (each with 도시대학원 / 공학대학원 tabs, `#gsus` / `#gsen`; alumni without photos)
+- 소개 ▾ 연구실 소개 `about.html` (research areas, each with a '관련 연구' list) · 오시는 길 `contact.html`
+- 구성원 ▾ 지도교수 `professor.html` (약력 incl. 강의, CV PDF download) · 재학생 `people.html` · 졸업생 `alumni.html` (each with 도시대학원 / 공학대학원 tabs, `#gsus` / `#gsen`; alumni without photos)
 - Official names (keep the middle dot ·): 도시대학원 도시·지역개발경영학과 (전공: 랜드스케이프어바니즘전공, 도시재생설계전공), 공학대학원 조경·생태복원전공. Tab names/department lines and major translations live in `data/labels.json`; each person's `major` in `people.json` (empty = 랜드스케이프어바니즘전공 for 도시대학원; not shown for 공학대학원).
 - 프로젝트 `projects.html`
 - 논문 및 저서 (EN: Publications) ▾ 학술지 `publications.html#journal` · 학술대회 `publications.html#conference` · 저서 및 북챕터 `publications.html#book` · 학위논문 `theses.html` (search + keyword tags, `#tag=…`). One list per tab, newest first (no year groups); Google Scholar button on 학술지 only.
@@ -53,7 +53,7 @@ Menu (logo = 홈):
 2. Keep the site dependency-free: no build step, no frameworks, no npm. Must work on GitHub Pages as-is.
 3. Design (chosen 2026-12, colors from the lab logo 2026-12-29): graphite (`--dark`) header/hero/footer with logo teal `#00A79E` (`--mint`) on dark, white content with darker teal `#00837C` (`--accent`, readable as text) on light; logo gray `#A7A9AC`. Logo files in `images/logo/` (SVG made from the owner's Illustrator file, outlined text): `uhla-logo-white.svg` header, `uhla-logo-stacked-white.svg` footer, `uhla-symbol.svg` favicon, `og-image.png` link preview (1200×630). Home hero = lab name (large) + intro + text links, research areas in a row underneath; no background pattern. Avoid template clichés: no rounded cards/pill buttons, no decorative bullets/slashes before headings, no grid overlays, no lab-size statistics. Pretendard for text, JetBrains Mono only for numbers/dates. Body text max ~820px wide. Mobile: body 15px, h1 28–30px.
 4. Images: compress before adding (max 1600px wide; people photos ~600px, JPG/WebP, < 300 KB). Store under `images/`. People photos: `images/people/<family>-<given>.jpg`.
-5. Do NOT commit PDFs, raw data, videos, or large files. Link to DOI / Google Drive / Zenodo / YouTube instead.
+5. Do NOT commit PDFs, raw data, videos, or large files. Link to DOI / Google Drive / Zenodo / YouTube instead. Only exception: the PI's public CV `files/cv-dong-ah-choi.pdf` (no personal phone, no grant amounts; linked from `cv_pdf` in `data/professor.json`).
 6. Repository is PUBLIC. Never add private info: unpublished manuscripts, grant documents, passwords/keys, personal phone numbers.
 7. Paper figures: only use images the lab owns or that are openly licensed (e.g., CC-BY), with a source caption.
 8. Moving a student to alumni: move the entry from `members` to `alumni` in `data/people.json` and update `role` to the degree earned.

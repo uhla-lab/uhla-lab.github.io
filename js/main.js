@@ -8,10 +8,10 @@
 const NAV = [
   { key: "about", href: "about.html", children: [
     { key: "about_lab", href: "about.html", page: "about" },
-    { key: "professor", href: "professor.html", page: "professor" },
     { key: "location", href: "contact.html", page: "contact" }
   ] },
   { key: "people", href: "people.html", children: [
+    { key: "professor", href: "professor.html", page: "professor" },
     { key: "researchers", href: "people.html", page: "people" },
     { key: "alumni", href: "alumni.html", page: "alumni" }
   ] },
@@ -27,13 +27,13 @@ const NAV = [
 ];
 
 /** 각 페이지가 속한 상단 메뉴 */
-const SECTION_OF = { about: "about", professor: "about", contact: "about", people: "people", alumni: "people", publications: "publications", theses: "publications" };
+const SECTION_OF = { about: "about", professor: "people", contact: "about", people: "people", alumni: "people", publications: "publications", theses: "publications" };
 
 const UI = {
   ko: {
     home: "홈", about: "소개", about_lab: "연구실 소개", professor: "지도교수", location: "오시는 길", researchers: "재학생", team: "연구팀", pub_legend: "* 교신저자 · † 지도학생", theses: "학위논문", people: "구성원", projects: "프로젝트", publications: "논문 및 저서", news: "소식", join: "모집안내",
     menu: "메뉴",
-    research_areas: "연구 분야", recent_news: "최근 소식", all_news: "소식 전체",
+    research_areas: "연구 분야", related_work: "관련 연구", thesis_label: "학위논문", cv_download: "CV 다운로드 (PDF)", recent_news: "최근 소식", all_news: "소식 전체",
     featured_pubs: "대표 논문", all_pubs: "논문 전체", see_projects: "프로젝트 보기",
     join_cta_title: "함께 연구할 대학원생을 찾습니다", join_cta_body: "도시 환경과 건강에 관심 있는 분이라면 언제든 연락 주세요.", join_cta_btn: "모집안내 보기",
     pi: "지도교수", postdoc: "박사후연구원", students: "재학생", alumni: "졸업생",
@@ -53,7 +53,7 @@ const UI = {
   en: {
     home: "Home", about: "About", about_lab: "About the Lab", professor: "Principal Investigator", location: "Location", researchers: "Current Students", team: "Research team", pub_legend: "* Corresponding author · † Student advisee", theses: "Theses", people: "People", projects: "Projects", publications: "Publications", news: "News", join: "Join us",
     menu: "Menu",
-    research_areas: "Research Areas", recent_news: "Recent News", all_news: "All news",
+    research_areas: "Research Areas", related_work: "Related work", thesis_label: "Thesis", cv_download: "Download CV (PDF)", recent_news: "Recent News", all_news: "All news",
     featured_pubs: "Selected Publications", all_pubs: "All publications", see_projects: "Our projects",
     join_cta_title: "We are looking for graduate students", join_cta_body: "If you are interested in urban environments and health, please get in touch.", join_cta_btn: "Join us",
     pi: "Principal Investigator", postdoc: "Postdoctoral Researchers", students: "Students", alumni: "Alumni",
@@ -274,15 +274,6 @@ function renderFooter(site) {
 }
 
 /* ---------- Home ---------- */
-function areaCards(areas) {
-  return `<ol class="areas">${(areas || [])
-    .map((a, i) => {
-      const desc = t(a, "description");
-      return `<li><span class="num">${String(i + 1).padStart(2, "0")}</span><strong>${esc(t(a, "title"))}</strong>${desc ? `<p>${esc(desc)}</p>` : ""}</li>`;
-    })
-    .join("")}</ol>`;
-}
-
 function newsItem(n) {
   const link = n.link ? ` <a href="${esc(safeUrl(n.link))}"${linkAttrs(n.link)}>${esc(u("link"))} →</a>` : "";
   return `
@@ -307,7 +298,7 @@ async function renderHome(site) {
   const featured = (pubs.publications || []).filter((p) => p.featured).sort((a, b) => (b.year || 0) - (a.year || 0)).slice(0, 3);
 
   const index = (home.research_areas || [])
-    .map((a, i) => `<li><span class="num">${String(i + 1).padStart(2, "0")}</span><a href="about.html#areas">${esc(t(a, "title"))}</a></li>`)
+    .map((a, i) => `<li><span class="num">${String(i + 1).padStart(2, "0")}</span><a href="about.html#area-${i + 1}">${esc(t(a, "title"))}</a></li>`)
     .join("");
 
   $("content").innerHTML = `
@@ -454,8 +445,32 @@ async function renderAlumni() {
 
 /* ---------- About ---------- */
 async function renderAbout(site) {
-  const home = await loadJSON("data/home.json");
+  const [home, pubs, data] = await Promise.all([loadJSON("data/home.json"), loadJSON("data/publications.json"), loadPeople()]);
   const about = t(home, "about");
+  const papers = [...(pubs.publications || [])].filter((p) => p.type !== "conference").sort((a, b) => (b.year || 0) - (a.year || 0));
+  const theses = (data.people || [])
+    .filter((p) => p.group === "alumni" && t(p, "thesis"))
+    .sort((a, b) => String(b.graduated || "").localeCompare(String(a.graduated || "")));
+  const has = (list, n) => (list || []).map(Number).includes(n);
+  const thesisItem = (p) => {
+    const title = t(p, "thesis");
+    const link = p.thesis_url ? `<a href="${esc(safeUrl(p.thesis_url))}"${linkAttrs(p.thesis_url)}>${esc(title)} <span aria-hidden="true">↗</span></a>` : esc(title);
+    const year = String(p.graduated || "").slice(0, 4);
+    const deg = positionLabel(data, p).replace(/졸업$/, "");
+    return `<li class="pub"><div class="pub-title">${link}</div><div class="pub-venue">${esc(u("thesis_label"))} · ${esc(displayName(p).main)} (${[deg, year].filter(Boolean).map(esc).join(", ")})</div></li>`;
+  };
+  const areas = (home.research_areas || [])
+    .map((a, i) => {
+      const n = i + 1;
+      const desc = t(a, "description");
+      const rel = [...papers.filter((p) => has(p.areas, n)).map(pubItem), ...theses.filter((p) => has(p.thesis_areas, n)).map(thesisItem)];
+      return `<li class="area" id="area-${n}">
+        <span class="num">${String(n).padStart(2, "0")}</span>
+        <div><strong>${esc(t(a, "title"))}</strong>${desc ? `<p>${esc(desc)}</p>` : ""}
+        ${rel.length ? `<details class="related"><summary>${esc(u("related_work"))} (${rel.length})</summary><ol class="pubs">${rel.join("")}</ol></details>` : ""}</div>
+      </li>`;
+    })
+    .join("");
   $("content").innerHTML = `
     ${pageHead("about")}
     <div class="about-intro">
@@ -463,7 +478,13 @@ async function renderAbout(site) {
       <p class="lead">${esc(t(home, "intro"))}</p>
       ${about ? `<div class="prose">${md(about)}</div>` : ""}
     </div>
-    ${section(u("research_areas"), areaCards(home.research_areas), "areas")}`;
+    ${section(u("research_areas"), `<ol class="area-list">${areas}</ol>`, "areas")}`;
+  const m = location.hash.match(/^#area-\d+$/);
+  const target = m && document.querySelector(m[0]);
+  if (target) {
+    target.querySelector("details")?.setAttribute("open", "");
+    target.scrollIntoView();
+  }
 }
 
 async function renderProfessor() {
@@ -473,6 +494,7 @@ async function renderProfessor() {
   const links = (pi.links || []).map((l) => `<a href="${esc(safeUrl(l.url))}"${linkAttrs(l.url)}>${esc(l.label)}</a>`).join("");
   const email = pi.email ? `<a href="mailto:${esc(pi.email)}">${esc(pi.email)}</a>` : "";
   const field = t(prof, "field");
+  const cv = prof.cv_pdf ? `<a href="${esc(safeUrl(prof.cv_pdf))}" download>${esc(u("cv_download"))}</a>` : "";
   const sections = (prof.sections || [])
     .map((sec) => {
       const items = (sec.items || [])
@@ -492,7 +514,7 @@ async function renderProfessor() {
         <h2 class="profile-name">${esc(n.main)}${n.sub ? ` <span class="sub">${esc(n.sub)}</span>` : ""}</h2>
         <p class="profile-title">${esc(t(prof, "title"))}</p>
         ${field ? `<p class="muted">${esc(u("field"))} · ${esc(field)}</p>` : ""}
-        <div class="person-links">${email}${links}</div>
+        <div class="person-links">${email}${links}${cv}</div>
       </div>
     </div>
     ${sections}`;

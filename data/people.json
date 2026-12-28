@@ -20,10 +20,6 @@
       "photo": "images/people/choi-dongah.jpg",
       "links": [
         {
-          "label": "CV (English)",
-          "url": "https://drive.google.com/file/d/1G9oCvXqe8hXnBXiYUiSEozEsavEdJRh4/view"
-        },
-        {
           "label": "Google Scholar",
           "url": "https://scholar.google.com/citations?user=wP8FeXIAAAAJ&hl=en"
         }
@@ -269,6 +265,9 @@
         "도시공원",
         "범죄",
         "건조환경"
+      ],
+      "thesis_areas": [
+        1
       ]
     },
     {
@@ -302,7 +301,10 @@
         "건강·웰빙",
         "소득 형평성"
       ],
-      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23345965"
+      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23345965",
+      "thesis_areas": [
+        2
+      ]
     },
     {
       "group": "alumni",
@@ -333,7 +335,10 @@
         "정신건강",
         "사회적 자본"
       ],
-      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23345736"
+      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23345736",
+      "thesis_areas": [
+        2
+      ]
     },
     {
       "group": "alumni",
@@ -364,7 +369,10 @@
         "탄소중립",
         "스마트도시"
       ],
-      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23303733"
+      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23303733",
+      "thesis_areas": [
+        3
+      ]
     },
     {
       "group": "alumni",
@@ -375,7 +383,7 @@
       "major": "",
       "employment": "",
       "admitted": "2024-04",
-      "graduated": "2026-02",
+      "graduated": "2025-08",
       "email": "wenzhuozhang911@gmail.com",
       "interests_ko": [
         "도시재생",
@@ -387,9 +395,17 @@
       ],
       "affiliation_ko": "",
       "affiliation_en": "",
-      "thesis_ko": "",
-      "thesis_en": "",
-      "photo": "images/people/zhang-wenzhuo.jpg"
+      "thesis_ko": "산업유산 공원의 환경적 지속가능성 평가체계 개발 및 적용 연구",
+      "thesis_en": "Development and Application of an Environmental Sustainability Assessment Framework for Industrial Heritage Parks",
+      "photo": "images/people/zhang-wenzhuo.jpg",
+      "thesis_keywords": [
+        "산업유산 공원",
+        "지속가능성 평가"
+      ],
+      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23258694",
+      "thesis_areas": [
+        3
+      ]
     },
     {
       "group": "alumni",
@@ -414,7 +430,10 @@
         "열환경",
         "ENVI-met"
       ],
-      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23258742"
+      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23258742",
+      "thesis_areas": [
+        1
+      ]
     },
     {
       "group": "alumni",
@@ -438,7 +457,10 @@
         "생태공원",
         "이용 경험"
       ],
-      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23258712"
+      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23258712",
+      "thesis_areas": [
+        1
+      ]
     },
     {
       "group": "alumni",
@@ -462,7 +484,10 @@
         "벽면녹화",
         "건강·웰빙"
       ],
-      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23303037"
+      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23303037",
+      "thesis_areas": [
+        1
+      ]
     },
     {
       "group": "alumni",
@@ -486,7 +511,10 @@
         "경관 인식",
         "근무환경"
       ],
-      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23303750"
+      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23303750",
+      "thesis_areas": [
+        1
+      ]
     },
     {
       "group": "alumni",
@@ -510,7 +538,10 @@
         "녹지관리",
         "시민참여"
       ],
-      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23303043"
+      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23303043",
+      "thesis_areas": [
+        3
+      ]
     },
     {
       "group": "alumni",
@@ -534,7 +565,10 @@
         "경관 인식",
         "단독주택"
       ],
-      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23303010"
+      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23303010",
+      "thesis_areas": [
+        3
+      ]
     },
     {
       "group": "alumni",
@@ -558,7 +592,10 @@
         "공동주택",
         "녹지"
       ],
-      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23303046"
+      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23303046",
+      "thesis_areas": [
+        1
+      ]
     },
     {
       "group": "alumni",
@@ -583,7 +620,10 @@
         "심리적 회복",
         "가로 이미지"
       ],
-      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23303174"
+      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23303174",
+      "thesis_areas": [
+        1
+      ]
     },
     {
       "group": "alumni",
@@ -607,7 +647,10 @@
         "동물원",
         "동물복지"
       ],
-      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23303185"
+      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23303185",
+      "thesis_areas": [
+        3
+      ]
     },
     {
       "group": "alumni",
@@ -631,7 +674,10 @@
         "비탈면 녹화",
         "식생"
       ],
-      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23346141"
+      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23346141",
+      "thesis_areas": [
+        3
+      ]
     },
     {
       "group": "alumni",
@@ -655,7 +701,10 @@
         "비탈면 녹화",
         "시공"
       ],
-      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23345735"
+      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23345735",
+      "thesis_areas": [
+        3
+      ]
     },
     {
       "group": "alumni",
@@ -680,7 +729,10 @@
         "유동인구",
         "빅데이터"
       ],
-      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23345940"
+      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23345940",
+      "thesis_areas": [
+        1
+      ]
     },
     {
       "group": "alumni",
@@ -705,7 +757,10 @@
         "공원관리",
         "스마트도시"
       ],
-      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23345942"
+      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23345942",
+      "thesis_areas": [
+        3
+      ]
     },
     {
       "group": "student",

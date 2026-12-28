@@ -3,6 +3,7 @@
   "title_en": "Assistant Professor, Graduate School of Urban Studies, Hanyang University · Director, UHLA Lab",
   "field_ko": "조경계획 · 도시설계 · 도시건강",
   "field_en": "Landscape Planning · Urban Design · Urban Health",
+  "cv_pdf": "files/cv-dong-ah-choi.pdf",
   "sections": [
     {
       "heading_ko": "학력",
@@ -63,6 +64,42 @@
           "period": "2010 – 2013",
           "text_ko": "서울대학교 조경학과 Landscape Urbanism Lab 연구원 · 조경설계",
           "text_en": "Landscape Designer & Graduate Research Assistant, Landscape Urbanism Laboratory, Seoul National University"
+        }
+      ]
+    },
+    {
+      "heading_ko": "강의",
+      "heading_en": "Teaching",
+      "items": [
+        {
+          "period": "",
+          "text_ko": "**도시조경계획론** · 도시대학원\n산업혁명 이후 도시 문제에 대응해 온 조경계획의 흐름부터 기후변화와 도시 회복력에 대응하는 오늘날의 조경계획까지 살펴봅니다. 공원·녹지·광장 같은 공공 공간과 주거·상업 지역 등 다양한 도시 맥락에서 조경계획을 어떻게 적용하는지 배우며, 강의와 매주 데이터 실습, 개인 프로젝트를 통해 도시경관의 환경적·사회적·경제적 가치를 이해합니다.",
+          "text_en": "**Urban Landscape Planning Theory** · Graduate School of Urban Studies\nTraces urban landscape planning from its responses to urban problems after the Industrial Revolution to contemporary planning for climate change and urban resilience. Students learn how landscape planning applies across urban contexts, from parks, green spaces and plazas to residential and commercial districts, through lectures, weekly data exercises and an individual project."
+        },
+        {
+          "period": "",
+          "text_ko": "**도시건강분석론** · 도시대학원\n건조환경, 녹지, 대기, 사회적 환경이 시민의 신체·정신·사회적 건강에 미치는 영향을 정량적으로 분석하는 문제 기반 수업입니다. 건강·환경 데이터를 수집·분석해 주요 문제를 진단하고 근거에 기반한 공간적 해법을 도출하며, 분석 결과를 시각화해 전달하는 방법을 배웁니다.",
+          "text_en": "**Urban Health Analytics** · Graduate School of Urban Studies\nA problem-based course on quantitatively analyzing how built environments, green spaces, air and social environments affect physical, mental and social health. Students collect and analyze health and environmental data, diagnose key problems, derive evidence-based spatial solutions and communicate results through data visualization."
+        },
+        {
+          "period": "",
+          "text_ko": "**랜드스케이프어바니즘스튜디오 1** · 도시대학원\n도시 문제를 경관의 관점에서 읽고 해석해 대상지 분석부터 계획·설계안까지 완성하는 설계 스튜디오입니다. 현장 조사와 데이터 분석을 바탕으로 공공 공간과 녹지 체계를 제안합니다.",
+          "text_en": "**Landscape Urbanism Studio 1** · Graduate School of Urban Studies\nA design studio that reads urban problems through landscape, moving from site analysis to a planning and design proposal. Students propose public spaces and green systems based on fieldwork and data analysis."
+        },
+        {
+          "period": "",
+          "text_ko": "**랜드스케이프어바니즘스튜디오 2** · 도시대학원\n실제 도시 대상지에서 사회적 의제를 경관 설계로 풀어내는 심화 스튜디오입니다. 최근 주제는 '아파트 조경에서 공공성'으로, 단지 안 녹지와 외부 공간이 주민과 지역사회에 열린 공간이 될 수 있는 방안을 설계합니다.",
+          "text_en": "**Landscape Urbanism Studio 2** · Graduate School of Urban Studies\nAn advanced studio that addresses social agendas through landscape design on real urban sites. Recent theme: publicness in apartment landscapes — designing complex green and open spaces that serve residents and the wider community."
+        },
+        {
+          "period": "",
+          "text_ko": "**조경연구세미나 1** · 공학대학원 조경·생태복원전공\n석사 3기 이상을 대상으로 조경학 연구방법론을 익히고 자신의 연구계획서를 완성하는 세미나입니다. 문헌 분석과 비평적 읽기, 연구목적과 차별성 설정, 양적·질적·혼합 연구방법 설계를 배우며, 매주 발표와 토론, 개별 지도를 통해 연구주제를 발전시킵니다.",
+          "text_en": "**Landscape Architecture Research Seminar 1** · Graduate School of Engineering, Landscape Architecture & Ecological Restoration\nA seminar for master's students from the third semester on research methods in landscape architecture, ending in a complete research proposal. Covers literature review and critical reading, research aims and contribution, and quantitative, qualitative and mixed-methods design, with weekly presentations and individual advising."
+        },
+        {
+          "period": "",
+          "text_ko": "**조경연구세미나 2** · 공학대학원 조경·생태복원전공\n조경연구세미나 1에서 작성한 연구계획서를 바탕으로 실제 연구를 수행하는 세미나입니다. 연구방법에 맞춰 데이터를 수집하고 통계분석이나 내용·주제분석을 직접 적용해 결과를 해석하고 결론을 도출하며, 발표와 토론, 개별 지도를 통해 연구성과를 논문 형태로 정리합니다.",
+          "text_en": "**Landscape Architecture Research Seminar 2** · Graduate School of Engineering, Landscape Architecture & Ecological Restoration\nCarries out the research planned in Seminar 1: data collection, statistical or content and thematic analysis, interpretation and conclusions. Students write up their results as a thesis-style paper through presentations, discussion and individual advising."
         }
       ]
     },
