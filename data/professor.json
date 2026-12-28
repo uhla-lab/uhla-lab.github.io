@@ -73,13 +73,13 @@
       "items": [
         {
           "period": "",
-          "text_ko": "**도시조경계획론** · 도시대학원\n산업혁명 이후 도시 문제에 대응해 온 조경계획의 흐름부터 기후변화와 도시 회복력에 대응하는 오늘날의 조경계획까지 살펴봅니다. 공원·녹지·광장 같은 공공 공간과 주거·상업 지역 등 다양한 도시 맥락에서 조경계획을 어떻게 적용하는지 배우며, 강의와 매주 데이터 실습, 개인 프로젝트를 통해 도시경관의 환경적·사회적·경제적 가치를 이해합니다.",
-          "text_en": "**Urban Landscape Planning Theory** · Graduate School of Urban Studies\nTraces urban landscape planning from its responses to urban problems after the Industrial Revolution to contemporary planning for climate change and urban resilience. Students learn how landscape planning applies across urban contexts, from parks, green spaces and plazas to residential and commercial districts, through lectures, weekly data exercises and an individual project."
+          "text_ko": "**도시조경계획론** · 도시대학원 · 공학대학원\n산업혁명 이후 도시 문제에 대응해 온 조경계획의 흐름부터 기후변화와 도시 회복력에 대응하는 오늘날의 조경계획까지 살펴봅니다. 공원·녹지·광장 같은 공공 공간과 주거·상업 지역 등 다양한 도시 맥락에서 조경계획을 어떻게 적용하는지 배우며, 강의와 개인 프로젝트를 통해 도시경관의 환경적·사회적·경제적 가치를 이해합니다.",
+          "text_en": "**Urban Landscape Planning Theory** · Graduate School of Urban Studies · Graduate School of Engineering\nTraces urban landscape planning from its responses to urban problems after the Industrial Revolution to contemporary planning for climate change and urban resilience. Students learn how landscape planning applies across urban contexts, from parks, green spaces and plazas to residential and commercial districts, through lectures and an individual project."
         },
         {
           "period": "",
-          "text_ko": "**도시건강분석론** · 도시대학원\n건조환경, 녹지, 대기, 사회적 환경이 시민의 신체·정신·사회적 건강에 미치는 영향을 정량적으로 분석하는 문제 기반 수업입니다. 건강·환경 데이터를 수집·분석해 주요 문제를 진단하고 근거에 기반한 공간적 해법을 도출하며, 분석 결과를 시각화해 전달하는 방법을 배웁니다.",
-          "text_en": "**Urban Health Analytics** · Graduate School of Urban Studies\nA problem-based course on quantitatively analyzing how built environments, green spaces, air and social environments affect physical, mental and social health. Students collect and analyze health and environmental data, diagnose key problems, derive evidence-based spatial solutions and communicate results through data visualization."
+          "text_ko": "**도시건강분석론** · 도시대학원 · 공학대학원\n건조환경, 녹지, 대기, 사회적 환경이 시민의 신체·정신·사회적 건강에 미치는 영향을 정량적으로 분석하는 문제 기반 수업입니다. 건강·환경 데이터를 수집·분석해 주요 문제를 진단하고 근거에 기반한 공간적 해법을 도출하며, 분석 결과를 시각화해 전달하는 방법을 배웁니다.",
+          "text_en": "**Urban Health Analytics** · Graduate School of Urban Studies · Graduate School of Engineering\nA problem-based course on quantitatively analyzing how built environments, green spaces, air and social environments affect physical, mental and social health. Students collect and analyze health and environmental data, diagnose key problems, derive evidence-based spatial solutions and communicate results through data visualization."
         },
         {
           "period": "",
@@ -124,7 +124,7 @@
           "text_en": "Board Member, Academy of Urban Health"
         },
         {
-          "period": "2025.1 –",
+          "period": "2025.1 – 2026.12",
           "text_ko": "(사)한국조경학회 집행이사 (커뮤니케이션 분과)",
           "text_en": "Executive Director (Communication), Korean Institute of Landscape Architecture"
         },
@@ -158,11 +158,6 @@
           "period": "2020",
           "text_ko": "Graduate Research Fellowship, The University of Utah",
           "text_en": ""
-        },
-        {
-          "period": "2011",
-          "text_ko": "제9회 농촌어메니티 디자인 공모전 2등 (농촌진흥청)",
-          "text_en": "2nd Prize, 9th Rural Amenity Design Competition, Rural Development Administration"
         }
       ]
     },
@@ -203,11 +198,6 @@
         {
           "period": "2024",
           "text_ko": "태안 AI산업진흥원 제5회 국제학술심포지엄 「When Place Meets Digital」",
-          "text_en": ""
-        },
-        {
-          "period": "2023",
-          "text_ko": "서강대학교 과학·보건커뮤니케이션 프로그램 「Data-Driven Healthy and Inclusive City Making」",
           "text_en": ""
         }
       ]

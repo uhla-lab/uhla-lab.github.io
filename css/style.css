@@ -283,7 +283,8 @@ table.alumni { width: 100%; border-collapse: collapse; font-size: 15px; }
   main.wrap { padding-top: 36px; padding-bottom: 72px; }
   .nav-toggle { display: block; }
   .nav { display: none; position: absolute; top: 68px; left: 0; right: 0; background: var(--dark); flex-direction: column; align-items: stretch; gap: 0; border-bottom: 1px solid var(--dark-line); }
-  .nav.open { display: flex; }
+  .nav.open { display: flex; max-height: calc(100vh - 68px); max-height: calc(100dvh - 68px); overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
+  body.nav-open { overflow: hidden; }
   .nav a { padding: 14px 24px; border-top: 1px solid var(--dark-line); }
   .nav-item { height: auto; display: block; }
   .nav-item > a { display: block; }
