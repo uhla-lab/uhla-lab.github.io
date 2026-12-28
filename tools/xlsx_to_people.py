@@ -132,9 +132,10 @@ def main():
     people = read_sheet(gsus, "gsus") + (read_sheet(gsen, "gsen") if gsen else [])
 
     old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
-    old_by_name = {p.get("name_ko"): p for p in old.get("people", [])}
+    # 같은 사람이 재학생(박사과정)과 졸업생(석사) 두 행으로 있을 수 있으므로 (이름, 구분)으로 찾음
+    old_by_key = {(p.get("name_ko"), p.get("group")): p for p in old.get("people", [])}
     for p in people:
-        prev = old_by_name.get(p["name_ko"], {})
+        prev = old_by_key.get((p["name_ko"], p["group"]), {})
         for key in ("major", "links", "bio_ko", "bio_en", "thesis_ko", "thesis_en", "thesis_keywords", "thesis_url", "thesis_areas"):
             if prev.get(key) and not p.get(key):
                 p[key] = prev[key]
