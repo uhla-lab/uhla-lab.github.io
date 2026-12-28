@@ -1,0 +1,239 @@
+# Pages CMS 설정 — https://app.pagescms.org 에서 GitHub로 로그인하면 아래 항목을 입력 칸으로 수정할 수 있습니다.
+# 저장하면 GitHub 저장소에 바로 커밋되고, 1~2분 뒤 사이트에 반영됩니다.
+# 영어(_en) 칸은 비워 두면 한국어가 대신 표시됩니다. 영어판 제작 때 일괄 번역합니다.
+
+media:
+  input: images
+  output: images
+
+content:
+  # ---------------- 구성원 ----------------
+  - name: people
+    label: 구성원
+    type: file
+    path: data/people.json
+    format: json
+    fields:
+      - name: people
+        label: 구성원 목록 (순서는 사이트가 자동 정렬)
+        type: object
+        list: true
+        fields:
+          - name: group
+            label: 구분
+            type: select
+            options:
+              values:
+                - { value: pi, label: 책임연구원(지도교수) }
+                - { value: postdoc, label: 박사후연구원 }
+                - { value: student, label: 재학생(지도학생) }
+                - { value: alumni, label: 졸업생 }
+          - name: school
+            label: 소속
+            type: select
+            options:
+              values:
+                - { value: gsus, label: 도시대학원 랜드스케이프어바니즘 }
+                - { value: gsen, label: 공학대학원 조경생태복원 }
+          - { name: name_ko, label: 이름(한글), type: string }
+          - { name: name_en, label: "Name (English) — 성, 이름", type: string }
+          - name: position
+            label: 과정
+            type: select
+            options:
+              values: [조교수, 박사후연구원, 박사과정, 박사수료, 석박통합과정, 석사과정, 박사졸업, 석사졸업]
+          - name: employment
+            label: 근무형태
+            type: select
+            options:
+              values: ["", 풀타임, 파트타임]
+          - { name: admitted, label: "입학 (YYYY-MM)", type: string }
+          - { name: graduated, label: "졸업 (YYYY-MM)", type: string }
+          - { name: email, label: 이메일 (사이트에 공개됨), type: string }
+          - { name: interests_ko, label: 연구관심(한글), type: string, list: true }
+          - { name: interests_en, label: Research interests (English), type: string, list: true }
+          - { name: affiliation_ko, label: 현 소속·직함, type: string }
+          - { name: affiliation_en, label: Current affiliation (English), type: string }
+          - { name: thesis_ko, label: 학위논문명, type: string }
+          - { name: thesis_en, label: Thesis title (English), type: string }
+          - { name: photo, label: "사진 (images/people/, 가로 600px 이하 JPG)", type: image }
+          - { name: bio_ko, label: 소개(한글, 지도교수용), type: text }
+          - { name: bio_en, label: Bio (English), type: text }
+          - name: links
+            label: 링크 (CV, Google Scholar 등)
+            type: object
+            list: true
+            fields:
+              - { name: label, label: 이름, type: string }
+              - { name: url, label: 주소, type: string }
+
+  # ---------------- 프로젝트 ----------------
+  - name: projects
+    label: 프로젝트
+    type: file
+    path: data/projects.json
+    format: json
+    fields:
+      - name: projects
+        label: 프로젝트 목록
+        type: object
+        list: true
+        fields:
+          - { name: title_ko, label: 제목(한글), type: string }
+          - { name: title_en, label: Title (English), type: string }
+          - { name: years, label: "기간 (예: 2025–2026)", type: string }
+          - name: status
+            label: 상태
+            type: select
+            options:
+              values:
+                - { value: ongoing, label: 진행 중 }
+                - { value: completed, label: 완료 }
+          - { name: description_ko, label: 설명(한글), type: text }
+          - { name: description_en, label: Description (English), type: text }
+          - { name: partners, label: 공동연구자 (이름 (소속)), type: string, list: true }
+          - { name: funding_ko, label: 지원(한글), type: string, list: true }
+          - { name: funding_en, label: Funding (English), type: string, list: true }
+          - { name: image, label: 대표 그림 (연구실 소유 또는 CC-BY), type: image }
+          - { name: image_caption_ko, label: 그림 설명·출처(한글), type: string }
+          - { name: image_caption_en, label: Caption (English), type: string }
+
+  # ---------------- 논문 ----------------
+  - name: publications
+    label: 논문
+    type: file
+    path: data/publications.json
+    format: json
+    fields:
+      - name: publications
+        label: 논문 목록 (연도순 자동 정렬)
+        type: object
+        list: true
+        fields:
+          - { name: year, label: 연도, type: number }
+          - { name: title, label: 제목, type: string }
+          - { name: authors, label: "저자 (연구실 구성원은 **이름** 으로 굵게)", type: string }
+          - { name: venue, label: 학술지·학회명, type: string }
+          - { name: volume, label: "권(호) — 예: 12(3)", type: string }
+          - { name: pages, label: 페이지 또는 논문번호, type: string }
+          - { name: doi, label: "DOI (예: 10.1016/j.xxx.2025.01.001)", type: string }
+          - { name: url, label: 기타 링크, type: string }
+          - name: type
+            label: 종류
+            type: select
+            options:
+              values:
+                - { value: journal, label: 학술지 }
+                - { value: conference, label: 학술대회 }
+                - { value: book, label: 저서·보고서 }
+          - { name: featured, label: 홈 화면 대표 논문으로 표시, type: boolean }
+
+  # ---------------- 소식 ----------------
+  - name: news
+    label: 소식
+    type: file
+    path: data/news.json
+    format: json
+    fields:
+      - name: news
+        label: 소식 목록 (날짜순 자동 정렬, 홈에는 최근 3건)
+        type: object
+        list: true
+        fields:
+          - { name: date, label: "날짜 (YYYY-MM 또는 YYYY-MM-DD)", type: string }
+          - { name: title_ko, label: 제목(한글), type: string }
+          - { name: title_en, label: Title (English), type: string }
+          - { name: body_ko, label: 내용(한글), type: text }
+          - { name: body_en, label: Body (English), type: text }
+          - { name: link, label: 관련 링크 (선택), type: string }
+
+  # ---------------- 홈 ----------------
+  - name: home
+    label: 홈 화면
+    type: file
+    path: data/home.json
+    format: json
+    fields:
+      - { name: intro_ko, label: 연구실 소개(한글), type: text }
+      - { name: intro_en, label: Introduction (English), type: text }
+      - name: research_areas
+        label: 연구 분야
+        type: object
+        list: true
+        fields:
+          - { name: title_ko, label: 분야명(한글), type: string }
+          - { name: title_en, label: Title (English), type: string }
+          - { name: description_ko, label: 설명(한글, 선택), type: text }
+          - { name: description_en, label: Description (English), type: text }
+
+  # ---------------- 모집안내 ----------------
+  - name: join
+    label: 모집안내
+    type: file
+    path: data/join.json
+    format: json
+    fields:
+      - { name: intro_ko, label: 첫 문단(한글), type: text }
+      - { name: intro_en, label: Intro (English), type: text }
+      - name: sections
+        label: 항목
+        type: object
+        list: true
+        fields:
+          - { name: heading_ko, label: 제목(한글), type: string }
+          - { name: heading_en, label: Heading (English), type: string }
+          - { name: body_ko, label: "내용(한글) — 빈 줄=문단, '- '로 시작=목록", type: text }
+          - { name: body_en, label: Body (English), type: text }
+
+  # ---------------- 연락처·링크 ----------------
+  - name: site
+    label: 연락처·링크
+    type: file
+    path: data/site.json
+    format: json
+    fields:
+      - { name: lab_short, label: 연구실 약칭, type: string }
+      - { name: lab_name, label: 연구실 이름(영문), type: string }
+      - { name: logo, label: "로고 (예: images/logo.png, 비워 두면 글자로 표시)", type: image }
+      - { name: affiliation_ko, label: 소속(한글), type: string }
+      - { name: affiliation_en, label: Affiliation (English), type: string }
+      - name: languages
+        label: 사이트 언어 (en을 추가하면 한국어/English 버튼 표시)
+        type: select
+        list: true
+        options:
+          values: [ko, en]
+      - name: default_language
+        label: 기본 언어
+        type: select
+        options:
+          values: [ko, en]
+      - { name: email, label: 이메일, type: string }
+      - { name: phone, label: 전화, type: string }
+      - { name: phone_intl, label: 전화(국제 표기), type: string }
+      - { name: address_ko, label: 주소(한글), type: string }
+      - { name: address_en, label: Address (English), type: string }
+      - name: map_links
+        label: 지도 링크
+        type: object
+        list: true
+        fields:
+          - { name: label_ko, label: 이름(한글), type: string }
+          - { name: label_en, label: Label (English), type: string }
+          - { name: url, label: 주소, type: string }
+      - name: shortcuts
+        label: 바로가기 (하단)
+        type: object
+        list: true
+        fields:
+          - { name: label_ko, label: 이름(한글), type: string }
+          - { name: label_en, label: Label (English), type: string }
+          - { name: url, label: 주소, type: string }
+      - name: related
+        label: 관련 사이트 (하단)
+        type: object
+        list: true
+        fields:
+          - { name: label_ko, label: 이름(한글), type: string }
+          - { name: label_en, label: Label (English), type: string }
+          - { name: url, label: 주소, type: string }

@@ -1,0 +1,11 @@
+{
+  "intro_ko": "UHLA 연구실은 도시 환경이 사람의 건강과 웰빙에 어떤 영향을 미치는지 연구합니다. 데이터 분석과 공간 모델링을 바탕으로, 취약계층을 포함한 모든 사람을 위한 지속가능하고 형평성 있으며 기후에 대응하는 도시를 지향합니다. 도시계획, 조경, 보건학, 데이터 과학의 전문성이 함께 모여 있습니다.",
+  "intro_en": "The Urban Health & Landscape Analytics (UHLA) Laboratory investigates how urban environments shape human health and well-being. Using data analytics and spatial modeling, we work toward sustainable, equitable, and climate-responsive cities that serve all populations, including the most vulnerable. The lab brings together expertise in urban planning, landscape architecture, public health, and data science.",
+  "research_areas": [
+    { "title_ko": "건강 결정요인으로서의 도시 녹지와 건조환경", "title_en": "Urban Green and Built Environments as Health Determinants", "description_ko": "", "description_en": "" },
+    { "title_ko": "취약계층을 위한 건강한 환경 계획", "title_en": "Healthy Environment Planning for Vulnerable Populations", "description_ko": "", "description_en": "" },
+    { "title_ko": "도시 건강 증진을 위한 스마트시티 솔루션", "title_en": "Smart City Solutions for Promoting Urban Health", "description_ko": "", "description_en": "" },
+    { "title_ko": "기후 대응형 건강도시 모델", "title_en": "Climate-Responsive Healthy City Models", "description_ko": "", "description_en": "" },
+    { "title_ko": "건강 증진을 위한 경관 관리·모니터링 솔루션", "title_en": "Landscape Maintenance and Monitoring Solutions for Health Optimization", "description_ko": "", "description_en": "" }
+  ]
+}

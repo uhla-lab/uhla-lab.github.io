@@ -1,130 +1,628 @@
 {
-  "groups": [
+  "people": [
     {
-      "id": "members",
-      "title": "Research Members",
-      "people": [
+      "group": "pi",
+      "school": "gsus",
+      "name_ko": "최동아",
+      "name_en": "Choi, Dong-ah",
+      "position": "조교수",
+      "employment": "",
+      "admitted": "",
+      "graduated": "",
+      "email": "dachoi@hanyang.ac.kr",
+      "interests_ko": [],
+      "interests_en": [],
+      "affiliation_ko": "",
+      "affiliation_en": "",
+      "thesis_ko": "",
+      "thesis_en": "",
+      "photo": "",
+      "links": [
         {
-          "name": "Choi, Dong-ah",
-          "name_ko": "최동아",
-          "role": "Director, Assistant Professor",
-          "email": "dachoi@hanyang.ac.kr",
-          "interests": [],
-          "photo": "images/people/choi-dongah.jpg",
-          "links": [
-            { "label": "CV (English)", "url": "https://drive.google.com/file/d/1G9oCvXqe8hXnBXiYUiSEozEsavEdJRh4/view" },
-            { "label": "Google Scholar", "url": "https://scholar.google.com/citations?user=wP8FeXIAAAAJ&hl=en" }
-          ]
+          "label": "CV (English)",
+          "url": "https://drive.google.com/file/d/1G9oCvXqe8hXnBXiYUiSEozEsavEdJRh4/view"
         },
         {
-          "name": "Liu, Xinyi",
-          "name_ko": "유흔이",
-          "role": "Research Assistant, Ph.D. Student in Landscape Urbanism",
-          "email": "liuxinyiqimingda@naver.com",
-          "interests": ["Urban Health", "Urban Environmental Justice and Spatial Equity", "Urban Green Space Accessibility"],
-          "photo": "images/people/liu-xinyi.jpg"
-        },
-        {
-          "name": "Lang, Xianyi",
-          "name_ko": "낭함예",
-          "role": "Research Assistant, Master's Student in Landscape Urbanism",
-          "email": "langxianyikr@163.com",
-          "interests": ["Urban Park", "Healthy City", "Landscape Design"],
-          "photo": "images/people/lang-xianyi.jpg"
-        },
-        {
-          "name": "Lee, Chansol",
-          "name_ko": "이찬솔",
-          "role": "Research Assistant, Master's Student in Landscape Urbanism",
-          "email": "dl0995@naver.com",
-          "interests": ["Urban Landscape", "Healthy City"],
-          "photo": "images/people/lee-chansol.jpg"
-        },
-        {
-          "name": "Yao, Lu",
-          "name_ko": "야오루",
-          "role": "Research Assistant, Master's Student in Landscape Urbanism",
-          "email": "lu0109240620@163.com",
-          "interests": ["Urban Landscape", "Healthy City"],
-          "photo": "images/people/yao-lu.jpg"
-        },
-        {
-          "name": "Jang, Eunseo",
-          "name_ko": "장은서",
-          "role": "Research Assistant, Master's Student in Urban Regeneration and Design",
-          "email": "jang000es@gmail.com",
-          "interests": ["Urban Regeneration", "Urban Livability"],
-          "photo": "images/people/jang-eunseo.jpg"
-        },
-        {
-          "name": "Hwang, Yejin",
-          "name_ko": "황예진",
-          "role": "Research Assistant, Master's Student in Landscape Urbanism",
-          "email": "jlhyj015@hanyang.ac.kr",
-          "interests": ["Age-friendly City", "Healthy City", "Urban Recovery and Regeneration Development after Disaster Damage"],
-          "photo": "images/people/hwang-yejin.jpg"
-        },
-        {
-          "name": "Yang, Yankai",
-          "name_ko": "양안개",
-          "role": "Research Assistant, Master's Student in Landscape Urbanism",
-          "email": "yangheihei@naver.com",
-          "interests": ["Healthy City", "Climate Change", "Urban Park"],
-          "photo": "images/people/yang-yankai.jpg"
-        },
-        {
-          "name": "Byun, Kyung Min",
-          "name_ko": "변경민",
-          "role": "Research Assistant, Master's Student in Landscape Urbanism",
-          "email": "be_flowery@naver.com",
-          "interests": ["Urban Greening", "Well-being Lifestyle", "Rooftop Garden", "Sustainable City"],
-          "photo": "images/people/byun-kyungmin.jpg"
+          "label": "Google Scholar",
+          "url": "https://scholar.google.com/citations?user=wP8FeXIAAAAJ&hl=en"
         }
       ]
     },
     {
-      "id": "affiliates",
-      "title": "Lab Affiliates",
-      "people": [
-        {
-          "name": "Choi, Chulmin",
-          "name_ko": "최철민",
-          "role": "CEO, rUbanUs Inc.; Ph.D. Candidate in Landscape Urbanism",
-          "email": "cm83@naver.com",
-          "interests": ["Urban Regeneration", "Regional Planning", "Carbon Neutral City", "Urban Landscape"],
-          "photo": "images/people/choi-chulmin.jpg"
-        },
-        {
-          "name": "Kim, Hyojun",
-          "name_ko": "김효준",
-          "role": "CEO, SAVETREE Inc.; Ph.D. Candidate in Landscape Urbanism",
-          "email": "savetree@savetree.co.kr",
-          "interests": ["Digital Tree Twin", "NBS & IPM-based Management", "Smart City & Green Infrastructure Policy"],
-          "photo": "images/people/kim-hyojun.jpg"
-        }
-      ]
+      "group": "student",
+      "school": "gsus",
+      "name_ko": "유흔이",
+      "name_en": "Liu, Xinyi",
+      "position": "박사과정",
+      "employment": "풀타임",
+      "admitted": "2026-03",
+      "graduated": "",
+      "email": "liuxinyiqimingda@naver.com",
+      "interests_ko": [
+        "도시건강",
+        "도시 환경정의와 공간형평성",
+        "도시녹지 접근성"
+      ],
+      "interests_en": [
+        "Urban Health",
+        "Urban Environmental Justice and Spatial Equity",
+        "Urban Green Space Accessibility"
+      ],
+      "affiliation_ko": "",
+      "affiliation_en": "",
+      "thesis_ko": "",
+      "thesis_en": "",
+      "photo": "images/people/liu-xinyi.jpg"
     },
     {
-      "id": "alumni",
-      "title": "Lab Alumni",
-      "people": [
-        {
-          "name": "Zhang, Wenzhuo",
-          "name_ko": "장문탁",
-          "role": "Master's Degree in Landscape Urbanism",
-          "email": "wenzhuozhang911@gmail.com",
-          "interests": ["Urban Regeneration", "Ecological Landscape Planning"],
-          "photo": "images/people/zhang-wenzhuo.jpg"
-        },
-        {
-          "name": "Hwang, Soohyun",
-          "name_ko": "황수현",
-          "role": "Master's Degree in Landscape Urbanism",
-          "email": "",
-          "interests": [],
-          "photo": ""
-        }
-      ]
+      "group": "student",
+      "school": "gsus",
+      "name_ko": "김효준",
+      "name_en": "Kim, Hyojun",
+      "position": "박사수료",
+      "employment": "파트타임",
+      "admitted": "2021-03",
+      "graduated": "",
+      "email": "aro08@seoul.go.kr",
+      "interests_ko": [
+        "도시수목 관리"
+      ],
+      "interests_en": [
+        "Urban Tree Management"
+      ],
+      "affiliation_ko": "서울대공원·팀장",
+      "affiliation_en": "Team Leader, Seoul Grand Park",
+      "thesis_ko": "",
+      "thesis_en": "",
+      "photo": "images/people/kim-hyojun.jpg"
+    },
+    {
+      "group": "student",
+      "school": "gsus",
+      "name_ko": "최철민",
+      "name_en": "Choi, Chulmin",
+      "position": "박사수료",
+      "employment": "파트타임",
+      "admitted": "2021-03",
+      "graduated": "",
+      "email": "cm83@naver.com",
+      "interests_ko": [
+        "도시재생",
+        "지역계획",
+        "탄소중립도시",
+        "도시경관"
+      ],
+      "interests_en": [
+        "Urban Regeneration",
+        "Regional Planning",
+        "Carbon Neutral City",
+        "Urban Landscape"
+      ],
+      "affiliation_ko": "(주)어바너스 대표",
+      "affiliation_en": "CEO, rUbanUs Inc.",
+      "thesis_ko": "",
+      "thesis_en": "",
+      "photo": "images/people/choi-chulmin.jpg"
+    },
+    {
+      "group": "student",
+      "school": "gsus",
+      "name_ko": "하용훈",
+      "name_en": "Ha, Yonghoon",
+      "position": "박사수료",
+      "employment": "파트타임",
+      "admitted": "2021-03",
+      "graduated": "",
+      "email": "savetree@savetree.co.kr",
+      "interests_ko": [
+        "디지털 트리 트윈",
+        "자연기반해법(NBS)·종합병해충관리(IPM) 기반 관리",
+        "스마트시티·그린인프라 정책"
+      ],
+      "interests_en": [
+        "Digital Tree Twin",
+        "NBS & IPM-based Management",
+        "Smart City & Green Infrastructure Policy"
+      ],
+      "affiliation_ko": "(주)세이브트리 대표",
+      "affiliation_en": "CEO, SAVETREE Inc.",
+      "thesis_ko": "",
+      "thesis_en": "",
+      "photo": "images/people/ha-yonghoon.jpg"
+    },
+    {
+      "group": "student",
+      "school": "gsus",
+      "name_ko": "장은서",
+      "name_en": "Jang, Eunseo",
+      "position": "석사과정",
+      "employment": "풀타임",
+      "admitted": "2024-09",
+      "graduated": "",
+      "email": "jang000es@gmail.com",
+      "interests_ko": [
+        "도시재생",
+        "도시 정주성"
+      ],
+      "interests_en": [
+        "Urban Regeneration",
+        "Urban Livability"
+      ],
+      "affiliation_ko": "",
+      "affiliation_en": "",
+      "thesis_ko": "",
+      "thesis_en": "",
+      "photo": "images/people/jang-eunseo.jpg"
+    },
+    {
+      "group": "student",
+      "school": "gsus",
+      "name_ko": "황예진",
+      "name_en": "Hwang, Yejin",
+      "position": "석사과정",
+      "employment": "풀타임",
+      "admitted": "2025-03",
+      "graduated": "",
+      "email": "jlhyj015@hanyang.ac.kr",
+      "interests_ko": [
+        "고령친화도시",
+        "건강도시",
+        "도시 기후 변화 적응"
+      ],
+      "interests_en": [
+        "Age-friendly City",
+        "Healthy City",
+        "Urban Climate Change Adaptation"
+      ],
+      "affiliation_ko": "",
+      "affiliation_en": "",
+      "thesis_ko": "",
+      "thesis_en": "",
+      "photo": "images/people/hwang-yejin.jpg"
+    },
+    {
+      "group": "student",
+      "school": "gsus",
+      "name_ko": "양안개",
+      "name_en": "Yang, Yankai",
+      "position": "석사과정",
+      "employment": "풀타임",
+      "admitted": "2025-09",
+      "graduated": "",
+      "email": "yangheihei@naver.com",
+      "interests_ko": [
+        "건강도시",
+        "기후변화",
+        "도시공원"
+      ],
+      "interests_en": [
+        "Healthy City",
+        "Climate Change",
+        "Urban Park"
+      ],
+      "affiliation_ko": "",
+      "affiliation_en": "",
+      "thesis_ko": "",
+      "thesis_en": "",
+      "photo": "images/people/yang-yankai.jpg"
+    },
+    {
+      "group": "student",
+      "school": "gsus",
+      "name_ko": "변경민",
+      "name_en": "Byun, Kyungmin",
+      "position": "석사과정",
+      "employment": "풀타임",
+      "admitted": "2026-03",
+      "graduated": "",
+      "email": "be_flowery@naver.com",
+      "interests_ko": [
+        "도시회복력",
+        "고령친화도시",
+        "지속가능한도시"
+      ],
+      "interests_en": [
+        "Urban Resilience",
+        "Age-friendly City",
+        "Sustainable City"
+      ],
+      "affiliation_ko": "",
+      "affiliation_en": "",
+      "thesis_ko": "",
+      "thesis_en": "",
+      "photo": "images/people/byun-kyungmin.jpg"
+    },
+    {
+      "group": "alumni",
+      "school": "gsus",
+      "name_ko": "야오루",
+      "name_en": "Yao, Lu",
+      "position": "석사졸업",
+      "employment": "",
+      "admitted": "2025-03",
+      "graduated": "2027-02",
+      "email": "lu0109240620@163.com",
+      "interests_ko": [
+        "도시경관",
+        "건강도시"
+      ],
+      "interests_en": [
+        "Urban Landscape",
+        "Healthy City"
+      ],
+      "affiliation_ko": "",
+      "affiliation_en": "",
+      "thesis_ko": "광저우시 도시공원의 범죄 공간분포와 공원 유형 및 주변 건조환경 특성의 관계 분석",
+      "thesis_en": "Crime Spatial Distribution, Park Types, and Surrounding Built Environment Characteristics in Urban Parks of Guangzhou, China",
+      "photo": "images/people/yao-lu.jpg"
+    },
+    {
+      "group": "alumni",
+      "school": "gsus",
+      "name_ko": "낭함예",
+      "name_en": "Lang, Xianyi",
+      "position": "석사졸업",
+      "employment": "",
+      "admitted": "2024-09",
+      "graduated": "2026-08",
+      "email": "langxianyikr@163.com",
+      "interests_ko": [
+        "도시공원",
+        "건강도시",
+        "조경설계"
+      ],
+      "interests_en": [
+        "Urban Park",
+        "Healthy City",
+        "Landscape Design"
+      ],
+      "affiliation_ko": "",
+      "affiliation_en": "",
+      "thesis_ko": "소득수준에 따른 도시공원 특성과 주관적 건강수준의 관계 분석: 베이징 대상으로",
+      "thesis_en": "Income-Based Differences in the Association Between Urban Park Characteristics and Self-Rated Health: Evidence from Beijing",
+      "photo": "images/people/lang-xianyi.jpg"
+    },
+    {
+      "group": "alumni",
+      "school": "gsus",
+      "name_ko": "이찬솔",
+      "name_en": "Lee, Chansol",
+      "position": "석사졸업",
+      "employment": "",
+      "admitted": "2024-09",
+      "graduated": "2026-08",
+      "email": "dl0995@naver.com",
+      "interests_ko": [
+        "도시경관",
+        "건강도시"
+      ],
+      "interests_en": [
+        "Urban Landscape",
+        "Healthy City"
+      ],
+      "affiliation_ko": "",
+      "affiliation_en": "",
+      "thesis_ko": "도시 녹지 공간과 사회적 자본이 청년 1인가구의 정신건강에 미치는 영향",
+      "thesis_en": "The Impact of Urban Green Spaces and Social Capital on the Mental Health of Young Single-Person Households",
+      "photo": "images/people/lee-chansol.jpg"
+    },
+    {
+      "group": "alumni",
+      "school": "gsus",
+      "name_ko": "황수현",
+      "name_en": "Hwang, Soohyun",
+      "position": "석사졸업",
+      "employment": "",
+      "admitted": "2023-03",
+      "graduated": "2026-08",
+      "email": "katam@naver.com",
+      "interests_ko": [
+        "그린인프라",
+        "탄소중립도시"
+      ],
+      "interests_en": [
+        "GreenInfra",
+        "carbon-neutral city"
+      ],
+      "affiliation_ko": "한국수자원공사",
+      "affiliation_en": "K-water",
+      "thesis_ko": "탄소중립도시 조성을 위한 그린인프라 사업 발전방안 연구: 스마트 그린도시 사업 분석을 중심으로",
+      "thesis_en": "Strategies for Improving Green Infrastructure toward Carbon-Neutral Cities: An Analysis of Smart Green City Projects in Korea",
+      "photo": "images/people/hwang-soohyun.jpg"
+    },
+    {
+      "group": "alumni",
+      "school": "gsus",
+      "name_ko": "장문탁",
+      "name_en": "Zhang, Wenzhuo",
+      "position": "석사졸업",
+      "employment": "",
+      "admitted": "2024-04",
+      "graduated": "2026-02",
+      "email": "wenzhuozhang911@gmail.com",
+      "interests_ko": [
+        "도시재생",
+        "생태경관계획"
+      ],
+      "interests_en": [
+        "Urban Regeneration",
+        "Ecological Landscape Planning"
+      ],
+      "affiliation_ko": "",
+      "affiliation_en": "",
+      "thesis_ko": "",
+      "thesis_en": "",
+      "photo": "images/people/zhang-wenzhuo.jpg"
+    },
+    {
+      "group": "alumni",
+      "school": "gsen",
+      "name_ko": "김아리",
+      "name_en": "Kim, Ari",
+      "position": "석사졸업",
+      "employment": "",
+      "admitted": "2023-03",
+      "graduated": "2025-08",
+      "email": "",
+      "interests_ko": [],
+      "interests_en": [],
+      "affiliation_ko": "국민연금공단 주임",
+      "affiliation_en": "",
+      "thesis_ko": "수목의 종류 및 배치유형에 따른 잔디형 공원의 열쾌적성 분석 연구 : ENVI-met 시뮬레이션을 활용한 서울숲 가족마당 사례 연구",
+      "thesis_en": "Thermal Comfort Analysis of a Grass-type Park by Tree Species and Arrangement Patterns: A Case Study of Seoul Forest Family Yard Using ENVI-met Simulation",
+      "photo": ""
+    },
+    {
+      "group": "alumni",
+      "school": "gsen",
+      "name_ko": "정인철",
+      "name_en": "Jung, In Chul",
+      "position": "석사졸업",
+      "employment": "",
+      "admitted": "2022-09",
+      "graduated": "2025-08",
+      "email": "",
+      "interests_ko": [],
+      "interests_en": [],
+      "affiliation_ko": "㈜윤토 상무",
+      "affiliation_en": "",
+      "thesis_ko": "생태공원의 이용 경험 평가를 통한 사회적 기능 향상 방안 연구 : 갯골생태공원과 소래습지생태공원을 대상으로",
+      "thesis_en": "Enhancing Social Functions of Ecological Parks through User Experience Assessment : Based on Gaetgol and Sorae Ecological Parks",
+      "photo": ""
+    },
+    {
+      "group": "alumni",
+      "school": "gsen",
+      "name_ko": "강병근",
+      "name_en": "Kang, Byeong Geun",
+      "position": "석사졸업",
+      "employment": "",
+      "admitted": "2023-09",
+      "graduated": "2026-02",
+      "email": "",
+      "interests_ko": [],
+      "interests_en": [],
+      "affiliation_ko": "㈜이에스건설 과장",
+      "affiliation_en": "",
+      "thesis_ko": "공공 건축물 내 실내 벽면 녹화가 이용자의 정서에 미치는 영향 : 공간 경험 방식 차이를 중심으로",
+      "thesis_en": "Effects of Indoor Green Walls in Public Buildings on the Emotional Responses of Users : Focusing on Differences in Spatial Experiences",
+      "photo": ""
+    },
+    {
+      "group": "alumni",
+      "school": "gsen",
+      "name_ko": "김경현",
+      "name_en": "Kim, Kyung Hyun",
+      "position": "석사졸업",
+      "employment": "",
+      "admitted": "2023-09",
+      "graduated": "2026-02",
+      "email": "",
+      "interests_ko": [],
+      "interests_en": [],
+      "affiliation_ko": "한국중부발전㈜ 주임",
+      "affiliation_en": "",
+      "thesis_ko": "특수 산업단지 근로자의 조경환경 인식이 근무환경 만족도에 미치는 영향 : ㈜한국중부발전 보령발전본부와 신보령발전본부를 중심으로",
+      "thesis_en": "Impact of Landscape Perception on Work Environment Satisfaction in a Specialized Industrial Complex : A Case Study of the Boryeong and Shin-Boryeong Power Plants of Korea Midland Power Co., Ltd.",
+      "photo": ""
+    },
+    {
+      "group": "alumni",
+      "school": "gsen",
+      "name_ko": "김남만",
+      "name_en": "Kim, Nam Man",
+      "position": "석사졸업",
+      "employment": "",
+      "admitted": "2023-03",
+      "graduated": "2026-02",
+      "email": "",
+      "interests_ko": [],
+      "interests_en": [],
+      "affiliation_ko": "㈜선진엔지니어링종합건축사사무소 이사",
+      "affiliation_en": "",
+      "thesis_ko": "공공주도형 녹지관리사업에서의 시민참여 인식 연구 : 서울시 시민정원사를 중심으로",
+      "thesis_en": "Perceptions of Citizen Participation in Public-Led Urban Green Space Management: Focusing on the Seoul Citizen Gardener Program",
+      "photo": ""
+    },
+    {
+      "group": "alumni",
+      "school": "gsen",
+      "name_ko": "김우철",
+      "name_en": "Kim, Woo Cheol",
+      "position": "석사졸업",
+      "employment": "",
+      "admitted": "2023-09",
+      "graduated": "2026-02",
+      "email": "",
+      "interests_ko": [],
+      "interests_en": [],
+      "affiliation_ko": "건축사사무소 예감 대표",
+      "affiliation_en": "",
+      "thesis_ko": "계획 행동이론에 기반한 단독주택 건축주의 조경 인식과 실행 결정요인 연구 : 전북혁신도시 사례를 중심으로",
+      "thesis_en": "Determinants of Homeowners' Landscape Perceptions and Implementation Decisions in Single-Family Housing Based on the Theory of Planned Behavior : The Case of Jeonbuk Innovation City",
+      "photo": ""
+    },
+    {
+      "group": "alumni",
+      "school": "gsen",
+      "name_ko": "박신후",
+      "name_en": "Park, Sin Hoo",
+      "position": "석사졸업",
+      "employment": "",
+      "admitted": "2023-09",
+      "graduated": "2026-02",
+      "email": "",
+      "interests_ko": [],
+      "interests_en": [],
+      "affiliation_ko": "두산건설 대리",
+      "affiliation_en": "",
+      "thesis_ko": "공동주택 녹지구조의 저층세대 이용만족도 및 개선방안 연구 : 대단지 공동주택 중심으로",
+      "thesis_en": "Green Space Structure and User Satisfaction of Low-Floor Households in Multi-Family Housing : Implications for Improvement in Large-Scale Apartment Complexes",
+      "photo": ""
+    },
+    {
+      "group": "alumni",
+      "school": "gsen",
+      "name_ko": "위혜린",
+      "name_en": "Wi, Hye Rin",
+      "position": "석사졸업",
+      "employment": "",
+      "admitted": "2023-09",
+      "graduated": "2026-02",
+      "email": "",
+      "interests_ko": [],
+      "interests_en": [],
+      "affiliation_ko": "",
+      "affiliation_en": "",
+      "thesis_ko": "도시 대학 캠퍼스의 시각적 경관 구성요소가 대학생의 심리적 회복감에 미치는 영향 : 한양대학교 서울캠퍼스 가로이미지 분석을 중심으로",
+      "thesis_en": "Effects of Visual Landscape Components on University Students' Psychological Restoration in an Urban University Campus : Focusing on Street View Images of Hanyang University, Seoul Campus",
+      "photo": ""
+    },
+    {
+      "group": "alumni",
+      "school": "gsen",
+      "name_ko": "이윤우",
+      "name_en": "Lee, Yoon Woo",
+      "position": "석사졸업",
+      "employment": "",
+      "admitted": "2023-03",
+      "graduated": "2026-02",
+      "email": "",
+      "interests_ko": [],
+      "interests_en": [],
+      "affiliation_ko": "㈜도화엔지니어링 부장",
+      "affiliation_en": "",
+      "thesis_ko": "동물복지 향상을 위한 국내 동물원의 조성기준 개선방안 연구",
+      "thesis_en": "A Study on Improving Design Standards for Korean Zoos to Enhance Animal Welfare",
+      "photo": ""
+    },
+    {
+      "group": "alumni",
+      "school": "gsen",
+      "name_ko": "김재우",
+      "name_en": "Kim, Jae Woo",
+      "position": "석사졸업",
+      "employment": "",
+      "admitted": "2024-03",
+      "graduated": "2026-08",
+      "email": "",
+      "interests_ko": [],
+      "interests_en": [],
+      "affiliation_ko": "㈜도광 부장",
+      "affiliation_en": "",
+      "thesis_ko": "절토부 리핑암 비탈면에서 기존 단층뿜어붙이기 공법과 2층뿜어붙이기 공법의 식생 특성 비교연구",
+      "thesis_en": "A Comparative Analysis of Vegetation Characteristics between Conventional Vegetation Base Spraying and Two-Layer Spraying Methods on Ripping Rock Cut Slopes",
+      "photo": ""
+    },
+    {
+      "group": "alumni",
+      "school": "gsen",
+      "name_ko": "김혜원",
+      "name_en": "Kim, Hye Won",
+      "position": "석사졸업",
+      "employment": "",
+      "admitted": "2024-03",
+      "graduated": "2026-08",
+      "email": "",
+      "interests_ko": [],
+      "interests_en": [],
+      "affiliation_ko": "",
+      "affiliation_en": "",
+      "thesis_ko": "도로비탈면 녹화공사의 하자현상 및 발생원인에 대한 시공전문가 인식 분석 : 식생기반재뿜어붙이기 공법을 대상으로",
+      "thesis_en": "Analysis of Construction Experts' Perceptions of Defect Types and Causes in Road Slope Revegetation Works : Focusing on the Vegetation Base Material Spraying Method",
+      "photo": ""
+    },
+    {
+      "group": "alumni",
+      "school": "gsen",
+      "name_ko": "여용성",
+      "name_en": "Yeo, Yong Seong",
+      "position": "석사졸업",
+      "employment": "",
+      "admitted": "2024-03",
+      "graduated": "2026-08",
+      "email": "",
+      "interests_ko": [],
+      "interests_en": [],
+      "affiliation_ko": "㈜어네스트 주임",
+      "affiliation_en": "",
+      "thesis_ko": "서울 상권영역의 온라인 플랫폼 기반 상권 특성과 연령대별 유동인구의 관계",
+      "thesis_en": "The Relationship between Online Platform-Based Commercial District Characteristics and Age-Specific Floating Population in Seoul Commercial Areas",
+      "photo": ""
+    },
+    {
+      "group": "alumni",
+      "school": "gsen",
+      "name_ko": "임준호",
+      "name_en": "Im, Jun Ho",
+      "position": "석사졸업",
+      "employment": "",
+      "admitted": "2024-03",
+      "graduated": "2026-08",
+      "email": "",
+      "interests_ko": [],
+      "interests_en": [],
+      "affiliation_ko": "주식회사 태아 대표",
+      "affiliation_en": "",
+      "thesis_ko": "서울시 도시공원 지능형 CCTV 도입이 공원관리 업무 변화와 운영상의 한계 : 관리자 인식을 중심으로",
+      "thesis_en": "Changes in Park Management Work and Operational Limitations with the Adoption of Intelligent CCTV in Seoul Urban Parks: Focusing on Park Managers' Perceptions",
+      "photo": ""
+    },
+    {
+      "group": "student",
+      "school": "gsen",
+      "name_ko": "송형구",
+      "name_en": "Song, Hyung Gu",
+      "position": "석사과정",
+      "employment": "",
+      "admitted": "2024-09",
+      "graduated": "2027-02",
+      "email": "",
+      "interests_ko": [],
+      "interests_en": [],
+      "affiliation_ko": "자이에스앤디㈜ 책임",
+      "affiliation_en": "",
+      "thesis_ko": "공동주택 조경공종 근로자의 조직공정성과 안전사고 신고의사 분석: 한국인·중국인 근로자를 중심으로",
+      "thesis_en": "",
+      "photo": ""
+    },
+    {
+      "group": "student",
+      "school": "gsen",
+      "name_ko": "장지웅",
+      "name_en": "",
+      "position": "석사과정",
+      "employment": "",
+      "admitted": "2024-09",
+      "graduated": "2027-02",
+      "email": "",
+      "interests_ko": [],
+      "interests_en": [],
+      "affiliation_ko": "㈜반도건설 사원",
+      "affiliation_en": "",
+      "thesis_ko": "",
+      "thesis_en": "",
+      "photo": ""
     }
   ]
 }

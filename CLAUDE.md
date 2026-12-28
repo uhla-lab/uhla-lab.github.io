@@ -11,26 +11,45 @@ Read this file first in every session that edits this repository.
 ## Where content lives (edit data, not code)
 | Content | File |
 |---|---|
-| Lab name, address, email, links (Scholar, Instagram, Lab-diary) | `data/site.json` |
-| Members, affiliates, alumni | `data/people.json` |
-| Research projects | `data/projects.json` |
-| About page text + research areas | `index.html` |
-| Header/footer/navigation | `js/main.js` (`NAV` array) |
+| Lab name, contact, logo, language setting, footer links (shortcuts, related sites) | `data/site.json` |
+| Home: intro text + research areas | `data/home.json` |
+| Members, students, alumni (both graduate schools) | `data/people.json` |
+| School names / program names (KO→EN) used on the People page | `data/labels.json` |
+| Projects | `data/projects.json` |
+| Publications | `data/publications.json` |
+| News | `data/news.json` |
+| Recruiting page (모집안내) | `data/join.json` |
+| Pages CMS form definitions | `.pages.yml` |
+| Member spreadsheet → `people.json` converter | `tools/xlsx_to_people.py` |
+| Header/footer/navigation, UI strings (KO/EN) | `js/main.js` (`NAV`, `UI`) |
 | Design (colors, fonts, spacing) | `css/style.css` |
+
+Menu: 구성원 · 프로젝트 · 논문 · 소식 · 모집안내 (logo = 홈). `research.html` and `contact.html` are redirects only.
+
+## Language (KO first, EN later)
+- Every text field is a pair: `xxx_ko` / `xxx_en`. Korean is required; English may be empty (Korean is shown instead).
+- The KO/EN toggle appears when `"en"` is added to `languages` in `data/site.json`.
+- To build the English version: fill every empty `_en` field by translating the `_ko` field (keep names, paper titles, grant numbers as-is), open a PR for review, then add `"en"` to `languages`.
+- When editing a `_ko` field, update the matching `_en` field if it is already filled.
+
+## How content gets updated
+- **Pages CMS** (app.pagescms.org): the owner/lab admin edit content through forms; each save commits directly to `main`. This is allowed for content in `data/*.json` and `images/`.
+- **Every field in a data file must be declared in `.pages.yml`**, otherwise Pages CMS may drop it on save. When adding a JSON key, add the field to `.pages.yml` in the same change.
+- **Member spreadsheet**: `python3 tools/xlsx_to_people.py <file.xlsx>` rebuilds `data/people.json` (keeps links/bio/photo already in the JSON). Rules are in the spreadsheet's '관리자용 규칙' tab.
 
 ## Rules
 1. Content changes go into `data/*.json` whenever possible. Do not hard-code people or projects in HTML.
 2. Keep the site dependency-free: no build step, no frameworks, no npm. Must work on GitHub Pages as-is.
-3. Design: neutral palette + one accent color (`--accent` green). Body text max ~820px wide. Generous whitespace.
+3. Design (chosen 2026-12): near-black green (`--dark`) header/hero/footer with mint accent (`--mint`) on dark, white content with deep green accent (`--accent`) on light. Home hero = lab name (large) + intro + text links, research areas in a row underneath; no background pattern. Avoid template clichés: no rounded cards/pill buttons, no decorative bullets/slashes before headings, no grid overlays, no lab-size statistics. Pretendard for text, JetBrains Mono only for numbers/dates. Body text max ~820px wide. Mobile: body 15px, h1 28–30px.
 4. Images: compress before adding (max 1600px wide; people photos ~600px, JPG/WebP, < 300 KB). Store under `images/`. People photos: `images/people/<family>-<given>.jpg`.
 5. Do NOT commit PDFs, raw data, videos, or large files. Link to DOI / Google Drive / Zenodo / YouTube instead.
 6. Repository is PUBLIC. Never add private info: unpublished manuscripts, grant documents, passwords/keys, personal phone numbers.
 7. Paper figures: only use images the lab owns or that are openly licensed (e.g., CC-BY), with a source caption.
 8. Moving a student to alumni: move the entry from `members` to `alumni` in `data/people.json` and update `role` to the degree earned.
-9. Every change: work on a branch, open a PR with a short Korean summary of what changed, and add a line to `CHANGELOG.md`.
-10. Test before PR: all JSON must parse (`python3 -m json.tool data/*.json`), and pages must render without console errors.
+9. Code/design changes (and Claude's changes): work on a branch, open a PR with a short Korean summary of what changed, and add a line to `CHANGELOG.md`. Routine content edits made in Pages CMS may go straight to `main`.
+10. Test before PR: all JSON must parse (`for f in data/*.json; do python3 -m json.tool "$f" >/dev/null || echo "$f"; done`), and pages must render without console errors.
+11. Check the external links in `data/site.json` once per semester (department pages change their URLs).
 
 ## Planned next steps (owner's roadmap)
-- Phase 2: Redesign Research page by theme (An Lab style: theme → description EN/KO → Key papers → figure + caption).
-- Add Publications page driven by `data/publications.json`.
-- Possibly add News page.
+- Phase 1 (done 2026-12): Korean site, new menu, Pages CMS, member converter.
+- Phase 2: English version (translate `_en` fields, enable toggle); 강의 (Courses) page; more shortcuts (Instagram, LinkedIn); Research/Projects by theme with figures (An Lab style: theme → description → key papers → figure + caption).

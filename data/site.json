@@ -1,13 +1,57 @@
 {
-  "lab_name": "Urban Health & Landscape Analytics Laboratory",
   "lab_short": "UHLA Lab",
-  "affiliation": "Graduate School of Urban Studies, Hanyang University",
+  "lab_name": "Urban Health & Landscape Analytics Laboratory",
+  "logo": "",
   "affiliation_ko": "한양대학교 도시대학원",
+  "affiliation_en": "Graduate School of Urban Studies, Hanyang University",
+  "languages": [
+    "ko"
+  ],
+  "default_language": "ko",
   "email": "dachoi@hanyang.ac.kr",
-  "phone": "(+82) 02-2220-0275",
-  "address_en": "Room 619, New Materials Engineering Building, Hanyang University, 222 Wangsimni-ro, Seongdong-gu, Seoul, 04763 Republic of Korea",
-  "address_ko": "서울시 성동구 왕십리로 222 한양대학교 신소재공학관 619호 (우: 04763)",
-  "instagram": "uhla_lab",
-  "scholar": "https://scholar.google.com/citations?user=wP8FeXIAAAAJ&hl=en",
-  "lab_diary": "https://www.notion.so/2478a91a0e788077b817d5fe5149907f?v=2478a91a0e788028aa97000c83e17569&pvs=13"
+  "phone": "02-2220-0275",
+  "phone_intl": "+82-2-2220-0275",
+  "address_ko": "(04763) 서울시 성동구 왕십리로 222 한양대학교 신소재공학관 619호",
+  "address_en": "Room 619, New Materials Engineering Building, Hanyang University, 222 Wangsimni-ro, Seongdong-gu, Seoul 04763, Republic of Korea",
+  "map_links": [
+    {
+      "label_ko": "네이버 지도",
+      "label_en": "Naver Map",
+      "url": "https://map.naver.com/p/search/%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90%20%EC%8B%A0%EC%86%8C%EC%9E%AC%EA%B3%B5%ED%95%99%EA%B4%80"
+    },
+    {
+      "label_ko": "구글 지도",
+      "label_en": "Google Maps",
+      "url": "https://www.google.com/maps/search/?api=1&query=Hanyang+University+New+Materials+Engineering+Building"
+    }
+  ],
+  "shortcuts": [
+    {
+      "label_ko": "Google Scholar",
+      "label_en": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=wP8FeXIAAAAJ&hl=en"
+    }
+  ],
+  "related": [
+    {
+      "label_ko": "한양대학교 도시대학원 랜드스케이프어바니즘",
+      "label_en": "Landscape Urbanism, Graduate School of Urban Studies",
+      "url": "https://gsus.hanyang.ac.kr/front/infoGraduate/profGroup/metropolis?gb=1"
+    },
+    {
+      "label_ko": "한양대학교 공학대학원 조경생태복원",
+      "label_en": "Landscape & Ecological Restoration, Graduate School of Engineering",
+      "url": "http://gsen.hanyang.ac.kr/major/mj02.php?ptype=view&catcode=111400&prdcode=1602030009"
+    },
+    {
+      "label_ko": "한양대 조경동문회",
+      "label_en": "Hanyang Landscape Alumni Association",
+      "url": "https://ecola.kr/"
+    },
+    {
+      "label_ko": "한양대 조경동문 카페",
+      "label_en": "Hanyang Landscape Alumni Café (Naver)",
+      "url": "https://cafe.naver.com/hyecola"
+    }
+  ]
 }

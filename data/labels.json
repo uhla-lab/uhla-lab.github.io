@@ -1,0 +1,26 @@
+{
+  "schools": {
+    "gsus": {
+      "ko": "도시대학원 랜드스케이프어바니즘",
+      "en": "Landscape Urbanism, Graduate School of Urban Studies"
+    },
+    "gsen": {
+      "ko": "공학대학원 조경생태복원",
+      "en": "Landscape & Ecological Restoration, Graduate School of Engineering"
+    }
+  },
+  "positions": {
+    "조교수": "Assistant Professor",
+    "박사후연구원": "Postdoctoral Researcher",
+    "박사과정": "Ph.D. Student",
+    "박사수료": "Ph.D. Candidate",
+    "석박통합과정": "Integrated M.S.–Ph.D. Student",
+    "석사과정": "Master's Student",
+    "박사졸업": "Ph.D.",
+    "석사졸업": "Master's Degree"
+  },
+  "employment": {
+    "풀타임": "Full-time",
+    "파트타임": "Part-time"
+  }
+}
