@@ -1,20 +1,22 @@
 @import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css");
 @import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap");
 
-/* UHLA Lab — "Analytics" design: near-black green + mint on dark, deep green on light.
+/* UHLA Lab — colors from the lab logo: graphite + logo teal on dark, deep teal on light.
    Numbers and dates use a monospace font; everything else uses Pretendard. */
 :root {
-  --ink: #121816;
-  --muted: #5d6763;
-  --line: #e3e7e5;
+  --ink: #16191b;
+  --muted: #5f6468;
+  --line: #e4e6e8;
   --bg: #ffffff;
-  --soft: #f3f6f4;
-  --accent: #11875a;      /* green on light backgrounds */
-  --dark: #0c1311;        /* header, hero, footer */
-  --dark-line: #24312c;
-  --on-dark: #e9efec;
-  --on-dark-muted: #9fb0a8;
-  --mint: #7ee2a8;        /* accent on dark backgrounds */
+  --soft: #f4f5f6;
+  --accent: #00837c;      /* logo teal, darkened for text on light backgrounds */
+  --teal: #00a79e;        /* logo teal */
+  --gray: #a7a9ac;        /* logo gray */
+  --dark: #121516;        /* header, hero, footer */
+  --dark-line: #2b3033;
+  --on-dark: #eceeef;
+  --on-dark-muted: #a7a9ac;
+  --mint: #00a79e;        /* logo teal: accent on dark backgrounds */
   --maxw: 1120px;
   --textw: 820px;
   --font: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
@@ -48,7 +50,7 @@ img { max-width: 100%; display: block; }
 .header-inner .brand { margin-right: auto; }
 .brand { display: flex; align-items: center; gap: 10px; color: var(--on-dark); font-weight: 800; letter-spacing: .01em; font-size: 18px; }
 .brand:hover { text-decoration: none; }
-.brand img { height: 36px; width: auto; }
+.brand img { height: 34px; width: auto; }
 .brand img + .brand-text { display: none; }
 .nav { display: flex; align-items: center; gap: 28px; }
 .nav a { color: var(--on-dark); font-size: 15px; font-weight: 500; }
@@ -57,7 +59,7 @@ img { max-width: 100%; display: block; }
 .nav-item { position: relative; height: 68px; display: flex; align-items: center; }
 .nav-item .sub { display: none; position: absolute; top: 68px; left: -18px; min-width: 150px; background: var(--dark); border: 1px solid var(--dark-line); border-top: 0; padding: 6px 0; z-index: 20; }
 .nav-item:hover .sub, .nav-item:focus-within .sub { display: block; }
-.nav-item .sub a { display: block; padding: 9px 18px; font-size: 14px; white-space: nowrap; color: #c9d6d0; }
+.nav-item .sub a { display: block; padding: 9px 18px; font-size: 14px; white-space: nowrap; color: #cfd2d4; }
 .nav-item .sub a:hover { color: var(--mint); }
 .nav-toggle { display: none; background: none; border: 0; font-size: 22px; cursor: pointer; color: var(--on-dark); }
 .header-tools { display: flex; align-items: center; gap: 16px; margin-left: 32px; }
@@ -82,7 +84,7 @@ h1 + .block { margin-top: 32px; }
 .btn { display: inline-block; border: 1px solid var(--ink); color: var(--ink); padding: 11px 20px; border-radius: 0; font-size: 15px; font-weight: 600; line-height: 1.4; }
 .btn:hover { background: var(--soft); text-decoration: none; }
 .btn.solid { background: var(--accent); border-color: var(--accent); color: #fff; }
-.btn.solid:hover { background: #0d6e49; }
+.btn.solid:hover { background: #006b65; }
 .more { margin-top: 16px; font-weight: 600; }
 .subhead { font-size: 16px; color: var(--muted); font-weight: 700; margin: 32px 0 16px; }
 .subhead:first-child { margin-top: 0; }
@@ -99,7 +101,7 @@ h1 + .block { margin-top: 32px; }
 .eyebrow { color: var(--on-dark-muted); font-weight: 500; font-size: 15px; margin: 0 0 18px; }
 .hero h1 { color: #fff; font-size: clamp(28px, 3.4vw, 44px); line-height: 1.08; letter-spacing: -0.035em; font-weight: 800; max-width: 1000px; margin-bottom: 28px; }
 .hero .accent { color: var(--mint); }
-.hero .lead { color: #b9c6c0; font-size: 18px; max-width: 720px; }
+.hero .lead { color: #c3c6c8; font-size: 18px; max-width: 720px; }
 .actions { display: flex; gap: 28px; flex-wrap: wrap; margin-top: 36px; }
 .hero .btn, .hero .btn.solid { background: none; border: 0; border-bottom: 1px solid var(--mint); padding: 0 0 2px; color: var(--on-dark); font-weight: 600; }
 .hero .btn::after { content: " →"; }
@@ -109,7 +111,7 @@ h1 + .block { margin-top: 32px; }
 .hero-index { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 24px; }
 .hero-index li { font-size: 14px; line-height: 1.55; }
 .hero-index .num { display: block; color: var(--mint); font-size: 12px; margin-bottom: 8px; }
-.hero-index a { color: #dfe9e4; }
+.hero-index a { color: #e2e4e5; }
 .hero-index a:hover { color: #fff; text-decoration: none; }
 
 /* Research areas (Projects page) */
@@ -124,7 +126,7 @@ h1 + .block { margin-top: 32px; }
 .cta h2 { margin: 0 0 6px; font-size: 22px; }
 .cta p { margin: 0; color: var(--muted); }
 .cta .btn.solid { background: var(--dark); border-color: var(--dark); color: #fff; }
-.cta .btn.solid:hover { background: #22302b; }
+.cta .btn.solid:hover { background: #2a2f33; }
 
 /* News */
 .news-list { border-top: 1px solid var(--line); max-width: 900px; }
@@ -141,7 +143,7 @@ h1 + .block { margin-top: 32px; }
 .photo { flex: 0 0 112px; }
 .photo img, .avatar { width: 112px; height: 136px; object-fit: cover; border-radius: 0; background: var(--soft); }
 .avatar { display: block; overflow: hidden; }
-.avatar svg { display: block; fill: #c9d1cd; }
+.avatar svg { display: block; fill: #cfd2d5; }
 .person h3 .sub { font-weight: 500; color: var(--muted); font-size: 15px; margin-left: 4px; }
 .role { margin: 0 0 6px; color: var(--accent); font-size: 14px; font-weight: 600; }
 .aff { margin: 0 0 6px; font-size: 15px; }
@@ -248,10 +250,11 @@ table.alumni { width: 100%; border-collapse: collapse; font-size: 15px; }
 .footer-grid { display: grid; grid-template-columns: 1.6fr 1fr 1.4fr; gap: 32px; }
 .footer-col { display: flex; flex-direction: column; gap: 4px; }
 .footer-title { font-weight: 700; margin-bottom: 6px; color: #fff; }
-#site-footer a { color: #d5e3dc; }
+.footer-logo { height: 64px; width: auto; margin: 0 0 16px; align-self: flex-start; }
+#site-footer a { color: #d6d9db; }
 #site-footer a:hover { color: var(--mint); }
-#site-footer .muted { color: #6f817a; }
-.copyright { margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--dark-line); color: #6f817a; font-size: 13px; }
+#site-footer .muted { color: #7c8185; }
+.copyright { margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--dark-line); color: #7c8185; font-size: 13px; }
 
 /* Responsive */
 @media (max-width: 900px) {

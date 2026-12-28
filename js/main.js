@@ -255,7 +255,7 @@ function renderFooter(site) {
   $("site-footer").innerHTML = `
     <div class="wrap footer-grid">
       <div class="footer-col">
-        <div class="footer-title">${esc(site.lab_short)}</div>
+        ${site.logo_footer ? `<img class="footer-logo" src="${esc(safeUrl(site.logo_footer))}" alt="${esc(site.lab_short)}">` : `<div class="footer-title">${esc(site.lab_short)}</div>`}
         <div>${esc(site.lab_name)}</div>
         <div>${esc(t(site, "affiliation"))}</div>
         <div class="muted">${esc(t(site, "address"))}</div>
