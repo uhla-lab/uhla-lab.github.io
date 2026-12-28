@@ -166,7 +166,7 @@ def main():
     old_by_name = {p.get("name_ko"): p for p in old.get("people", [])}
     for p in people:
         prev = old_by_name.get(p["name_ko"], {})
-        for key in ("links", "bio_ko", "bio_en"):
+        for key in ("links", "bio_ko", "bio_en", "thesis_keywords", "thesis_url"):
             if prev.get(key):
                 p[key] = prev[key]
         # 현 소속·직함: "소속, 직함" 형식. ㈜ → (주) 통일.

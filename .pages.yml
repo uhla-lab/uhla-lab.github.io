@@ -56,6 +56,8 @@ content:
           - { name: affiliation_en, label: Current affiliation (English), type: string }
           - { name: thesis_ko, label: 학위논문명, type: string }
           - { name: thesis_en, label: Thesis title (English), type: string }
+          - { name: thesis_keywords, label: "학위논문 키워드 (논문 페이지의 태그)", type: string, list: true }
+          - { name: thesis_url, label: "학위논문 원문 링크 (도서관·RISS, PDF 업로드 금지)", type: string }
           - { name: photo, label: "사진 (images/people/, 가로 600px 이하 JPG)", type: image }
           - { name: bio_ko, label: 소개(한글, 지도교수용), type: text }
           - { name: bio_en, label: Bio (English), type: text }
@@ -156,6 +158,8 @@ content:
     fields:
       - { name: intro_ko, label: 연구실 소개(한글), type: text }
       - { name: intro_en, label: Introduction (English), type: text }
+      - { name: about_ko, label: "연구실 소개 페이지 본문(한글) — 빈 줄=문단", type: text }
+      - { name: about_en, label: About page text (English), type: text }
       - name: research_areas
         label: 연구 분야
         type: object
@@ -165,6 +169,33 @@ content:
           - { name: title_en, label: Title (English), type: string }
           - { name: description_ko, label: 설명(한글, 선택), type: text }
           - { name: description_en, label: Description (English), type: text }
+
+  # ---------------- 지도교수 약력 ----------------
+  - name: professor
+    label: 지도교수 약력
+    type: file
+    path: data/professor.json
+    format: json
+    fields:
+      - { name: title_ko, label: 직함(한글), type: string }
+      - { name: title_en, label: Title (English), type: string }
+      - { name: field_ko, label: 전공(한글), type: string }
+      - { name: field_en, label: Field (English), type: string }
+      - name: sections
+        label: "약력 항목 (학력, 경력, 학회 활동 …) — 사진·이메일·링크는 '구성원'의 지도교수 항목에서 수정"
+        type: object
+        list: true
+        fields:
+          - { name: heading_ko, label: 제목(한글), type: string }
+          - { name: heading_en, label: Heading (English), type: string }
+          - name: items
+            label: 내용
+            type: object
+            list: true
+            fields:
+              - { name: period, label: "기간·연도 (예: 2024.9 –)", type: string }
+              - { name: text_ko, label: 내용(한글), type: text }
+              - { name: text_en, label: Text (English), type: text }
 
   # ---------------- 모집안내 ----------------
   - name: join

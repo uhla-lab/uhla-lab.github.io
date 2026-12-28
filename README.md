@@ -4,7 +4,7 @@ Urban Health & Landscape Analytics (UHLA) Laboratory, 한양대학교 도시대�
 → https://uhla-lab.github.io
 
 ## 메뉴 구성
-홈(로고) · 구성원 · 프로젝트 · 논문 · 소식 · 모집안내
+홈(로고) · 소개(연구실 소개·지도교수·오시는 길) · 구성원(연구원·졸업생) · 프로젝트 · 논문(학술지·학술대회·학위논문) · 소식 · 모집안내
 하단(모든 페이지): 연구실 연락처 · 바로가기(Google Scholar) · 관련 사이트
 
 ## 내용 수정하기
@@ -33,7 +33,7 @@ python3 tools/xlsx_to_people.py UHLA_구성원정보_웹사이트용.xlsx
 
 ## 파일 구조
 ```
-index.html, people.html, projects.html, publications.html, news.html, join.html   페이지 틀
+index.html, about.html, professor.html, contact.html, people.html, alumni.html, projects.html, publications.html, theses.html, news.html, join.html   페이지 틀
 research.html, contact.html   예전 주소 → 새 페이지로 이동
 data/site.json          연구실 이름·연락처·로고·언어·하단 링크
 data/home.json          홈 소개문·연구 분야
