@@ -97,9 +97,9 @@
           "text_en": "Member: KPA, UDIK, ACSP, APA, CELA, Academy of Urban Health"
         },
         {
-          "period": "심사",
-          "text_ko": "Journal of Urban Planning and Development",
-          "text_en": "Reviewer, Journal of Urban Planning and Development"
+          "period": "논문 심사",
+          "text_ko": "Cities · Landscape and Urban Planning · Sustainable Cities and Society · Transportation Research Part D · Journal of Transport & Health · International Journal of Urban Sciences · Journal of Urban Planning and Development · 국토계획 · 한국조경학회지 · 한국도시설계학회지 · 보건사회연구 · 토지주택연구 · 보건교육건강증진학회지",
+          "text_en": "Reviewer: Cities · Landscape and Urban Planning · Sustainable Cities and Society · Transportation Research Part D · Journal of Transport & Health · International Journal of Urban Sciences · Journal of Urban Planning and Development · Journal of Korea Planning Association · Journal of the Korean Institute of Landscape Architecture · Journal of the Urban Design Institute of Korea · Health and Social Welfare Review · Land and Housing Review · Korean Journal of Health Education and Promotion"
         }
       ]
     },
@@ -109,8 +109,8 @@
       "items": [
         {
           "period": "2026",
-          "text_ko": "한국도시설계학회 춘계학술대회 우수논문상",
-          "text_en": "Best Paper Award, Spring Conference of the Urban Design Institute of Korea"
+          "text_ko": "한국도시설계학회 2026 춘계학술대회 우수상 (도시 러닝 활동에서 내륙형·수변형 그린웨이의 역할; 송윤정, 최동아, 유흔이)",
+          "text_en": "Excellence Award, Spring Conference of the Urban Design Institute of Korea"
         },
         {
           "period": "2021",
@@ -134,8 +134,8 @@
       "heading_en": "Invited Talks",
       "items": [
         {
-          "period": "2026",
-          "text_ko": "중앙대학교 스마트도시설계연구실 공동 학술세미나 「Designing Activity-Friendly Greenways with Big Data」",
+          "period": "2026.6",
+          "text_ko": "중앙대학교 스마트도시설계연구실 공동 학술세미나 「Designing Activity-Friendly Greenways with Big Data: Insights from Web-Scraped Strava Running Segments」",
           "text_en": ""
         },
         {

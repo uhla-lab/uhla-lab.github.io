@@ -16,7 +16,7 @@ Read this file first in every session that edits this repository.
 | 지도교수 약력 (education, career, service, awards, talks); photo/email/links come from the PI entry in `people.json` | `data/professor.json` |
 | Members, students, alumni (both graduate schools) | `data/people.json` |
 | School names / program names (KO→EN) used on the People page | `data/labels.json` |
-| Projects: official project title, period, funding as `사업 공식명칭 [과제번호]` + `주관: 기관` (no amounts); descriptions are kept but not shown | `data/projects.json` |
+| Projects: official project title, period, funding as `사업 공식명칭 [과제번호]` (no amounts); `partners` = 공동연구 (PI marked `(연구책임자, …)`); `team_ko/en` = 연구팀 institutions for consortium grants (Korean names, `(주관)`); descriptions are kept but not shown | `data/projects.json` |
 | Publications: 학술지 (`type: journal`, `book`) and 학술대회 (`type: conference`) | `data/publications.json` |
 | 학위논문: thesis title, `thesis_keywords` (tags), `thesis_url` (Hanyang library page `https://library.hanyang.ac.kr/search/biblio-details/<id>`) on alumni entries | `data/people.json` |
 | News | `data/news.json` |
@@ -31,7 +31,8 @@ Menu (logo = 홈):
 - 구성원 ▾ 재학생 `people.html` · 졸업생 `alumni.html` (each with 도시대학원 / 공학대학원 tabs, `#gsus` / `#gsen`; alumni without photos)
 - Official names (keep the middle dot ·): 도시대학원 도시·지역개발경영학과 (전공: 랜드스케이프어바니즘전공, 도시재생설계전공), 공학대학원 조경·생태복원전공. Tab names/department lines and major translations live in `data/labels.json`; each person's `major` in `people.json` (empty = 랜드스케이프어바니즘전공 for 도시대학원; not shown for 공학대학원).
 - 프로젝트 `projects.html`
-- 논문 ▾ 학술지 `publications.html#journal` · 학술대회 `publications.html#conference` · 학위논문 `theses.html` (search + keyword tags, `#tag=…`)
+- 논문 및 저서 (EN: Publications) ▾ 학술지 `publications.html#journal` · 학술대회 `publications.html#conference` · 저서 및 북챕터 `publications.html#book` · 학위논문 `theses.html` (search + keyword tags, `#tag=…`). One list per tab, newest first (no year groups); Google Scholar button on 학술지 only.
+- Author lists: full lists exactly as in the original source (no "외"/et al.). In `authors`: PI in `**…**`, corresponding author `*` after the name, lab student advisee `†` after the name (e.g. `이찬솔†, **최동아***`). Korean venues use Korean names.
 - 소식 `news.html` · 모집안내 `join.html`
 - `research.html` redirects to `about.html`. Menu structure lives in `NAV` in `js/main.js`.
 - People without a photo get the same neutral silhouette; collect photos for everyone (students and current members).
