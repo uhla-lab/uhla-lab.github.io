@@ -33,8 +33,8 @@ content:
             type: select
             options:
               values:
-                - { value: gsus, label: 도시대학원 랜드스케이프어바니즘 }
-                - { value: gsen, label: 공학대학원 조경생태복원 }
+                - { value: gsus, label: 도시대학원 도시·지역개발경영학과 }
+                - { value: gsen, label: 공학대학원 조경·생태복원전공 }
           - { name: name_ko, label: 이름(한글), type: string }
           - { name: name_en, label: "Name (English) — 성, 이름", type: string }
           - name: position
@@ -42,6 +42,11 @@ content:
             type: select
             options:
               values: [조교수, 박사후연구원, 박사과정, 박사수료, 석박통합과정, 석사과정, 박사졸업, 석사졸업]
+          - name: major
+            label: "전공 (도시대학원만. 비우면 랜드스케이프어바니즘전공)"
+            type: select
+            options:
+              values: ["", 랜드스케이프어바니즘전공, 도시재생설계전공]
           - name: employment
             label: 근무형태
             type: select
@@ -57,7 +62,7 @@ content:
           - { name: thesis_ko, label: 학위논문명, type: string }
           - { name: thesis_en, label: Thesis title (English), type: string }
           - { name: thesis_keywords, label: "학위논문 키워드 (논문 페이지의 태그)", type: string, list: true }
-          - { name: thesis_url, label: "학위논문 원문 링크 (도서관·RISS, PDF 업로드 금지)", type: string }
+          - { name: thesis_url, label: "학위논문 링크 (한양대 학술정보관 상세페이지 주소, PDF 업로드 금지)", type: string }
           - { name: photo, label: "사진 (images/people/, 가로 600px 이하 JPG)", type: image }
           - { name: bio_ko, label: 소개(한글, 지도교수용), type: text }
           - { name: bio_en, label: Bio (English), type: text }
@@ -83,7 +88,7 @@ content:
         fields:
           - { name: title_ko, label: 제목(한글), type: string }
           - { name: title_en, label: Title (English), type: string }
-          - { name: years, label: "기간 (예: 2025–2026)", type: string }
+          - { name: years, label: "기간 (예: 2025.04–2026.03)", type: string }
           - name: status
             label: 상태
             type: select
@@ -94,7 +99,7 @@ content:
           - { name: description_ko, label: 설명(한글), type: text }
           - { name: description_en, label: Description (English), type: text }
           - { name: partners, label: 공동연구자 (이름 (소속)), type: string, list: true }
-          - { name: funding_ko, label: 지원(한글), type: string, list: true }
+          - { name: funding_ko, label: "지원 (사업 공식명칭 [과제번호], 주관기관)", type: string, list: true }
           - { name: funding_en, label: Funding (English), type: string, list: true }
           - { name: image, label: 대표 그림 (연구실 소유 또는 CC-BY), type: image }
           - { name: image_caption_ko, label: 그림 설명·출처(한글), type: string }

@@ -6,6 +6,7 @@
       "name_ko": "최동아",
       "name_en": "Choi, Dong-ah",
       "position": "조교수",
+      "major": "",
       "employment": "",
       "admitted": "",
       "graduated": "",
@@ -34,6 +35,7 @@
       "name_ko": "유흔이",
       "name_en": "Liu, Xinyi",
       "position": "박사과정",
+      "major": "",
       "employment": "풀타임",
       "admitted": "2026-03",
       "graduated": "",
@@ -60,6 +62,7 @@
       "name_ko": "김효준",
       "name_en": "Kim, Hyojun",
       "position": "박사수료",
+      "major": "",
       "employment": "파트타임",
       "admitted": "2021-03",
       "graduated": "",
@@ -82,6 +85,7 @@
       "name_ko": "최철민",
       "name_en": "Choi, Chulmin",
       "position": "박사수료",
+      "major": "",
       "employment": "파트타임",
       "admitted": "2021-03",
       "graduated": "",
@@ -110,6 +114,7 @@
       "name_ko": "하용훈",
       "name_en": "Ha, Yonghoon",
       "position": "박사수료",
+      "major": "",
       "employment": "파트타임",
       "admitted": "2021-03",
       "graduated": "",
@@ -136,6 +141,7 @@
       "name_ko": "장은서",
       "name_en": "Jang, Eunseo",
       "position": "석사과정",
+      "major": "",
       "employment": "풀타임",
       "admitted": "2024-09",
       "graduated": "",
@@ -160,6 +166,7 @@
       "name_ko": "황예진",
       "name_en": "Hwang, Yejin",
       "position": "석사과정",
+      "major": "",
       "employment": "풀타임",
       "admitted": "2025-03",
       "graduated": "",
@@ -186,6 +193,7 @@
       "name_ko": "양안개",
       "name_en": "Yang, Yankai",
       "position": "석사과정",
+      "major": "",
       "employment": "풀타임",
       "admitted": "2025-09",
       "graduated": "",
@@ -212,6 +220,7 @@
       "name_ko": "변경민",
       "name_en": "Byun, Kyungmin",
       "position": "석사과정",
+      "major": "",
       "employment": "풀타임",
       "admitted": "2026-03",
       "graduated": "",
@@ -238,6 +247,7 @@
       "name_ko": "야오루",
       "name_en": "Yao, Lu",
       "position": "석사졸업",
+      "major": "",
       "employment": "",
       "admitted": "2025-03",
       "graduated": "2027-02",
@@ -267,6 +277,7 @@
       "name_ko": "낭함예",
       "name_en": "Lang, Xianyi",
       "position": "석사졸업",
+      "major": "",
       "employment": "",
       "admitted": "2024-09",
       "graduated": "2026-08",
@@ -290,7 +301,8 @@
         "도시공원",
         "건강·웰빙",
         "소득 형평성"
-      ]
+      ],
+      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23345965"
     },
     {
       "group": "alumni",
@@ -298,6 +310,7 @@
       "name_ko": "이찬솔",
       "name_en": "Lee, Chansol",
       "position": "석사졸업",
+      "major": "",
       "employment": "",
       "admitted": "2024-09",
       "graduated": "2026-08",
@@ -319,7 +332,8 @@
         "도시녹지",
         "정신건강",
         "사회적 자본"
-      ]
+      ],
+      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23345736"
     },
     {
       "group": "alumni",
@@ -327,6 +341,7 @@
       "name_ko": "황수현",
       "name_en": "Hwang, Soohyun",
       "position": "석사졸업",
+      "major": "",
       "employment": "",
       "admitted": "2023-03",
       "graduated": "2026-08",
@@ -348,7 +363,8 @@
         "그린인프라",
         "탄소중립",
         "스마트도시"
-      ]
+      ],
+      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23303733"
     },
     {
       "group": "alumni",
@@ -356,6 +372,7 @@
       "name_ko": "장문탁",
       "name_en": "Zhang, Wenzhuo",
       "position": "석사졸업",
+      "major": "",
       "employment": "",
       "admitted": "2024-04",
       "graduated": "2026-02",
@@ -380,6 +397,7 @@
       "name_ko": "김아리",
       "name_en": "Kim, Ari",
       "position": "석사졸업",
+      "major": "",
       "employment": "",
       "admitted": "2023-03",
       "graduated": "2025-08",
@@ -395,7 +413,8 @@
         "도시공원",
         "열환경",
         "ENVI-met"
-      ]
+      ],
+      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23258742"
     },
     {
       "group": "alumni",
@@ -403,6 +422,7 @@
       "name_ko": "정인철",
       "name_en": "Jung, In Chul",
       "position": "석사졸업",
+      "major": "",
       "employment": "",
       "admitted": "2022-09",
       "graduated": "2025-08",
@@ -417,7 +437,8 @@
       "thesis_keywords": [
         "생태공원",
         "이용 경험"
-      ]
+      ],
+      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23258712"
     },
     {
       "group": "alumni",
@@ -425,6 +446,7 @@
       "name_ko": "강병근",
       "name_en": "Kang, Byeong Geun",
       "position": "석사졸업",
+      "major": "",
       "employment": "",
       "admitted": "2023-09",
       "graduated": "2026-02",
@@ -439,7 +461,8 @@
       "thesis_keywords": [
         "벽면녹화",
         "건강·웰빙"
-      ]
+      ],
+      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23303037"
     },
     {
       "group": "alumni",
@@ -447,6 +470,7 @@
       "name_ko": "김경현",
       "name_en": "Kim, Kyung Hyun",
       "position": "석사졸업",
+      "major": "",
       "employment": "",
       "admitted": "2023-09",
       "graduated": "2026-02",
@@ -461,7 +485,8 @@
       "thesis_keywords": [
         "경관 인식",
         "근무환경"
-      ]
+      ],
+      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23303750"
     },
     {
       "group": "alumni",
@@ -469,6 +494,7 @@
       "name_ko": "김남만",
       "name_en": "Kim, Nam Man",
       "position": "석사졸업",
+      "major": "",
       "employment": "",
       "admitted": "2023-03",
       "graduated": "2026-02",
@@ -483,7 +509,8 @@
       "thesis_keywords": [
         "녹지관리",
         "시민참여"
-      ]
+      ],
+      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23303043"
     },
     {
       "group": "alumni",
@@ -491,6 +518,7 @@
       "name_ko": "김우철",
       "name_en": "Kim, Woo Cheol",
       "position": "석사졸업",
+      "major": "",
       "employment": "",
       "admitted": "2023-09",
       "graduated": "2026-02",
@@ -505,7 +533,8 @@
       "thesis_keywords": [
         "경관 인식",
         "단독주택"
-      ]
+      ],
+      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23303010"
     },
     {
       "group": "alumni",
@@ -513,6 +542,7 @@
       "name_ko": "박신후",
       "name_en": "Park, Sin Hoo",
       "position": "석사졸업",
+      "major": "",
       "employment": "",
       "admitted": "2023-09",
       "graduated": "2026-02",
@@ -527,7 +557,8 @@
       "thesis_keywords": [
         "공동주택",
         "녹지"
-      ]
+      ],
+      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23303046"
     },
     {
       "group": "alumni",
@@ -535,6 +566,7 @@
       "name_ko": "위혜린",
       "name_en": "Wi, Hye Rin",
       "position": "석사졸업",
+      "major": "",
       "employment": "",
       "admitted": "2023-09",
       "graduated": "2026-02",
@@ -550,7 +582,8 @@
         "경관 인식",
         "심리적 회복",
         "가로 이미지"
-      ]
+      ],
+      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23303174"
     },
     {
       "group": "alumni",
@@ -558,6 +591,7 @@
       "name_ko": "이윤우",
       "name_en": "Lee, Yoon Woo",
       "position": "석사졸업",
+      "major": "",
       "employment": "",
       "admitted": "2023-03",
       "graduated": "2026-02",
@@ -572,7 +606,8 @@
       "thesis_keywords": [
         "동물원",
         "동물복지"
-      ]
+      ],
+      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23303185"
     },
     {
       "group": "alumni",
@@ -580,6 +615,7 @@
       "name_ko": "김재우",
       "name_en": "Kim, Jae Woo",
       "position": "석사졸업",
+      "major": "",
       "employment": "",
       "admitted": "2024-03",
       "graduated": "2026-08",
@@ -594,7 +630,8 @@
       "thesis_keywords": [
         "비탈면 녹화",
         "식생"
-      ]
+      ],
+      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23346141"
     },
     {
       "group": "alumni",
@@ -602,6 +639,7 @@
       "name_ko": "김혜원",
       "name_en": "Kim, Hye Won",
       "position": "석사졸업",
+      "major": "",
       "employment": "",
       "admitted": "2024-03",
       "graduated": "2026-08",
@@ -616,7 +654,8 @@
       "thesis_keywords": [
         "비탈면 녹화",
         "시공"
-      ]
+      ],
+      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23345735"
     },
     {
       "group": "alumni",
@@ -624,6 +663,7 @@
       "name_ko": "여용성",
       "name_en": "Yeo, Yong Seong",
       "position": "석사졸업",
+      "major": "",
       "employment": "",
       "admitted": "2024-03",
       "graduated": "2026-08",
@@ -639,7 +679,8 @@
         "상권",
         "유동인구",
         "빅데이터"
-      ]
+      ],
+      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23345940"
     },
     {
       "group": "alumni",
@@ -647,6 +688,7 @@
       "name_ko": "임준호",
       "name_en": "Im, Jun Ho",
       "position": "석사졸업",
+      "major": "",
       "employment": "",
       "admitted": "2024-03",
       "graduated": "2026-08",
@@ -662,7 +704,8 @@
         "도시공원",
         "공원관리",
         "스마트도시"
-      ]
+      ],
+      "thesis_url": "https://library.hanyang.ac.kr/search/biblio-details/23345942"
     },
     {
       "group": "student",
@@ -670,6 +713,7 @@
       "name_ko": "송형구",
       "name_en": "Song, Hyung Gu",
       "position": "석사과정",
+      "major": "",
       "employment": "",
       "admitted": "2024-09",
       "graduated": "2027-02",
@@ -688,6 +732,7 @@
       "name_ko": "장지웅",
       "name_en": "",
       "position": "석사과정",
+      "major": "",
       "employment": "",
       "admitted": "2024-09",
       "graduated": "2027-02",
