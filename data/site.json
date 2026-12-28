@@ -1,7 +1,8 @@
 {
   "lab_short": "UHLA Lab",
   "lab_name": "Urban Health & Landscape Analytics Laboratory",
-  "logo": "",
+  "logo": "images/logo/uhla-logo-white.svg",
+  "logo_footer": "images/logo/uhla-logo-stacked-white.svg",
   "affiliation_ko": "한양대학교 도시대학원",
   "affiliation_en": "Graduate School of Urban Studies, Hanyang University",
   "languages": [

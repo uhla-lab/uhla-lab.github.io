@@ -232,7 +232,8 @@ content:
     fields:
       - { name: lab_short, label: 연구실 약칭, type: string }
       - { name: lab_name, label: 연구실 이름(영문), type: string }
-      - { name: logo, label: "로고 (예: images/logo.png, 비워 두면 글자로 표시)", type: image }
+      - { name: logo, label: "헤더 로고 (어두운 배경용, 비워 두면 글자로 표시)", type: image }
+      - { name: logo_footer, label: "하단 로고 (어두운 배경용, 비워 두면 글자로 표시)", type: image }
       - { name: affiliation_ko, label: 소속(한글), type: string }
       - { name: affiliation_en, label: Affiliation (English), type: string }
       - name: languages
