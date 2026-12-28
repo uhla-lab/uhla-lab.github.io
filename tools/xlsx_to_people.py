@@ -169,6 +169,12 @@ def main():
         for key in ("links", "bio_ko", "bio_en"):
             if prev.get(key):
                 p[key] = prev[key]
+        # 현 소속·직함: "소속, 직함" 형식. ㈜ → (주) 통일.
+        # 엑셀에 콤마 없이 적혀 있어도 JSON에 이미 콤마로 정리된 같은 값이 있으면 그것을 유지.
+        aff = (p.get("affiliation_ko") or "").replace("㈜", "(주)").replace("·", ", ")
+        if aff and "," not in aff and prev.get("affiliation_ko", "").replace(",", "") == aff:
+            aff = prev["affiliation_ko"]
+        p["affiliation_ko"] = aff
         if not p["photo"] and prev.get("photo") and (ROOT / prev["photo"].lstrip("/")).exists():
             p["photo"] = prev["photo"]
 

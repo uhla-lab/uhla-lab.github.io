@@ -35,7 +35,7 @@ Menu: 구성원 · 프로젝트 · 논문 · 소식 · 모집안내 (logo = 홈)
 ## How content gets updated
 - **Pages CMS** (app.pagescms.org): the owner/lab admin edit content through forms; each save commits directly to `main`. This is allowed for content in `data/*.json` and `images/`.
 - **Every field in a data file must be declared in `.pages.yml`**, otherwise Pages CMS may drop it on save. When adding a JSON key, add the field to `.pages.yml` in the same change.
-- **Member spreadsheet**: `python3 tools/xlsx_to_people.py <file.xlsx>` rebuilds `data/people.json` (keeps links/bio/photo already in the JSON). Rules are in the spreadsheet's '관리자용 규칙' tab.
+- **Member spreadsheet**: `python3 tools/xlsx_to_people.py <file.xlsx>` rebuilds `data/people.json` (keeps links/bio/photo already in the JSON). Rules are in the spreadsheet's '관리자용 규칙' tab. 현 소속·직함 is written as `소속, 직함` (comma; `(주)` not `㈜`); 풀타임/파트타임 is used only for sorting and is not shown on the site.
 
 ## Rules
 1. Content changes go into `data/*.json` whenever possible. Do not hard-code people or projects in HTML.
@@ -47,7 +47,7 @@ Menu: 구성원 · 프로젝트 · 논문 · 소식 · 모집안내 (logo = 홈)
 7. Paper figures: only use images the lab owns or that are openly licensed (e.g., CC-BY), with a source caption.
 8. Moving a student to alumni: move the entry from `members` to `alumni` in `data/people.json` and update `role` to the degree earned.
 9. Code/design changes (and Claude's changes): work on a branch, open a PR with a short Korean summary of what changed, and add a line to `CHANGELOG.md`. Routine content edits made in Pages CMS may go straight to `main`.
-10. Cache busting: every HTML page loads `css/style.css?v=YYYYMMDD` and `js/main.js?v=YYYYMMDD`. Whenever `css/style.css` or `js/main.js` changes, bump `v` to the change date in **all** `*.html` files in the same PR (otherwise browsers keep the old file and pages break or show the old design).
+10. Cache busting: every HTML page loads `css/style.css?v=YYYYMMDD` and `js/main.js?v=YYYYMMDD`. Whenever `css/style.css` or `js/main.js` changes, bump `v` to the change date in **all** `*.html` files in the same PR (second change on the same day: add a letter, e.g. `20261228b`) (otherwise browsers keep the old file and pages break or show the old design).
 11. Test before PR: all JSON must parse (`for f in data/*.json; do python3 -m json.tool "$f" >/dev/null || echo "$f"; done`), and pages must render without console errors.
 12. Check the external links in `data/site.json` once per semester (department pages change their URLs).
 
