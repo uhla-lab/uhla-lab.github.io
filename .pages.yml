@@ -41,7 +41,7 @@ content:
             label: 과정
             type: select
             options:
-              values: [조교수, 박사후연구원, 박사과정, 박사수료, 석박통합과정, 석사과정, 박사졸업, 석사졸업]
+              values: [조교수, 박사후연구원, 박사과정, 박사수료, 석박통합과정, 석사과정, 석사수료, 박사졸업, 석사졸업]
           - name: major
             label: "전공 (도시대학원만. 비우면 랜드스케이프어바니즘전공)"
             type: select

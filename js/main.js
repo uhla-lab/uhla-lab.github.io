@@ -397,16 +397,24 @@ function sortAlumni(list) {
   return [...list].sort((a, b) => (b.graduated || "").localeCompare(a.graduated || "") || koCompare(a, b));
 }
 
+/** 졸업생 표: 학위논문 제목은 이름 줄 아래 작은 한 줄 (학술정보관 링크) */
+function thesisRow(p) {
+  const title = t(p, "thesis");
+  if (!title) return "";
+  const inner = p.thesis_url ? `<a href="${esc(safeUrl(p.thesis_url))}"${linkAttrs(p.thesis_url)}>${esc(title)} <span aria-hidden="true">↗</span></a>` : esc(title);
+  return `<tr class="thesis-row"><td colspan="4"><span class="label">${esc(u("thesis"))}</span>${inner}</td></tr>`;
+}
+
 function alumniTable(data, list) {
   const rows = list
     .map((p) => {
       const n = displayName(p);
-      return `<tr>
+      return `<tr${t(p, "thesis") ? ' class="has-thesis"' : ""}>
         <td><strong>${esc(n.main)}</strong>${n.sub ? `<span class="sub">${esc(n.sub)}</span>` : ""}</td>
         <td>${[positionLabel(data, p), majorLabel(data, p)].filter(Boolean).map(esc).join(" · ")}</td>
         <td>${p.graduated ? fmtDate(p.graduated) : ""}</td>
         <td>${esc(t(p, "affiliation"))}</td>
-      </tr>`;
+      </tr>${thesisRow(p)}`;
     })
     .join("");
   return `<div class="table-wrap"><table class="alumni">
