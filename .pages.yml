@@ -55,8 +55,6 @@ content:
           - { name: admitted, label: "입학 (YYYY-MM)", type: string }
           - { name: graduated, label: "졸업 (YYYY-MM)", type: string }
           - { name: email, label: 이메일 (사이트에 공개됨), type: string }
-          - { name: interests_ko, label: 연구관심(한글), type: string, list: true }
-          - { name: interests_en, label: Research interests (English), type: string, list: true }
           - { name: affiliation_ko, label: 현 소속·직함, type: string }
           - { name: affiliation_en, label: Current affiliation (English), type: string }
           - { name: thesis_ko, label: 학위논문명, type: string }

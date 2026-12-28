@@ -37,7 +37,7 @@ const UI = {
     featured_pubs: "대표 논문", all_pubs: "논문 전체", see_projects: "프로젝트 보기",
     join_cta_title: "함께 연구할 대학원생을 찾습니다", join_cta_body: "도시 환경과 건강에 관심 있는 분이라면 언제든 연락 주세요.", join_cta_btn: "모집안내 보기",
     pi: "지도교수", postdoc: "박사후연구원", students: "재학생", alumni: "졸업생",
-    interests: "연구 관심", thesis: "학위논문", now: "현 소속",
+    thesis: "학위논문", now: "현 소속",
     alumni_name: "이름", alumni_degree: "학위", alumni_grad: "졸업", alumni_major: "전공", alumni_now: "현 소속",
     thesis_search: "제목 · 이름 · 키워드 검색", tag_clear: "키워드 해제", no_results: "조건에 맞는 학위논문이 없습니다.", thesis_count: "편", field: "전공", lab_programs: "소속",
     ongoing: "진행 중", completed: "완료", partners: "공동연구", funding: "지원",
@@ -57,7 +57,7 @@ const UI = {
     featured_pubs: "Selected Publications", all_pubs: "All publications", see_projects: "Our projects",
     join_cta_title: "We are looking for graduate students", join_cta_body: "If you are interested in urban environments and health, please get in touch.", join_cta_btn: "Join us",
     pi: "Principal Investigator", postdoc: "Postdoctoral Researchers", students: "Students", alumni: "Alumni",
-    interests: "Research interests", thesis: "Thesis", now: "Currently",
+    thesis: "Thesis", now: "Currently",
     alumni_name: "Name", alumni_degree: "Degree", alumni_grad: "Graduated", alumni_major: "Program", alumni_now: "Current position",
     thesis_search: "Search title, name, keyword", tag_clear: "Clear keyword", no_results: "No theses match.", thesis_count: "theses", field: "Field", lab_programs: "Programs",
     ongoing: "Ongoing", completed: "Completed", partners: "Collaborators", funding: "Funding",
@@ -354,7 +354,6 @@ function personCard(data, p, { showSchool = false } = {}) {
   // 풀타임·파트타임(employment)은 정렬에만 쓰고 화면에는 표시하지 않음
   if (showSchool && data.schools?.[p.school]) bits.push(schoolName(data, p.school));
   if (p.group === "pi") bits.unshift(u("pi"));
-  const interests = t(p, "interests");
   const aff = t(p, "affiliation");
   const bio = t(p, "bio");
   const links = (p.links || []).map((l) => `<a href="${esc(safeUrl(l.url))}"${linkAttrs(l.url)}>${esc(l.label)}</a>`).join("");
@@ -367,7 +366,6 @@ function personCard(data, p, { showSchool = false } = {}) {
         <p class="role">${bits.filter(Boolean).map(esc).join(" · ")}</p>
         ${aff ? `<p class="aff">${esc(aff)}</p>` : ""}
         ${bio ? `<div class="bio">${md(bio)}</div>` : ""}
-        ${interests.length ? `<p class="interests"><span class="label">${esc(u("interests"))}</span>${interests.map(esc).join(", ")}</p>` : ""}
         ${email || links ? `<div class="person-links">${email}${links}</div>` : ""}
       </div>
     </article>`;

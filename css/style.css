@@ -144,7 +144,6 @@ h1 + .block { margin-top: 32px; }
 .aff { margin: 0 0 6px; font-size: 15px; }
 .bio { font-size: 15px; }
 .bio p { margin: 0 0 6px; }
-.interests { margin: 0 0 8px; font-size: 15px; }
 .label { display: block; font-size: 12px; font-weight: 700; color: var(--muted); }
 .person-links { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 14px; word-break: break-all; }
 .table-wrap { overflow-x: auto; }
