@@ -284,7 +284,7 @@ function avatar(p) {
 function personCard(data, p, { showSchool = false } = {}) {
   const n = displayName(p);
   const bits = [positionLabel(data, p)];
-  if (p.employment) bits.push(LANG === "en" ? data.employment?.[p.employment] || p.employment : p.employment);
+  // 풀타임·파트타임(employment)은 정렬에만 쓰고 화면에는 표시하지 않음
   if (showSchool && data.schools?.[p.school]) bits.push(data.schools[p.school][LANG] || data.schools[p.school].ko);
   if (p.group === "pi") bits.unshift(u("pi"));
   const interests = t(p, "interests");
