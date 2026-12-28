@@ -162,6 +162,9 @@ table.alumni { width: 100%; border-collapse: collapse; font-size: 15px; }
 /* Projects */
 .project { padding: 28px 0; border-top: 1px solid var(--line); }
 .project:first-of-type { border-top: 0; padding-top: 0; }
+.project .status { font-size: 12px; font-weight: 600; color: var(--muted); border: 1px solid var(--line); padding: 1px 6px; margin-left: 8px; vertical-align: 2px; white-space: nowrap; }
+.project .status.is-ongoing { color: var(--accent); border-color: var(--accent); }
+.project-list { margin-top: 24px; border-bottom: 1px solid var(--line); }
 .project .years { font-family: var(--mono); font-weight: 400; color: var(--muted); font-size: 13px; margin-left: 8px; }
 .project p { max-width: var(--textw); }
 .project figure { margin: 16px 0; max-width: var(--textw); }

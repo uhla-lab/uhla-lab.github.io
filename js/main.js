@@ -40,7 +40,7 @@ const UI = {
     interests: "연구 관심", thesis: "학위논문", now: "현 소속",
     alumni_name: "이름", alumni_degree: "학위", alumni_grad: "졸업", alumni_major: "전공", alumni_now: "현 소속",
     thesis_search: "제목 · 이름 · 키워드 검색", tag_clear: "키워드 해제", no_results: "조건에 맞는 학위논문이 없습니다.", thesis_count: "편", field: "전공", lab_programs: "소속",
-    ongoing: "진행 중인 프로젝트", completed: "완료된 프로젝트", partners: "공동연구", funding: "지원",
+    ongoing: "진행 중", completed: "완료", partners: "공동연구", funding: "지원",
     pub_all: "전체", pub_journal: "학술지", pub_conference: "학술대회", pub_book: "저서 및 북챕터",
     pubs_empty: "논문 목록을 준비하고 있습니다. 전체 목록은 Google Scholar에서 확인할 수 있습니다.",
     pubs_scholar: "Google Scholar에서 전체 목록 보기",
@@ -60,7 +60,7 @@ const UI = {
     interests: "Research interests", thesis: "Thesis", now: "Currently",
     alumni_name: "Name", alumni_degree: "Degree", alumni_grad: "Graduated", alumni_major: "Program", alumni_now: "Current position",
     thesis_search: "Search title, name, keyword", tag_clear: "Clear keyword", no_results: "No theses match.", thesis_count: "theses", field: "Field", lab_programs: "Programs",
-    ongoing: "Ongoing Projects", completed: "Completed Projects", partners: "Collaborators", funding: "Funding",
+    ongoing: "Ongoing", completed: "Completed", partners: "Collaborators", funding: "Funding",
     pub_all: "All", pub_journal: "Journal", pub_conference: "Conference", pub_book: "Books & Chapters",
     pubs_empty: "The publication list is being prepared. See Google Scholar for the full list.",
     pubs_scholar: "Full list on Google Scholar",
@@ -539,7 +539,7 @@ function projectItem(p) {
   const cap = t(p, "image_caption");
   return `
     <article class="project">
-      <h3>${esc(t(p, "title"))} <span class="years">${esc(p.years)}</span></h3>
+      <h3>${esc(t(p, "title"))} <span class="status${(p.status || "completed") === "ongoing" ? " is-ongoing" : ""}">${esc(u(p.status === "ongoing" ? "ongoing" : "completed"))}</span> <span class="years">${esc(p.years)}</span></h3>
       ${p.image ? `<figure><img src="${esc(safeUrl(p.image))}" alt="${esc(cap || t(p, "title"))}" loading="lazy">${cap ? `<figcaption>${esc(cap)}</figcaption>` : ""}</figure>` : ""}
       <dl class="meta">
         ${partners.length ? `<dt>${esc(u("partners"))}</dt><dd>${partners.map(esc).join("<br>")}</dd>` : ""}
@@ -552,13 +552,10 @@ function projectItem(p) {
 async function renderProjects() {
   const data = await loadJSON("data/projects.json");
   const list = data.projects || [];
-  const sorted = (s) => list.filter((p) => (p.status || "completed") === s).sort((a, b) => String(b.years).localeCompare(String(a.years)));
-  const ongoing = sorted("ongoing");
-  const completed = sorted("completed");
+  const sorted = [...list].sort((a, b) => String(b.years).localeCompare(String(a.years)));
   $("content").innerHTML = `
     <h1>${esc(u("projects"))}</h1>
-    ${ongoing.length ? section(u("ongoing"), ongoing.map(projectItem).join(""), "ongoing") : ""}
-    ${completed.length ? section(u("completed"), completed.map(projectItem).join(""), "completed") : ""}`;
+    <div class="project-list">${sorted.map(projectItem).join("")}</div>`;
 }
 
 /* ---------- Publications ---------- */
