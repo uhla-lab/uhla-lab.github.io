@@ -47,8 +47,9 @@ Menu: 구성원 · 프로젝트 · 논문 · 소식 · 모집안내 (logo = 홈)
 7. Paper figures: only use images the lab owns or that are openly licensed (e.g., CC-BY), with a source caption.
 8. Moving a student to alumni: move the entry from `members` to `alumni` in `data/people.json` and update `role` to the degree earned.
 9. Code/design changes (and Claude's changes): work on a branch, open a PR with a short Korean summary of what changed, and add a line to `CHANGELOG.md`. Routine content edits made in Pages CMS may go straight to `main`.
-10. Test before PR: all JSON must parse (`for f in data/*.json; do python3 -m json.tool "$f" >/dev/null || echo "$f"; done`), and pages must render without console errors.
-11. Check the external links in `data/site.json` once per semester (department pages change their URLs).
+10. Cache busting: every HTML page loads `css/style.css?v=YYYYMMDD` and `js/main.js?v=YYYYMMDD`. Whenever `css/style.css` or `js/main.js` changes, bump `v` to the change date in **all** `*.html` files in the same PR (otherwise browsers keep the old file and pages break or show the old design).
+11. Test before PR: all JSON must parse (`for f in data/*.json; do python3 -m json.tool "$f" >/dev/null || echo "$f"; done`), and pages must render without console errors.
+12. Check the external links in `data/site.json` once per semester (department pages change their URLs).
 
 ## Planned next steps (owner's roadmap)
 - Phase 1 (done 2026-12): Korean site, new menu, Pages CMS, member converter.
