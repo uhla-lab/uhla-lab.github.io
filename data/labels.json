@@ -1,12 +1,16 @@
 {
   "schools": {
     "gsus": {
-      "ko": "도시대학원 랜드스케이프어바니즘",
-      "en": "Landscape Urbanism, Graduate School of Urban Studies"
+      "ko": "도시대학원",
+      "en": "Graduate School of Urban Studies",
+      "dept_ko": "도시·지역개발경영학과",
+      "dept_en": "Department of Urban & Regional Development"
     },
     "gsen": {
-      "ko": "공학대학원 조경생태복원",
-      "en": "Landscape & Ecological Restoration, Graduate School of Engineering"
+      "ko": "공학대학원",
+      "en": "Graduate School of Engineering",
+      "dept_ko": "조경·생태복원전공",
+      "dept_en": "Landscape Architecture & Ecological Restoration"
     }
   },
   "positions": {
@@ -22,5 +26,12 @@
   "employment": {
     "풀타임": "Full-time",
     "파트타임": "Part-time"
+  },
+  "majors": {
+    "랜드스케이프어바니즘전공": "Landscape Urbanism",
+    "도시재생설계전공": "Urban Regeneration Design"
+  },
+  "default_major": {
+    "gsus": "랜드스케이프어바니즘전공"
   }
 }

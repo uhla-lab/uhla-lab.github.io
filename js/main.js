@@ -30,7 +30,7 @@ const SECTION_OF = { about: "about", professor: "about", contact: "about", peopl
 
 const UI = {
   ko: {
-    home: "홈", about: "소개", about_lab: "연구실 소개", professor: "지도교수", location: "오시는 길", researchers: "연구원", theses: "학위논문", people: "구성원", projects: "프로젝트", publications: "논문", news: "소식", join: "모집안내",
+    home: "홈", about: "소개", about_lab: "연구실 소개", professor: "지도교수", location: "오시는 길", researchers: "재학생", theses: "학위논문", people: "구성원", projects: "프로젝트", publications: "논문", news: "소식", join: "모집안내",
     menu: "메뉴",
     research_areas: "연구 분야", recent_news: "최근 소식", all_news: "소식 전체",
     featured_pubs: "대표 논문", all_pubs: "논문 전체", see_projects: "프로젝트 보기",
@@ -38,7 +38,7 @@ const UI = {
     pi: "지도교수", postdoc: "박사후연구원", students: "재학생", alumni: "졸업생",
     interests: "연구 관심", thesis: "학위논문", now: "현 소속",
     alumni_name: "이름", alumni_degree: "학위", alumni_grad: "졸업", alumni_major: "전공", alumni_now: "현 소속",
-    thesis_search: "제목 · 저자 · 키워드 검색", filter_all: "전체", degree: "학위", major: "전공", keywords: "키워드", degree_phd: "박사", degree_ms: "석사", no_results: "조건에 맞는 학위논문이 없습니다.", thesis_link: "원문", thesis_count: "편", reset: "초기화", field: "전공", lab_programs: "소속",
+    thesis_search: "제목 · 이름 · 키워드 검색", tag_clear: "키워드 해제", no_results: "조건에 맞는 학위논문이 없습니다.", thesis_count: "편", field: "전공", lab_programs: "소속",
     ongoing: "진행 중인 프로젝트", completed: "완료된 프로젝트", partners: "공동연구", funding: "지원",
     pub_all: "전체", pub_journal: "학술지", pub_conference: "학술대회", pub_book: "저서",
     pubs_empty: "논문 목록을 준비하고 있습니다. 전체 목록은 Google Scholar에서 확인할 수 있습니다.",
@@ -50,7 +50,7 @@ const UI = {
     more: "자세히", link: "링크"
   },
   en: {
-    home: "Home", about: "About", about_lab: "About the Lab", professor: "Principal Investigator", location: "Location", researchers: "Researchers", theses: "Theses", people: "People", projects: "Projects", publications: "Publications", news: "News", join: "Join us",
+    home: "Home", about: "About", about_lab: "About the Lab", professor: "Principal Investigator", location: "Location", researchers: "Current Students", theses: "Theses", people: "People", projects: "Projects", publications: "Publications", news: "News", join: "Join us",
     menu: "Menu",
     research_areas: "Research Areas", recent_news: "Recent News", all_news: "All news",
     featured_pubs: "Selected Publications", all_pubs: "All publications", see_projects: "Our projects",
@@ -58,7 +58,7 @@ const UI = {
     pi: "Principal Investigator", postdoc: "Postdoctoral Researchers", students: "Students", alumni: "Alumni",
     interests: "Research interests", thesis: "Thesis", now: "Currently",
     alumni_name: "Name", alumni_degree: "Degree", alumni_grad: "Graduated", alumni_major: "Program", alumni_now: "Current position",
-    thesis_search: "Search title, author, keyword", filter_all: "All", degree: "Degree", major: "Program", keywords: "Keywords", degree_phd: "Ph.D.", degree_ms: "Master's", no_results: "No theses match.", thesis_link: "Full text", thesis_count: "theses", reset: "Reset", field: "Field", lab_programs: "Programs",
+    thesis_search: "Search title, name, keyword", tag_clear: "Clear keyword", no_results: "No theses match.", thesis_count: "theses", field: "Field", lab_programs: "Programs",
     ongoing: "Ongoing Projects", completed: "Completed Projects", partners: "Collaborators", funding: "Funding",
     pub_all: "All", pub_journal: "Journal", pub_conference: "Conference", pub_book: "Book chapters",
     pubs_empty: "The publication list is being prepared. See Google Scholar for the full list.",
@@ -147,8 +147,6 @@ function pickLanguage(site) {
   let saved = null;
   try { saved = localStorage.getItem("lang"); } catch (e) { /* private mode */ }
   if (langs.includes(saved)) return saved;
-  const browser = (navigator.language || "").toLowerCase().startsWith("ko") ? "ko" : "en";
-  if (langs.length > 1 && langs.includes(browser)) return browser;
   return site.default_language || langs[0];
 }
 
@@ -170,7 +168,7 @@ function renderHeader(site, current) {
   const toggle =
     langs.length > 1
       ? `<div class="lang-toggle" role="group" aria-label="Language">${langs
-          .map((l) => `<button type="button" data-lang="${l}"${l === LANG ? ' aria-pressed="true"' : ""}>${l === "ko" ? "한국어" : "English"}</button>`)
+          .map((l) => `<button type="button" data-lang="${l}" lang="${l}" aria-pressed="${l === LANG}" aria-label="${l === "ko" ? "한국어" : "English"}">${l.toUpperCase()}</button>`)
           .join("")}</div>`
       : "";
 
@@ -180,8 +178,8 @@ function renderHeader(site, current) {
         ${site.logo ? `<img src="${esc(safeUrl(site.logo))}" alt="">` : ""}
         <span class="brand-text">${esc(site.lab_short)}</span>
       </a>
-      <button class="nav-toggle" aria-label="${esc(u("menu"))}" aria-expanded="false">☰</button>
-      <nav class="nav">${links}${toggle}</nav>
+      <nav class="nav">${links}</nav>
+      <div class="header-tools">${toggle}<button class="nav-toggle" aria-label="${esc(u("menu"))}" aria-expanded="false">☰</button></div>
     </div>`;
 
   const btn = document.querySelector(".nav-toggle");
@@ -205,15 +203,32 @@ function pageHead(page, tab = "", extra = "") {
 }
 
 /** 도시대학원 / 공학대학원 탭. panels: { gsus: html, gsen: html } */
+function schoolName(data, k) {
+  return data.schools?.[k] ? data.schools[k][LANG] || data.schools[k].ko : k;
+}
+
+function schoolDept(data, k) {
+  const sc = data.schools?.[k];
+  return sc ? (LANG === "en" && sc.dept_en) || sc.dept_ko || "" : "";
+}
+
+/** 학생별 전공. 비어 있으면 학교 기본 전공(도시대학원 = 랜드스케이프어바니즘전공), 공학대학원은 표시 안 함 */
+function majorLabel(data, p) {
+  const m = p.major || data.default_major?.[p.school || "gsus"] || "";
+  return LANG === "en" ? data.majors?.[m] || m : m;
+}
+
+const deptLine = (data, k) => (schoolDept(data, k) ? `<p class="tab-dept">${esc(schoolDept(data, k))}</p>` : "");
+
 function schoolTabs(data, panels) {
   const keys = Object.keys(panels).filter((k) => panels[k]);
-  const name = (k) => (data.schools?.[k] ? data.schools[k][LANG] || data.schools[k].ko : k);
+  const name = (k) => schoolName(data, k);
   const want = location.hash.slice(1);
   const active = keys.includes(want) ? want : keys[0];
   return `<div class="tabs" role="tablist">${keys
       .map((k) => `<button type="button" role="tab" data-school="${k}" aria-selected="${k === active}">${esc(name(k))}</button>`)
       .join("")}</div>${keys
-      .map((k) => `<div class="tab-panel" role="tabpanel" data-school="${k}"${k === active ? "" : " hidden"}>${panels[k]}</div>`)
+      .map((k) => `<div class="tab-panel" role="tabpanel" data-school="${k}"${k === active ? "" : " hidden"}>${deptLine(data, k)}${panels[k]}</div>`)
       .join("")}`;
 }
 
@@ -343,9 +358,9 @@ function avatar(p) {
 
 function personCard(data, p, { showSchool = false } = {}) {
   const n = displayName(p);
-  const bits = [positionLabel(data, p)];
+  const bits = [positionLabel(data, p), p.group === "pi" ? "" : majorLabel(data, p)];
   // 풀타임·파트타임(employment)은 정렬에만 쓰고 화면에는 표시하지 않음
-  if (showSchool && data.schools?.[p.school]) bits.push(data.schools[p.school][LANG] || data.schools[p.school].ko);
+  if (showSchool && data.schools?.[p.school]) bits.push(schoolName(data, p.school));
   if (p.group === "pi") bits.unshift(u("pi"));
   const interests = t(p, "interests");
   const aff = t(p, "affiliation");
@@ -388,7 +403,7 @@ function alumniTable(data, list) {
       const n = displayName(p);
       return `<tr>
         <td><strong>${esc(n.main)}</strong>${n.sub ? `<span class="sub">${esc(n.sub)}</span>` : ""}</td>
-        <td>${esc(positionLabel(data, p))}</td>
+        <td>${[positionLabel(data, p), majorLabel(data, p)].filter(Boolean).map(esc).join(" · ")}</td>
         <td>${p.graduated ? fmtDate(p.graduated) : ""}</td>
         <td>${esc(t(p, "affiliation"))}</td>
       </tr>`;
@@ -494,7 +509,6 @@ function projectItem(p) {
     <article class="project">
       <h3>${esc(t(p, "title"))} <span class="years">${esc(p.years)}</span></h3>
       ${p.image ? `<figure><img src="${esc(safeUrl(p.image))}" alt="${esc(cap || t(p, "title"))}" loading="lazy">${cap ? `<figcaption>${esc(cap)}</figcaption>` : ""}</figure>` : ""}
-      ${md(t(p, "description"))}
       <dl class="meta">
         ${partners.length ? `<dt>${esc(u("partners"))}</dt><dd>${partners.map(esc).join("<br>")}</dd>` : ""}
         ${funding.length ? `<dt>${esc(u("funding"))}</dt><dd>${funding.map(esc).join("<br>")}</dd>` : ""}
@@ -555,73 +569,72 @@ async function renderPublications(site) {
   draw();
 }
 
-/* ---------- 학위논문 (검색 + 키워드 태그) ---------- */
+/* ---------- 학위논문 (대학원 탭 + 검색, 키워드는 논문 아래 태그) ---------- */
 async function renderTheses() {
   const data = await loadPeople();
-  const schoolName = (k) => (data.schools?.[k] ? data.schools[k][LANG] || data.schools[k].ko : k);
   const theses = sortAlumni((data.people || []).filter((p) => p.group === "alumni" && t(p, "thesis")));
-  const degreeOf = (p) => (/박사/.test(p.position || "") ? "phd" : "ms");
-  const tags = [...new Set(theses.flatMap((p) => p.thesis_keywords || []))].sort((a, b) => a.localeCompare(b, "ko"));
-  const state = { q: "", degree: "all", school: "all", tag: "" };
+  const schools = ["gsus", "gsen"].filter((k) => theses.some((p) => (p.school || "gsus") === k));
+  const state = { q: "", school: schools[0], tag: "" };
   const fromHash = () => {
-    const m = decodeURIComponent(location.hash).match(/tag=([^&]+)/);
-    state.tag = m ? m[1] : "";
+    for (const part of decodeURIComponent(location.hash.slice(1)).split("&")) {
+      if (schools.includes(part)) state.school = part;
+      else if (part.startsWith("tag=")) state.tag = part.slice(4);
+    }
   };
   fromHash();
-
-  const btns = (name, opts) =>
-    `<div class="filters" role="group" data-filter="${name}">${opts
-      .map(([v, label]) => `<button type="button" data-value="${esc(v)}" aria-pressed="${state[name] === v}">${esc(label)}</button>`)
-      .join("")}</div>`;
+  const degree = (p) => positionLabel(data, p).replace(/졸업$/, "");
   const item = (p) => {
     const n = displayName(p);
+    const title = esc(t(p, "thesis"));
     const kws = (p.thesis_keywords || []).map((k) => `<button type="button" class="tag" data-tag="${esc(k)}">#${esc(k)}</button>`).join("");
-    const link = p.thesis_url ? ` <a href="${esc(safeUrl(p.thesis_url))}"${linkAttrs(p.thesis_url)}>${esc(u("thesis_link"))} →</a>` : "";
-    return `<li class="thesis-item">
-      <div class="thesis-meta"><time>${fmtDate(p.graduated)}</time> · ${esc(positionLabel(data, p))} · ${esc(schoolName(p.school || "gsus"))}</div>
-      <div class="pub-title">${esc(t(p, "thesis"))}</div>
-      <div class="thesis-author">${esc(n.main)}${link}</div>
-      ${kws ? `<div class="tags">${kws}</div>` : ""}
+    const major = majorLabel(data, p);
+    return `<li class="thesis-item" data-school="${esc(p.school || "gsus")}">
+      <div class="thesis-meta"><time>${fmtDate(p.graduated)}</time> · ${esc(degree(p))}${major ? ` · ${esc(major)}` : ""}</div>
+      <div class="pub-title">${p.thesis_url ? `<a href="${esc(safeUrl(p.thesis_url))}"${linkAttrs(p.thesis_url)}>${title} <span aria-hidden="true">↗</span></a>` : title}</div>
+      <div class="thesis-author">${esc(n.main)}${kws ? `<span class="tags">${kws}</span>` : ""}</div>
     </li>`;
   };
 
   $("content").innerHTML = `
     ${pageHead("theses")}
+    <div class="tabs" role="tablist">${schools
+      .map((k) => `<button type="button" role="tab" data-school="${k}">${esc(schoolName(data, k))}</button>`)
+      .join("")}</div>
+    <div class="tab-dept-slot"></div>
     <div class="thesis-tools">
       <input type="search" class="search" placeholder="${esc(u("thesis_search"))}" aria-label="${esc(u("thesis_search"))}">
-      ${new Set(theses.map(degreeOf)).size > 1 ? `<div class="filter-row"><span class="filter-label">${esc(u("degree"))}</span>${btns("degree", [["all", u("filter_all")], ["phd", u("degree_phd")], ["ms", u("degree_ms")]])}</div>` : ""}
-      <div class="filter-row"><span class="filter-label">${esc(u("major"))}</span>${btns("school", [["all", u("filter_all")], ["gsus", schoolName("gsus")], ["gsen", schoolName("gsen")]])}</div>
-      <div class="filter-row"><span class="filter-label">${esc(u("keywords"))}</span><div class="tags tag-cloud">${tags.map((k) => `<button type="button" class="tag" data-tag="${esc(k)}">#${esc(k)}</button>`).join("")}</div></div>
     </div>
-    <p class="muted thesis-count"></p>
+    <p class="muted thesis-count"><span class="count"></span><button type="button" class="tag-active" hidden></button></p>
     <ol class="theses">${theses.map(item).join("")}</ol>
     <p class="muted no-results" hidden>${esc(u("no_results"))}</p>`;
 
   const items = [...document.querySelectorAll(".thesis-item")];
+  const active = document.querySelector(".tag-active");
   const apply = () => {
     const q = state.q.trim().toLowerCase();
     let shown = 0;
     theses.forEach((p, i) => {
       const hay = [t(p, "thesis"), p.name_ko, p.name_en, ...(p.thesis_keywords || [])].join(" ").toLowerCase();
       const ok =
-        (!q || hay.includes(q)) &&
-        (state.degree === "all" || degreeOf(p) === state.degree) &&
-        (state.school === "all" || (p.school || "gsus") === state.school) &&
-        (!state.tag || (p.thesis_keywords || []).includes(state.tag));
+        (p.school || "gsus") === state.school && (!q || hay.includes(q)) && (!state.tag || (p.thesis_keywords || []).includes(state.tag));
       items[i].hidden = !ok;
       if (ok) shown++;
     });
-    document.querySelectorAll(".tag").forEach((b) => b.setAttribute("aria-pressed", b.dataset.tag === state.tag));
-    document.querySelectorAll(".filters[data-filter] button").forEach((b) => b.setAttribute("aria-pressed", state[b.parentNode.dataset.filter] === b.dataset.value));
-    document.querySelector(".thesis-count").textContent = `${shown} ${u("thesis_count")}`;
+    document.querySelectorAll(".tabs button[data-school]").forEach((b) => b.setAttribute("aria-selected", b.dataset.school === state.school));
+    document.querySelector(".tab-dept-slot").innerHTML = deptLine(data, state.school);
+    document.querySelectorAll(".thesis-item .tag").forEach((b) => b.setAttribute("aria-pressed", b.dataset.tag === state.tag));
+    document.querySelector(".thesis-count .count").textContent = `${shown} ${u("thesis_count")}`;
+    active.hidden = !state.tag;
+    active.innerHTML = state.tag ? `#${esc(state.tag)} <span aria-hidden="true">×</span>` : "";
+    active.setAttribute("aria-label", `${u("tag_clear")}: ${state.tag}`);
     document.querySelector(".no-results").hidden = shown > 0;
-    history.replaceState(null, "", state.tag ? `#tag=${encodeURIComponent(state.tag)}` : location.pathname);
+    const hash = [state.school !== schools[0] ? state.school : "", state.tag ? `tag=${encodeURIComponent(state.tag)}` : ""].filter(Boolean).join("&");
+    history.replaceState(null, "", hash ? `#${hash}` : location.pathname);
   };
   document.querySelector(".search").addEventListener("input", (e) => ((state.q = e.target.value), apply()));
-  document.querySelectorAll(".filters[data-filter] button").forEach((b) =>
-    b.addEventListener("click", () => ((state[b.parentNode.dataset.filter] = b.dataset.value), apply()))
-  );
-  document.querySelectorAll(".tag").forEach((b) => b.addEventListener("click", () => ((state.tag = state.tag === b.dataset.tag ? "" : b.dataset.tag), apply())));
+  document.querySelectorAll(".tabs button[data-school]").forEach((b) => b.addEventListener("click", () => ((state.school = b.dataset.school), (state.tag = ""), apply())));
+  document.querySelectorAll(".thesis-item .tag").forEach((b) => b.addEventListener("click", () => ((state.tag = state.tag === b.dataset.tag ? "" : b.dataset.tag), apply())));
+  active.addEventListener("click", () => ((state.tag = ""), apply()));
   apply();
 }
 

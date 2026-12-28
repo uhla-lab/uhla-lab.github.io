@@ -16,9 +16,9 @@ Read this file first in every session that edits this repository.
 | 지도교수 약력 (education, career, service, awards, talks); photo/email/links come from the PI entry in `people.json` | `data/professor.json` |
 | Members, students, alumni (both graduate schools) | `data/people.json` |
 | School names / program names (KO→EN) used on the People page | `data/labels.json` |
-| Projects | `data/projects.json` |
+| Projects: official project title, period, funding as `사업 공식명칭 [과제번호]` + `주관: 기관` (no amounts); descriptions are kept but not shown | `data/projects.json` |
 | Publications: 학술지 (`type: journal`, `book`) and 학술대회 (`type: conference`) | `data/publications.json` |
-| 학위논문: thesis title, `thesis_keywords` (tags), `thesis_url` on alumni entries | `data/people.json` |
+| 학위논문: thesis title, `thesis_keywords` (tags), `thesis_url` (Hanyang library page `https://library.hanyang.ac.kr/search/biblio-details/<id>`) on alumni entries | `data/people.json` |
 | News | `data/news.json` |
 | Recruiting page (모집안내) | `data/join.json` |
 | Pages CMS form definitions | `.pages.yml` |
@@ -28,7 +28,8 @@ Read this file first in every session that edits this repository.
 
 Menu (logo = 홈):
 - 소개 ▾ 연구실 소개 `about.html` · 지도교수 `professor.html` · 오시는 길 `contact.html`
-- 구성원 ▾ 연구원 `people.html` · 졸업생 `alumni.html` (each with 도시대학원 / 공학대학원 tabs, `#gsus` / `#gsen`; alumni without photos)
+- 구성원 ▾ 재학생 `people.html` · 졸업생 `alumni.html` (each with 도시대학원 / 공학대학원 tabs, `#gsus` / `#gsen`; alumni without photos)
+- Official names (keep the middle dot ·): 도시대학원 도시·지역개발경영학과 (전공: 랜드스케이프어바니즘전공, 도시재생설계전공), 공학대학원 조경·생태복원전공. Tab names/department lines and major translations live in `data/labels.json`; each person's `major` in `people.json` (empty = 랜드스케이프어바니즘전공 for 도시대학원; not shown for 공학대학원).
 - 프로젝트 `projects.html`
 - 논문 ▾ 학술지 `publications.html#journal` · 학술대회 `publications.html#conference` · 학위논문 `theses.html` (search + keyword tags, `#tag=…`)
 - 소식 `news.html` · 모집안내 `join.html`
@@ -37,8 +38,8 @@ Menu (logo = 홈):
 
 ## Language (KO first, EN later)
 - Every text field is a pair: `xxx_ko` / `xxx_en`. Korean is required; English may be empty (Korean is shown instead).
-- The KO/EN toggle appears when `"en"` is added to `languages` in `data/site.json`.
-- To build the English version: fill every empty `_en` field by translating the `_ko` field (keep names, paper titles, grant numbers as-is), open a PR for review, then add `"en"` to `languages`.
+- The KO | EN toggle (header, right) is shown because `"en"` is in `languages` in `data/site.json`. Korean is the default; English only when the visitor picks it. Empty `_en` fields fall back to Korean.
+- To build the English version: fill every empty `_en` field by translating the `_ko` field (keep names, paper titles, grant numbers as-is), open a PR for review.
 - When editing a `_ko` field, update the matching `_en` field if it is already filled.
 
 ## How content gets updated

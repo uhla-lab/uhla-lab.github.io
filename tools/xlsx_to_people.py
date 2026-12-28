@@ -102,6 +102,7 @@ def read_gsus(ws):
             "name_ko": name_ko,
             "name_en": name_en,
             "position": col(r, "과정"),
+            "major": col(r, "전공"),
             "employment": col(r, "근무형태"),
             "admitted": col(r, "입학"),
             "graduated": col(r, "졸업"),
@@ -137,6 +138,7 @@ def read_gsen(ws):
             "name_ko": name_ko,
             "name_en": col(r, "Name (English)"),
             "position": position,
+            "major": "",
             "employment": "",
             "admitted": col(r, "입학"),
             "graduated": col(r, "졸업"),
@@ -166,8 +168,8 @@ def main():
     old_by_name = {p.get("name_ko"): p for p in old.get("people", [])}
     for p in people:
         prev = old_by_name.get(p["name_ko"], {})
-        for key in ("links", "bio_ko", "bio_en", "thesis_keywords", "thesis_url"):
-            if prev.get(key):
+        for key in ("major", "links", "bio_ko", "bio_en", "thesis_keywords", "thesis_url"):
+            if prev.get(key) and not p.get(key):
                 p[key] = prev[key]
         # 현 소속·직함: "소속, 직함" 형식. ㈜ → (주) 통일.
         # 엑셀에 콤마 없이 적혀 있어도 JSON에 이미 콤마로 정리된 같은 값이 있으면 그것을 유지.
