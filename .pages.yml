@@ -63,6 +63,7 @@ content:
           - { name: thesis_en, label: Thesis title (English), type: string }
           - { name: thesis_keywords, label: "학위논문 키워드 (논문 페이지의 태그)", type: string, list: true }
           - { name: thesis_url, label: "학위논문 링크 (한양대 학술정보관 상세페이지 주소, PDF 업로드 금지)", type: string }
+          - { name: thesis_areas, label: "학위논문 관련 연구분야 번호 (연구실 소개의 01, 02, 03 → 1, 2, 3)", type: number, list: true }
           - { name: photo, label: "사진 (images/people/, 가로 600px 이하 JPG)", type: image }
           - { name: bio_ko, label: 소개(한글, 지도교수용), type: text }
           - { name: bio_en, label: Bio (English), type: text }
@@ -136,6 +137,7 @@ content:
                 - { value: conference, label: 학술대회 }
                 - { value: book, label: 저서 및 북챕터 }
           - { name: featured, label: 홈 화면 대표 논문으로 표시, type: boolean }
+          - { name: areas, label: "관련 연구분야 번호 (연구실 소개의 01, 02, 03 → 1, 2, 3; 학술대회는 비워 둠)", type: number, list: true }
 
   # ---------------- 소식 ----------------
   - name: news
@@ -188,6 +190,7 @@ content:
       - { name: title_en, label: Title (English), type: string }
       - { name: field_ko, label: 전공(한글), type: string }
       - { name: field_en, label: Field (English), type: string }
+      - { name: cv_pdf, label: "CV PDF 경로 (예: files/cv-dong-ah-choi.pdf; 공개용 — 휴대폰 번호·연구비 금액 넣지 않기)", type: string }
       - name: sections
         label: "약력 항목 (학력, 경력, 학회 활동 …) — 사진·이메일·링크는 '구성원'의 지도교수 항목에서 수정"
         type: object
