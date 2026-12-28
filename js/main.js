@@ -185,7 +185,11 @@ function renderHeader(site, current) {
 
   const btn = document.querySelector(".nav-toggle");
   const nav = document.querySelector(".nav");
-  btn.addEventListener("click", () => btn.setAttribute("aria-expanded", nav.classList.toggle("open")));
+  btn.addEventListener("click", () => {
+    const open = nav.classList.toggle("open");
+    btn.setAttribute("aria-expanded", open);
+    document.body.classList.toggle("nav-open", open); // 메뉴가 열려 있을 때 뒤 페이지는 스크롤되지 않게
+  });
   document.querySelectorAll(".lang-toggle button").forEach((b) => b.addEventListener("click", () => setLanguage(b.dataset.lang)));
 }
 
