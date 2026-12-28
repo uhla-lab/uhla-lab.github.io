@@ -9,6 +9,7 @@
 - 기존 people.json에 있던 links, bio_ko, bio_en, photo 값은 이름(한글)이 같으면 그대로 유지합니다
   (Pages CMS에서 따로 입력한 내용이 지워지지 않도록).
 - 도시대학원 탭의 '사진' 칸에 붙인 사진은 images/people/ 에 600px 이하 JPG로 저장합니다.
+  같은 이름의 사진이 이미 있고 그쪽이 더 크면(고화질) 덮어쓰지 않습니다.
   표 아래 '미배정' 사진은 누구 것인지 알 수 없으므로 건너뜁니다.
 - 정렬은 사이트(js/main.js)가 자동으로 하므로 여기서는 하지 않습니다.
 """
@@ -70,10 +71,16 @@ def photos_by_row(ws, photo_col):
 
 
 def save_photo(img, name):
+    """사진 저장. 이미 같은 이름의 더 큰(고화질) 사진이 있으면 덮어쓰지 않음
+    (엑셀에는 작은 사진이 붙어 있는 경우가 많아, 원본으로 바꿔 둔 사진을 보호)."""
     PHOTO_DIR.mkdir(parents=True, exist_ok=True)
+    path = PHOTO_DIR / f"{name}.jpg"
+    if path.exists():
+        with Image.open(path) as cur:
+            if cur.width >= min(img.width, 600):
+                return f"images/people/{name}.jpg"
     if img.width > 600:
         img = img.resize((600, round(img.height * 600 / img.width)), Image.LANCZOS)
-    path = PHOTO_DIR / f"{name}.jpg"
     img.save(path, "JPEG", quality=85, optimize=True)
     return f"images/people/{name}.jpg"
 
