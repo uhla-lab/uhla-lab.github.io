@@ -11,8 +11,8 @@
       "items": [
         {
           "period": "2022",
-          "text_ko": "Ph.D., Metropolitan Planning, Policy, and Design, The University of Utah\n학위논문: Street Greenery for Active Living Communities: Evidence from Western U.S. Urban Areas",
-          "text_en": "Ph.D., Metropolitan Planning, Policy, and Design, The University of Utah\nDissertation: Street Greenery for Active Living Communities: Evidence from Western U.S. Urban Areas"
+          "text_ko": "Ph.D., Metropolitan Planning, Policy, and Design, The University of Utah",
+          "text_en": "Ph.D., Metropolitan Planning, Policy, and Design, The University of Utah"
         },
         {
           "period": "2013",
@@ -93,13 +93,13 @@
         },
         {
           "period": "",
-          "text_ko": "**조경연구세미나 1** · 공학대학원 조경·생태복원전공\n석사 3기 이상을 대상으로 조경학 연구방법론을 익히고 자신의 연구계획서를 완성하는 세미나입니다. 문헌 분석과 비평적 읽기, 연구목적과 차별성 설정, 양적·질적·혼합 연구방법 설계를 배우며, 매주 발표와 토론, 개별 지도를 통해 연구주제를 발전시킵니다.",
-          "text_en": "**Landscape Architecture Research Seminar 1** · Graduate School of Engineering, Landscape Architecture & Ecological Restoration\nA seminar for master's students from the third semester on research methods in landscape architecture, ending in a complete research proposal. Covers literature review and critical reading, research aims and contribution, and quantitative, qualitative and mixed-methods design, with weekly presentations and individual advising."
+          "text_ko": "**조경연구세미나 1** · 공학대학원\n석사 3기 이상을 대상으로 조경학 연구방법론을 익히고 자신의 연구계획서를 완성하는 세미나입니다. 문헌 분석과 비평적 읽기, 연구목적과 차별성 설정, 양적·질적·혼합 연구방법 설계를 배우며, 매주 발표와 토론, 개별 지도를 통해 연구주제를 발전시킵니다.",
+          "text_en": "**Landscape Architecture Research Seminar 1** · Graduate School of Engineering\nA seminar for master's students from the third semester on research methods in landscape architecture, ending in a complete research proposal. Covers literature review and critical reading, research aims and contribution, and quantitative, qualitative and mixed-methods design, with weekly presentations and individual advising."
         },
         {
           "period": "",
-          "text_ko": "**조경연구세미나 2** · 공학대학원 조경·생태복원전공\n조경연구세미나 1에서 작성한 연구계획서를 바탕으로 실제 연구를 수행하는 세미나입니다. 연구방법에 맞춰 데이터를 수집하고 통계분석이나 내용·주제분석을 직접 적용해 결과를 해석하고 결론을 도출하며, 발표와 토론, 개별 지도를 통해 연구성과를 논문 형태로 정리합니다.",
-          "text_en": "**Landscape Architecture Research Seminar 2** · Graduate School of Engineering, Landscape Architecture & Ecological Restoration\nCarries out the research planned in Seminar 1: data collection, statistical or content and thematic analysis, interpretation and conclusions. Students write up their results as a thesis-style paper through presentations, discussion and individual advising."
+          "text_ko": "**조경연구세미나 2** · 공학대학원\n조경연구세미나 1에서 작성한 연구계획서를 바탕으로 실제 연구를 수행하는 세미나입니다. 연구방법에 맞춰 데이터를 수집하고 통계분석이나 내용·주제분석을 직접 적용해 결과를 해석하고 결론을 도출하며, 발표와 토론, 개별 지도를 통해 연구성과를 논문 형태로 정리합니다.",
+          "text_en": "**Landscape Architecture Research Seminar 2** · Graduate School of Engineering\nCarries out the research planned in Seminar 1: data collection, statistical or content and thematic analysis, interpretation and conclusions. Students write up their results as a thesis-style paper through presentations, discussion and individual advising."
         }
       ]
     },
@@ -124,14 +124,14 @@
           "text_en": "Board Member, Academy of Urban Health"
         },
         {
-          "period": "2025.1 – 2026.12",
-          "text_ko": "(사)한국조경학회 집행이사 (커뮤니케이션 분과)",
-          "text_en": "Executive Director (Communication), Korean Institute of Landscape Architecture"
+          "period": "2025.1 – 2028.12",
+          "text_ko": "(사)한국조경학회 집행이사",
+          "text_en": "Executive Director, Korean Institute of Landscape Architecture"
         },
         {
           "period": "회원",
-          "text_ko": "대한국토·도시계획학회, 한국도시설계학회, ACSP, APA, CELA, Academy of Urban Health",
-          "text_en": "Member: KPA, UDIK, ACSP, APA, CELA, Academy of Urban Health"
+          "text_ko": "한국조경학회, 대한국토·도시계획학회, 한국도시설계학회, 도시건강학회, ACSP, APA, CELA",
+          "text_en": "Member: KILA (Korea), KPA (Korea), UDIK (Korea), Academy of Urban Health (Korea), ACSP (US), APA (US), CELA (US)"
         },
         {
           "period": "논문 심사",
