@@ -12,6 +12,8 @@
   같은 이름의 사진이 이미 있고 그쪽이 더 크면(고화질) 덮어쓰지 않습니다.
   표 아래 '미배정' 사진은 누구 것인지 알 수 없으므로 건너뜁니다.
 - 정렬은 사이트(js/main.js)가 자동으로 하므로 여기서는 하지 않습니다.
+- '연락처(휴대폰)' 칸은 읽지 않습니다(사이트 비공개).
+- 입학 월 전 신입생 숨김, 졸업 예정 월이 지난 재학생의 졸업생 표시도 사이트가 날짜를 보고 자동으로 합니다.
 """
 import io
 import json
@@ -111,12 +113,11 @@ def read_sheet(ws, school):
             "affiliation_en": col(r, "Current Affiliation"),
             "thesis_ko": col(r, "학위논문명"),
             "thesis_en": col(r, "Thesis Title"),
+            "thesis_url": col(r, "논문 링크"),
             "photo": "",
         }
         if r in pics:
-            name = slug(name_en, f"{school}-row{r:02d}")
-            p["photo"] = save_photo(pics[r], name)
-            print(f"  사진 저장: {p['photo']} ({name_ko})")
+            p["_pic"] = (pics[r], slug(name_en, f"{school}-row{r:02d}"))
         people.append(p)
     return people
 
@@ -135,18 +136,30 @@ def main():
     # 같은 사람이 재학생(박사과정)과 졸업생(석사) 두 행으로 있을 수 있으므로 (이름, 구분)으로 찾음
     old_by_key = {(p.get("name_ko"), p.get("group")): p for p in old.get("people", [])}
     for p in people:
-        prev = old_by_key.get((p["name_ko"], p["group"]), {})
+        prev = old_by_key.get((p["name_ko"], p["group"]))
+        if prev is None:  # 구분이 바뀐 경우(예: 졸업생 → 졸업 예정 재학생): 같은 학교에 같은 이름이 하나뿐이면 그 값을 유지
+            same = [q for q in old.get("people", []) if q.get("name_ko") == p["name_ko"] and q.get("school") == p["school"]]
+            twins = [q for q in people if q["name_ko"] == p["name_ko"] and q["school"] == p["school"]]
+            prev = same[0] if len(same) == 1 and len(twins) == 1 else {}
         for key in ("major", "links", "bio_ko", "bio_en", "thesis_ko", "thesis_en", "thesis_keywords", "thesis_url", "thesis_areas"):
             if prev.get(key) and not p.get(key):
                 p[key] = prev[key]
+        if not p.get("thesis_url"):
+            p.pop("thesis_url", None)
         # 현 소속·직함: "소속, 직함" 형식. ㈜ → (주) 통일.
         # 엑셀에 콤마 없이 적혀 있어도 JSON에 이미 콤마로 정리된 같은 값이 있으면 그것을 유지.
         aff = (p.get("affiliation_ko") or "").replace("㈜", "(주)").replace("·", ", ")
         if aff and "," not in aff and prev.get("affiliation_ko", "").replace(",", "") == aff:
             aff = prev["affiliation_ko"]
         p["affiliation_ko"] = aff
-        if not p["photo"] and prev.get("photo") and (ROOT / prev["photo"].lstrip("/")).exists():
-            p["photo"] = prev["photo"]
+        prev_photo = prev.get("photo") if prev.get("photo") and (ROOT / prev["photo"].lstrip("/")).exists() else ""
+        if "_pic" in p:
+            img, name = p.pop("_pic")
+            # 이미 사이트에 사진이 있으면 그 파일 이름을 그대로 씀 (더 큰 원본이 있으면 덮어쓰지 않음)
+            p["photo"] = save_photo(img, Path(prev_photo).stem if prev_photo else name)
+            print(f"  사진 저장: {p['photo']} ({p['name_ko']})")
+        if not p["photo"] and prev_photo:
+            p["photo"] = prev_photo
 
     out = {"people": people}
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

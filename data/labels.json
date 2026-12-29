@@ -30,7 +30,8 @@
   },
   "majors": {
     "랜드스케이프어바니즘전공": "Landscape Urbanism",
-    "도시재생설계전공": "Urban Regeneration Design"
+    "도시재생설계전공": "Urban Regeneration Design",
+    "도시설계·조경학과": "Urban Design & Landscape Architecture"
   },
   "default_major": {
     "gsus": "랜드스케이프어바니즘전공"
