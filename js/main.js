@@ -416,9 +416,24 @@ function alumniTable(data, list) {
     <tbody>${rows}</tbody></table></div>`;
 }
 
+/** 오늘 날짜 기준 상태 반영:
+ *  - 입학 월(admitted)이 아직 오지 않은 재학생은 숨김
+ *  - 졸업 예정 월(graduated)이 된 재학생은 졸업생으로 표시 (석사과정·석사수료 → 석사졸업, 박사과정·박사수료 → 박사졸업) */
+function applyDates(people, now = new Date()) {
+  const ym = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}`;
+  const ymOf = (v) => String(v || "").replace(/\./g, "-").replace(/-(\d)$/, "-0$1").slice(0, 7);
+  return people
+    .filter((p) => !(p.group === "student" && p.admitted && ymOf(p.admitted) > ym))
+    .map((p) => {
+      if (p.group !== "student" || !p.graduated || ymOf(p.graduated) > ym) return p;
+      const position = /박사|석박/.test(p.position || "") ? "박사졸업" : "석사졸업";
+      return { ...p, group: "alumni", position };
+    });
+}
+
 async function loadPeople() {
   const [labels, peopleData] = await Promise.all([loadJSON("data/labels.json"), loadJSON("data/people.json")]);
-  return { ...labels, ...peopleData };
+  return { ...labels, ...peopleData, people: applyDates(peopleData.people || []) };
 }
 
 /** 구성원 › 연구원: 학교별 탭, 도시대학원은 박사 → 석사 */
