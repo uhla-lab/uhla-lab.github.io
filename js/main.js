@@ -44,7 +44,7 @@ const UI = {
     pub_all: "전체", pub_journal: "학술지", pub_conference: "학술대회", pub_book: "저서 및 북챕터",
     pubs_empty: "논문 목록을 준비하고 있습니다. 전체 목록은 Google Scholar에서 확인할 수 있습니다.",
     pubs_scholar: "Google Scholar에서 전체 목록 보기",
-    news_empty: "아직 등록된 소식이 없습니다.",
+    news_empty: "아직 등록된 소식이 없습니다.", all: "전체",
     contact: "연락처 · 오시는 길", address: "주소", email: "이메일", phone: "전화", map: "지도",
     admission_links: "입학 안내",
     footer_lab: "연구실", shortcuts: "바로가기", related: "관련 사이트",
@@ -64,7 +64,7 @@ const UI = {
     pub_all: "All", pub_journal: "Journal", pub_conference: "Conference", pub_book: "Books & Chapters",
     pubs_empty: "The publication list is being prepared. See Google Scholar for the full list.",
     pubs_scholar: "Full list on Google Scholar",
-    news_empty: "No news yet.",
+    news_empty: "No news yet.", all: "All",
     contact: "Contact & Location", address: "Address", email: "Email", phone: "Phone", map: "Map",
     admission_links: "Admissions",
     footer_lab: "Lab", shortcuts: "Links", related: "Related sites",
@@ -168,9 +168,12 @@ function renderHeader(site, current) {
   const langs = site.languages || ["ko"];
   const toggle =
     langs.length > 1
-      ? `<div class="lang-toggle" role="group" aria-label="Language">${langs
-          .map((l) => `<button type="button" data-lang="${l}" lang="${l}" aria-pressed="${l === LANG}" aria-label="${l === "ko" ? "한국어" : "English"}">${l.toUpperCase()}</button>`)
-          .join("")}</div>`
+      ? (() => {
+          // 지금 보이는 언어가 아니라, 바꿀 언어 이름을 그 언어로 표시 (한국어 화면 → English, 영문 화면 → 한국어)
+          const other = langs.find((l) => l !== LANG) || langs[0];
+          const name = { ko: "한국어", en: "English" }[other] || other.toUpperCase();
+          return `<div class="lang-toggle"><button type="button" data-lang="${other}" lang="${other}">${name}</button></div>`;
+        })()
       : "";
 
   $("site-header").innerHTML = `
@@ -687,9 +690,27 @@ async function renderTheses() {
 async function renderNews() {
   const data = await loadJSON("data/news.json");
   const list = [...(data.news || [])].sort(byDateDesc);
-  $("content").innerHTML = `
-    <h1>${esc(u("news"))}</h1>
-    ${list.length ? `<div class="news-list">${list.map(newsItem).join("")}</div>` : `<p class="muted">${esc(u("news_empty"))}</p>`}`;
+  if (!list.length) {
+    $("content").innerHTML = `<h1>${esc(u("news"))}</h1><p class="muted">${esc(u("news_empty"))}</p>`;
+    return;
+  }
+  // 연도별로 묶고, 위쪽 연도 버튼으로 한 해만 볼 수 있게 (#2025)
+  const yearOf = (n) => String(n.date || "").slice(0, 4);
+  const years = [...new Set(list.map(yearOf))].filter(Boolean);
+  const draw = () => {
+    const pick = years.includes(location.hash.slice(1)) ? location.hash.slice(1) : "";
+    const btn = (y, label) => `<a href="#${y}"${y === pick ? ' aria-current="page"' : ""}>${esc(label)}</a>`;
+    const groups = years
+      .filter((y) => !pick || y === pick)
+      .map((y) => `<section class="news-year" id="y${y}"><h2 class="year">${y}</h2><div class="news-list">${list.filter((n) => yearOf(n) === y).map(newsItem).join("")}</div></section>`)
+      .join("");
+    $("content").innerHTML = `
+      <h1>${esc(u("news"))}</h1>
+      <nav class="subnav year-nav">${btn("", u("all"))}${years.map((y) => btn(y, y)).join("")}</nav>
+      ${groups}`;
+  };
+  draw();
+  window.addEventListener("hashchange", draw);
 }
 
 /* ---------- Join (모집안내) ---------- */

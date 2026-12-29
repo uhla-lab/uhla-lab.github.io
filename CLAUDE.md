@@ -33,13 +33,13 @@ Menu (logo = 홈):
 - 프로젝트 `projects.html`
 - 논문 및 저서 (EN: Publications) ▾ 학술지 `publications.html#journal` · 학술대회 `publications.html#conference` · 저서 및 북챕터 `publications.html#book` · 학위논문 `theses.html` (search + keyword tags, `#tag=…`). One list per tab, newest first (no year groups); Google Scholar button on 학술지 only.
 - Author lists: full lists exactly as in the original source (no "외"/et al.). In `authors`: PI in `**…**`, corresponding author `*` after the name, lab student advisee `†` after the name (e.g. `이찬솔†, **최동아***`). Korean venues use Korean names.
-- 소식 `news.html` · 모집안내 `join.html`
+- 소식 `news.html` (grouped by year, year buttons `#2025`) · 모집안내 `join.html`
 - `research.html` redirects to `about.html`. Menu structure lives in `NAV` in `js/main.js`.
 - People without a photo get the same neutral silhouette; collect photos for everyone (students and current members).
 
 ## Language (KO first, EN later)
 - Every text field is a pair: `xxx_ko` / `xxx_en`. Korean is required; English may be empty (Korean is shown instead).
-- The KO | EN toggle (header, right) is shown because `"en"` is in `languages` in `data/site.json`. Korean is the default; English only when the visitor picks it. Empty `_en` fields fall back to Korean.
+- The language button (header, right) shows the other language's name (Korean page → 'English', English page → '한국어'); it is shown because `"en"` is in `languages` in `data/site.json`. Korean is the default; English only when the visitor picks it. Empty `_en` fields fall back to Korean.
 - To build the English version: fill every empty `_en` field by translating the `_ko` field (keep names, paper titles, grant numbers as-is), open a PR for review.
 - When editing a `_ko` field, update the matching `_en` field if it is already filled.
 
