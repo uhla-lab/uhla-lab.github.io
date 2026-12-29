@@ -117,9 +117,7 @@ def read_sheet(ws, school):
             "photo": "",
         }
         if r in pics:
-            name = slug(name_en, f"{school}-row{r:02d}")
-            p["photo"] = save_photo(pics[r], name)
-            print(f"  사진 저장: {p['photo']} ({name_ko})")
+            p["_pic"] = (pics[r], slug(name_en, f"{school}-row{r:02d}"))
         people.append(p)
     return people
 
@@ -154,8 +152,14 @@ def main():
         if aff and "," not in aff and prev.get("affiliation_ko", "").replace(",", "") == aff:
             aff = prev["affiliation_ko"]
         p["affiliation_ko"] = aff
-        if not p["photo"] and prev.get("photo") and (ROOT / prev["photo"].lstrip("/")).exists():
-            p["photo"] = prev["photo"]
+        prev_photo = prev.get("photo") if prev.get("photo") and (ROOT / prev["photo"].lstrip("/")).exists() else ""
+        if "_pic" in p:
+            img, name = p.pop("_pic")
+            # 이미 사이트에 사진이 있으면 그 파일 이름을 그대로 씀 (더 큰 원본이 있으면 덮어쓰지 않음)
+            p["photo"] = save_photo(img, Path(prev_photo).stem if prev_photo else name)
+            print(f"  사진 저장: {p['photo']} ({p['name_ko']})")
+        if not p["photo"] and prev_photo:
+            p["photo"] = prev_photo
 
     out = {"people": people}
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
