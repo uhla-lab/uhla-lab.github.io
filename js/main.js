@@ -31,7 +31,7 @@ const SECTION_OF = { about: "about", professor: "people", contact: "about", peop
 
 const UI = {
   ko: {
-    home: "홈", about: "소개", about_lab: "연구실 소개", professor: "지도교수", location: "오시는 길", researchers: "재학생", team: "연구팀", pub_legend: "* 교신저자 · † 지도학생", theses: "학위논문", people: "구성원", projects: "프로젝트", publications: "논문 및 저서", news: "소식", join: "모집안내",
+    home: "홈", about: "소개", about_lab: "연구실 소개", professor: "지도교수", location: "오시는 길", researchers: "재학생", team: "연구팀", pub_legend: "* 교신저자 · † 지도학생", theses: "학생 학위논문", people: "구성원", projects: "프로젝트", publications: "논문 및 저서", news: "소식", join: "모집안내",
     menu: "메뉴",
     research_areas: "연구 분야", related_work: "관련 연구", thesis_label: "학위논문", cv_download: "CV 다운로드 (PDF)", recent_news: "최근 소식", all_news: "소식 전체",
     featured_pubs: "대표 논문", all_pubs: "논문 전체", see_projects: "프로젝트 보기",
@@ -51,7 +51,7 @@ const UI = {
     more: "자세히", link: "링크"
   },
   en: {
-    home: "Home", about: "About", about_lab: "About the Lab", professor: "Principal Investigator", location: "Location", researchers: "Current Students", team: "Research team", pub_legend: "* Corresponding author · † Student advisee", theses: "Theses", people: "People", projects: "Projects", publications: "Publications", news: "News", join: "Join us",
+    home: "Home", about: "About", about_lab: "About the Lab", professor: "Principal Investigator", location: "Location", researchers: "Current Students", team: "Research team", pub_legend: "* Corresponding author · † Student advisee", theses: "Student Theses", people: "People", projects: "Projects", publications: "Publications", news: "News", join: "Join us",
     menu: "Menu",
     research_areas: "Research Areas", related_work: "Related work", thesis_label: "Thesis", cv_download: "Download CV (PDF)", recent_news: "Recent News", all_news: "All news",
     featured_pubs: "Selected Publications", all_pubs: "All publications", see_projects: "Our projects",
